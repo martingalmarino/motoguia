@@ -1442,27 +1442,17 @@
     "url": "https://www.yamaha-motor.com.ar/modelo/crypton-finn",
     "publisher": "Yamaha Motor Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-07",
+    "accessedAt": "2026-12-01",
     "countryScope": "AR",
-    "supports": ["crypton-finn", "precio-crypton-finn"]
-  },
-  {
-    "id": "yamaha-crypton-finn-landing",
-    "title": "Landing Yamaha Crypton Finn",
-    "url": "https://landings.yamaha-motor.com.ar/crypton-finn",
-    "publisher": "Yamaha Motor Argentina",
-    "publishedAt": null,
-    "accessedAt": "2026-11-07",
-    "countryScope": "AR",
-    "supports": ["crypton-finn-specs", "precio-crypton-finn"]
+    "supports": ["crypton-finn", "crypton-finn-specs", "precio-crypton-finn"]
   },
   {
     "id": "yamaha-garantia",
     "title": "Condiciones de garantía Yamaha Motos",
-    "url": "https://landings.yamaha-motor.com.ar/crypton-finn",
+    "url": "https://www.yamaha-motor.com.ar/modelo/crypton-finn",
     "publisher": "Yamaha Motor Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-07",
+    "accessedAt": "2026-12-01",
     "countryScope": "AR",
     "supports": ["garantia-yamaha"]
   },
@@ -1624,7 +1614,7 @@
       "url": "http://images.unomotos.com.ar/unomotos/manuales/manual_usuario_keller_miracle_150_evo_enduro.pdf",
       "publisher": "Emprendimiento Industrial Mediterráneo S.A. (PDF publicado por el concesionario Uno Motos)",
       "publishedAt": null,
-      "accessedAt": "2026-11-07",
+      "accessedAt": "2026-12-01",
       "countryScope": "AR",
       "supports": [
         "miracle-150-evo",
@@ -1673,7 +1663,7 @@
       "url": "http://images.unomotos.com.ar/unomotos/manuales/manual_usuario_keller_stratus_150_full.pdf",
       "publisher": "Emprendimiento Industrial Mediterráneo S.A. (PDF publicado por el concesionario Uno Motos)",
       "publishedAt": null,
-      "accessedAt": "2026-11-07",
+      "accessedAt": "2026-12-01",
       "countryScope": "AR",
       "supports": [
         "stratus-150",

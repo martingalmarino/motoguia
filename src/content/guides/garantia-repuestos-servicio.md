@@ -1,12 +1,12 @@
 ---
 title: "Garantía de moto: 6 meses por ley, 36 meses en Honda y 5 años en Yamaha"
-description: "La Ley 24.240 cubre 6 meses en una moto nueva y 3 en una usada. Honda publica 36 meses o 36.000 km, y Yamaha, 5 años o 36.000 km."
+description: "La Ley 24.240 cubre 6 meses en una moto nueva y 3 en una usada. Honda publica 36 meses o 36.000 km, y la Crypton Finn, 5 años."
 author: Redacción MotoGuía AR
 editor: Redacción MotoGuía AR
 status: published
 indexable: true
 publishedAt: 2026-09-18
-reviewedAt: 2026-11-13
+reviewedAt: 2026-12-01
 sourceIds:
   - ley-24240
   - consumidor-consejos
@@ -29,7 +29,7 @@ relatedArticleIds:
   - cuanto-cuesta-mantener-moto
   - moto-110-125-150
 seoTitle: "Garantía de moto: 6 meses por ley, 36 meses en Honda y 5 años en Yamaha"
-seoDescription: "La Ley 24.240 cubre 6 meses en una moto nueva y 3 en una usada. Honda publica 36 meses o 36.000 km, y Yamaha, 5 años o 36.000 km."
+seoDescription: "La Ley 24.240 cubre 6 meses en una moto nueva y 3 en una usada. Honda publica 36 meses o 36.000 km, y la Crypton Finn, 5 años."
 ---
 
 Comprar una moto 0 km en un concesionario abre dos coberturas. La [Ley 24.240](https://www.argentina.gob.ar/normativa/nacional/ley-24240-638/actualizacion) da 6 meses desde la entrega si la moto es nueva y 3 si es usada. La marca puede publicar un plazo más largo, con services obligatorios, red oficial y una lista de lo que deja afuera.
@@ -57,7 +57,7 @@ Otros artículos sirven el día que hay un problema:
 
 ## Lo que publica cada marca
 
-La garantía comercial es el plazo que la marca ofrece por encima de esos meses. Cada una pone sus condiciones, y pueden cambiarlas. Estos son los plazos que publicaban el 13 de noviembre de 2026.
+La garantía comercial es el plazo que la marca ofrece por encima de esos meses. Cada una pone sus condiciones, y pueden cambiarlas. Estos son los plazos que publicaban el 13 de noviembre de 2026. La fila de Yamaha se actualizó el 1 de diciembre de 2026.
 
 | Marca y modelos | Plazo que publica |
 | --- | --- |
@@ -65,14 +65,14 @@ La garantía comercial es el plazo que la marca ofrece por encima de esos meses.
 | Honda CRF, versiones F, R y X | 6 meses. Quedan afuera la competición y el entrenamiento |
 | [Motomel](/marcas/motomel/), vendidas desde el 1 de enero de 2026 | 12 meses o 12.000 km. Hasta el 31 de diciembre de 2025: 6 meses o 6.000 km |
 | Motomel ATV, tricargo y off road | 6 meses, sin tope de kilómetros |
-| [Yamaha](/marcas/yamaha/), en las condiciones de la Crypton Finn | 5 años o 36.000 km, lo que ocurra primero |
+| [Yamaha](/marcas/yamaha/), en la página de la Crypton Finn | 5 años, al 1 de diciembre de 2026. La ficha no publica un tope de kilómetros |
 | [Hero](/marcas/hero/) | 4 años o 40.000 km |
 | [Gilera](/marcas/gilera/) Smash, Smash 125, VC 150, Sahel 150 y la fila del manual | 1 año o 12.000 km. La batería, 60 días o 500 km |
 | Gilera Naviglio, AC4 250 4v EFI y SMX 250 ADV EFI | 2 años o 24.000 km |
 
 [Honda](https://motos.honda.com.ar/garantia/) cuenta los meses desde la fecha de entrega del certificado. Si esa fecha no figura, toma la factura. La entrega no tiene que pasar de 20 días hábiles desde la facturación. La batería se cuenta desde la fecha de venta anotada en el certificado. En esa página, Honda llama «modelos de calle» a todo lo que no es una CRF F, R o X. Ahí entra la [Wave 110S](/motos/honda/honda-wave-110s/), con 36 meses o 36.000 km.
 
-En la [página de la Crypton Finn](https://landings.yamaha-motor.com.ar/crypton-finn), Yamaha publica 5 años o 36.000 km, para unidades comercializadas y facturadas por un concesionario oficial y adquiridas desde el 1 de julio de 2018. Deja afuera los ATV, los side by side y los vehículos fuera de ruta. La podés hacer valer en cualquier concesionario oficial. En la [página de la empresa](https://www.yamaha-motor.com.ar/empresa/), Yamaha no fija un número único: dice que el plazo está en los papeles de la 0 km y que lo confirmes en el concesionario. La [XTZ125](/motos/yamaha/yamaha-xtz125/) muestra una insignia de 5 años, y las condiciones escritas excluyen los fuera de ruta. Si la duda es esa trail, pedí el plazo por escrito. El relanzamiento de la cub está en la nota de la [Crypton Finn](/blog/yamaha-crypton-finn-precio-ficha-argentina/).
+En la [página de la Crypton Finn](https://www.yamaha-motor.com.ar/modelo/crypton-finn), Yamaha publica cinco años de garantía. No dice ahí un tope de kilómetros ni desde qué fecha corre. En la [página de la empresa](https://www.yamaha-motor.com.ar/empresa/), Yamaha no fija un número único: dice que el plazo está en los papeles de la 0 km y que lo confirmes en el concesionario. La [XTZ125](/motos/yamaha/yamaha-xtz125/) muestra una insignia de 5 años. La página de lanzamiento que detallaba 36.000 km y dejaba afuera los fuera de ruta ya no está en línea. Si la duda es esa trail, pedí el plazo por escrito. El relanzamiento de la cub está en la nota de la [Crypton Finn](/blog/yamaha-crypton-finn-precio-ficha-argentina/).
 
 <figure style="margin:1.4rem 0 0">
   <img src="/images/guias/yamaha-crypton-finn-vereda.jpg" alt="Yamaha Crypton azul en la vereda de una casa, con cuatro personas y un perro junto a la moto" width="1920" height="644" style="width:100%;height:auto;display:block" />
@@ -92,7 +92,7 @@ El plazo largo se cae si no se cumplen las condiciones. En las páginas consulta
 - **Taller oficial y services a tiempo.** Honda anula la garantía si un service se pasa de la tolerancia del 5 % en kilómetros u horas, si no se respeta el programa del manual o si no lo registra un concesionario o service oficial. También si la moto se intervino fuera de la red o con repuestos que no son originales. Gilera pide lo mismo: todos los services en un concesionario o service autorizado, dentro del plazo. Yamaha pide las revisiones del manual en un concesionario oficial, y que no se cambien piezas de origen por otras. Hero puede negar el caso si el service no se hizo en el tiempo o el kilometraje del manual, o si la reparación fue en un taller no autorizado.
 - **Uso.** Honda excluye el uso comercial, y da el alquiler como ejemplo, además de la competición. Motomel excluye alquiler y competición. Yamaha excluye competición y alquiler. Hero menciona el uso deportivo, el rally y el uso como taxi.
 - **Desgaste.** Honda deja afuera pastillas, zapatas, discos, cables y discos de embrague, cubiertas, cámaras, cadena, correa, piñón, corona, bujías, lámparas que no sean LED, filtros, fluidos y lo que el programa de mantenimiento marca como ítem a atender. Motomel deja afuera las piezas que duran menos que el plazo o se gastan con el uso, como lámparas y cubiertas. En la etapa contractual, también deja afuera los componentes eléctricos salvo el CDI y la bobina, cuando la falla no sea una avería masiva, y nombra la batería y las ópticas. Yamaha lista aceites, filtros, bujías, pastillas, batería, cubiertas, cadena, piñón y corona, entre otras piezas de desgaste. Gilera limita la batería a 60 días o 500 km.
-- **Dónde se compró.** Honda exige que la 0 km salga de un concesionario oficial y que el certificado, en las páginas 7 y 8 del libro de service y garantía, esté completo y sellado. Yamaha limita la cobertura de 5 años a unidades facturadas por su red. Gilera la limita a las vendidas por un concesionario oficial en la Argentina.
+- **Dónde se compró.** Honda exige que la 0 km salga de un concesionario oficial y que el certificado, en las páginas 7 y 8 del libro de service y garantía, esté completo y sellado. Yamaha pide que el concesionario oficial registre el inicio de la garantía. Gilera la limita a las vendidas por un concesionario oficial en la Argentina.
 
 El traslado depende del plazo que esté corriendo. Durante la garantía legal, el artículo 11 lo pone a cargo del responsable. Motomel lo escribe así para esos 6 meses, si la moto no puede circular: cubre el transporte desde el domicilio de la factura hasta el taller oficial más cercano, o el que indique la marca. En la etapa contractual, el traslado lo paga el dueño. Honda, en sus condiciones comerciales, deja afuera el remolque, el alojamiento y un vehículo de reemplazo. Yamaha escribe que no cubre grúa ni hospedaje, y que no acepta devolver la moto ni cambiarla por otra nueva. Dentro de los 6 meses, si la reparación no deja la moto en condiciones, el artículo 17 te da esas opciones. Si el concesionario se queda en la frase comercial, el reclamo es en Defensa del Consumidor.
 

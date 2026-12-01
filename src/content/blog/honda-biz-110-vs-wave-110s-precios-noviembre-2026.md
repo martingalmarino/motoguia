@@ -22,7 +22,7 @@ sources:
   - name: Honda Motos Argentina - Condiciones de garantía
     url: https://motos.honda.com.ar/garantia/
   - name: Yamaha Motor Argentina - Crypton Finn (sitio oficial)
-    url: https://landings.yamaha-motor.com.ar/crypton-finn
+    url: https://www.yamaha-motor.com.ar/modelo/crypton-finn
   - name: ACARA División Motovehículos - Informe del Sector SIOMAA octubre 2026
     url: https://autoblog.com.ar/wp-content/uploads/2026/11/2026.10-ACARA.-Informe-de-Mercado-2W_Inst.pdf
 tags:
