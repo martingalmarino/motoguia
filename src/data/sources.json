@@ -1,5 +1,45 @@
 [
   {
+    "id": "acara-siomaa-2026-11",
+    "title": "Informe del Sector SIOMAA — Noviembre 2026",
+    "url": "https://autoblog.com.ar/wp-content/uploads/2026/12/2026.11-ACARA.-Informe-de-Mercado-2W_Inst.pdf",
+    "publisher": "ACARA / SIOMAA (hospedado por Autoblog)",
+    "publishedAt": "2026-11-30",
+    "accessedAt": "2026-12-01",
+    "countryScope": "AR",
+    "supports": [
+      "ranking-ytd-2026",
+      "ranking-noviembre-2026",
+      "totales-mercado"
+    ]
+  },
+  {
+    "id": "ambito-motos-noviembre-2026",
+    "title": "El patentamiento de motos subió casi 36% interanual en noviembre",
+    "url": "https://www.ambito.com/economia/el-patentamiento-motos-subio-casi-36-interanual-noviembre-n6351015",
+    "publisher": "Ámbito",
+    "publishedAt": "2026-11-30",
+    "accessedAt": "2026-12-01",
+    "countryScope": "AR",
+    "supports": [
+      "ranking-noviembre-2026-top5",
+      "totales-noviembre"
+    ]
+  },
+  {
+    "id": "parabrisas-motos-noviembre-2026",
+    "title": "Estas fueron las motos más vendidas en noviembre",
+    "url": "https://parabrisas.perfil.com/noticias/novedades/estas-fueron-las-motos-mas-vendidas-en-noviembre.phtml",
+    "publisher": "Parabrisas",
+    "publishedAt": "2026-12-01",
+    "accessedAt": "2026-12-01",
+    "countryScope": "AR",
+    "supports": [
+      "ranking-noviembre-2026-top3",
+      "ranking-ytd-top3"
+    ]
+  },
+  {
     "id": "acara-siomaa-2026-10",
     "title": "Informe del Sector SIOMAA — Octubre 2026",
     "url": "https://autoblog.com.ar/wp-content/uploads/2026/11/2026.10-ACARA.-Informe-de-Mercado-2W_Inst.pdf",
