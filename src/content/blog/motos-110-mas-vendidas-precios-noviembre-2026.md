@@ -50,7 +50,7 @@ sources:
   - name: "Guerrero - Trip 110 (sitio oficial)"
     url: https://www.tuguerrero.com.ar/modelostrip110
   - name: "Yamaha Motor Argentina - Crypton Finn (sitio oficial)"
-    url: https://landings.yamaha-motor.com.ar/crypton-finn
+    url: https://www.yamaha-motor.com.ar/modelo/crypton-finn
 tags:
   - precios
   - 110cc

@@ -71,7 +71,7 @@ editorial:
   limitations:
     - "El ABS actúa sobre la rueda delantera"
     - "Yamaha no publica potencia, torque ni consumo"
-  ownershipNotes: "La garantía de 5 años o 36.000 km vale para unidades facturadas por un concesionario oficial. Confirmá el precio final y los gastos de patentamiento."
+  ownershipNotes: "La ficha muestra la insignia de 5 años. Pedí el plazo por escrito: la página no publica kilómetros. Confirmá el precio final y los gastos de patentamiento."
 images:
   - path: /images/motos/yamaha-fz-v4-abs.jpg
     alt: Yamaha FZ V4.0 ABS gris, foto de catálogo de Yamaha Motor Argentina
@@ -93,20 +93,20 @@ accessoryCategoryIds:
   - gloves-rain
 rankingReportNames: []
 publishedAt: 2026-11-07
-reviewedAt: 2026-11-07
+reviewedAt: 2026-12-01
 seoTitle: "Yamaha FZ V4.0 ABS: precio y ficha técnica"
 seoDescription: "Yamaha FZ V4.0 ABS: street de 149 cc con inyección, caja de 5, ABS delantero y tanque de 13 litros. Ficha técnica y precio de lista oficial."
 licenceHint: "149 cc, clase A 1.2 según ANSV."
-warranty: "5 años o 36.000 km, lo que ocurra primero."
+warranty: "La ficha muestra la insignia de 5 años. No publica un tope de kilómetros."
 dataNotes:
   - "El título de la ficha en Yamaha Motor Argentina es FZ V4.0 ABS. La foto de catálogo muestra en el tanque la leyenda FZ-S."
   - "Yamaha publica el monto como precio de lista y no informa un período de vigencia ni si incluye patentamiento. Observado el 7 de noviembre de 2026."
   - "Yamaha indica sistema de freno delantero ABS y control de tracción desconectable. La ficha técnica no publica potencia, torque ni consumo."
-  - "La garantía de 5 años o 36.000 km excluye ATV, side by side y vehículos fuera de ruta, y aplica a unidades facturadas por concesionarios oficiales desde el 1 de julio de 2018."
+  - "La ficha muestra la insignia de 5 años y no publica kilómetros ni exclusiones. La página de lanzamiento de la Crypton Finn, que el 1 de diciembre de 2026 ya no está en línea, decía 5 años o 36.000 km, excluía ATV, side by side y vehículos fuera de ruta, y lo limitaba a unidades facturadas por un concesionario oficial desde el 1 de julio de 2018."
 ---
 
 La Yamaha FZ V4.0 ABS es una street de 149 cc con inyección electrónica y caja de 5 velocidades. Yamaha es una marca de origen japonés.
 
 Adelante tiene un disco de 282 mm con ABS y atrás un disco de 220 mm. Yamaha indica el ABS en la rueda delantera. También trae control de tracción desconectable y la app Y-Connect para ver datos de consumo desde el celular. La ficha técnica no publica una cifra de consumo.
 
-Pesa 137 kg en orden de marcha, con 1.330 mm entre ejes y un tanque de 13 litros. La garantía publicada es de 5 años o 36.000 km, lo que ocurra primero.
+Pesa 137 kg en orden de marcha, con 1.330 mm entre ejes y un tanque de 13 litros. La ficha muestra la insignia de 5 años de garantía y no publica un tope de kilómetros.

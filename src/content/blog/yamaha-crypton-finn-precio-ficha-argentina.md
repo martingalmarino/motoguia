@@ -10,8 +10,8 @@ heroImage:
   width: 1600
   height: 900
 sources:
-  - name: Yamaha Motor Argentina - Landing Crypton Finn
-    url: https://landings.yamaha-motor.com.ar/crypton-finn
+  - name: Yamaha Motor Argentina - Crypton Finn
+    url: https://www.yamaha-motor.com.ar/modelo/crypton-finn
   - name: Yamaha Motor Argentina - Comunicado de prensa oficial
     url: https://autoblog.com.ar/wp-content/uploads/2026/10/LANZAMIENTO_NUEVA_CRYPTON_FINN.pdf
   - name: Yamaha Plan Argentina - Crypton Finn
@@ -51,7 +51,7 @@ La [Crypton Finn](/motos/yamaha/yamaha-crypton-finn/) es una moto cub de 114 cm�
 
 La Yamaha Crypton Finn se vende en dos modalidades:
 
-- **Precio de lanzamiento de contado**: $3.690.000, sugerido por Yamaha Motor Argentina. La marca aclara en su landing oficial que es un precio sugerido, que hay que corroborarlo en el concesionario y que la disponibilidad depende del stock. La vigencia de este precio de lanzamiento **no está informada**.
+- **Precio de lanzamiento de contado**: $3.690.000, sugerido por Yamaha Motor Argentina. En la [ficha del modelo](https://www.yamaha-motor.com.ar/modelo/crypton-finn) los precios del sitio son orientativos, hay que corroborarlos en el concesionario y la disponibilidad depende del stock. El 1 de diciembre de 2026 esa ficha no muestra el monto.
 
 - **Yamaha Plan de Ahorro**: financia el 100% del valor en hasta 60 cuotas mensuales desde $74.299. La cuota se calcula sobre un valor móvil que puede cambiar mes a mes, y el monto de $74.299 corresponde a la cuota estimada a partir de la quinta cuota. Las primeras cuatro cuotas incluyen el derecho de adhesión al plan. La adjudicación de unidades se hace por sorteo o licitación dentro de grupos de hasta 120 personas.
 
@@ -91,7 +91,7 @@ Solo se vende en concesionarios oficiales Yamaha. Podés consultar la red en [ya
 
 ## Garantía
 
-La Crypton Finn tiene **5 años de garantía o 36.000 km**, lo que ocurra primero. La garantía vale solo para unidades facturadas por concesionarios oficiales de Yamaha en Argentina.
+La [ficha del modelo](https://www.yamaha-motor.com.ar/modelo/crypton-finn) publica **cinco años de garantía**. No dice un tope de kilómetros. La página de lanzamiento que decía 5 años o 36.000 km, solo para unidades facturadas por un concesionario oficial, ya no está en línea.
 
 Esto la ubica por encima de la mayoría de sus rivales directos. A modo de ejemplo, la [Honda Wave 110S](/motos/honda/honda-wave-110s/), la moto más vendida de Argentina en 2026, ofrece 36 meses o 36.000 km de garantía.
 
@@ -153,7 +153,7 @@ Yamaha no informó:
 
 - **Potencia máxima y torque máximo**: la ficha técnica oficial no incluye estos datos.
 - **Consumo de combustible**: la marca solo habla de "menor consumo" sin dar cifras.
-- **Vigencia del precio de lanzamiento**: no hay fecha límite publicada para el precio de $3.690.000.
+- **Vigencia del precio de lanzamiento**: el 1 de diciembre de 2026 la ficha del modelo no muestra el monto de $3.690.000.
 - **Patentamientos de octubre**: el lanzamiento fue el 22 de octubre y el informe ACARA de octubre se publica a fin de mes. Recién ahí se puede saber cuántas unidades se patentaron en la primera semana.
 
 ---

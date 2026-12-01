@@ -6,7 +6,7 @@ editor: Redacción MotoGuía AR
 status: published
 indexable: true
 publishedAt: 2026-09-18
-reviewedAt: 2026-11-10
+reviewedAt: 2026-12-01
 sourceIds:
   - ansv-clases
   - decreto-196-2025
@@ -115,7 +115,7 @@ Estos montos son los que las marcas publicaban el 10 de noviembre de 2026. No so
 | Honda Navi | $3.434.700 | Valor sugerido del 1 al 30 de noviembre de 2026. Sin flete, seguros ni patentamiento |
 | Honda Wave 110S, freno a tambor | $3.529.700 | La misma aclaración de Honda |
 | Honda Wave 110S, freno a disco | $4.020.800 | La misma aclaración de Honda |
-| Yamaha Crypton Finn | $3.690.000 | Lista orientativa hasta el 30 de noviembre de 2026. Sin flete, seguro ni gastos registrales. En la [página de lanzamiento](https://landings.yamaha-motor.com.ar/crypton-finn) Yamaha lo llama precio especial de lanzamiento, por el mismo monto |
+| Yamaha Crypton Finn | $3.690.000 | Lista orientativa hasta el 30 de noviembre de 2026. Sin flete, seguro ni gastos registrales. La página de lanzamiento, que ya no está en línea, lo llamaba precio especial de lanzamiento, por el mismo monto |
 | Honda Biz 110 | $4.006.500 | Valor sugerido del 1 al 30 de noviembre de 2026. Sin flete, seguros ni patentamiento |
 | Honda GLH 150 | $4.737.600 | La misma aclaración de Honda |
 | Honda XR150L | $6.051.500 | La misma aclaración de Honda |
@@ -142,7 +142,7 @@ Honda tiene un [plan de ahorro](https://hondaplan.com.ar/home) para la Wave 110S
 
 Si el 0 km no entra, una usada puede cerrar la cuenta, con otro orden de revisión. La guía de [qué mirar al comprar una moto usada](/guias/comprar-moto-usada/) va antes de la seña.
 
-La garantía tampoco es igual en todas las marcas. En [motos de calle](https://motos.honda.com.ar/garantia/), Honda publica 36 meses o 36.000 km, lo que ocurra primero, y 12 meses para la batería. Las CRF en versiones F, R y X quedan en 6 meses, y el uso en competición queda afuera. [Motomel](https://motomel.com.ar/garantia/) publica 12 meses o 12.000 km para unidades vendidas desde el 1 de enero de 2026. [Yamaha](https://landings.yamaha-motor.com.ar/crypton-finn) publica 5 años o 36.000 km, lo que ocurra primero, para motos facturadas por un concesionario oficial desde el 1 de julio de 2018. Deja afuera los ATV, los side by side y los vehículos fuera de ruta. Qué pedir por escrito está en la guía de [garantía, repuestos y service](/guias/garantia-repuestos-servicio/). Antes de decidir, preguntá cuál es el service oficial más cercano y si tienen las piezas de desgaste.
+La garantía tampoco es igual en todas las marcas. En [motos de calle](https://motos.honda.com.ar/garantia/), Honda publica 36 meses o 36.000 km, lo que ocurra primero, y 12 meses para la batería. Las CRF en versiones F, R y X quedan en 6 meses, y el uso en competición queda afuera. [Motomel](https://motomel.com.ar/garantia/) publica 12 meses o 12.000 km para unidades vendidas desde el 1 de enero de 2026. [Yamaha](https://www.yamaha-motor.com.ar/modelo/crypton-finn) publica cinco años de garantía en la página de la Crypton Finn. No publica ahí un tope de kilómetros. Qué pedir por escrito está en la guía de [garantía, repuestos y service](/guias/garantia-repuestos-servicio/). Antes de decidir, preguntá cuál es el service oficial más cercano y si tienen las piezas de desgaste.
 
 ## Cómo armar la lista corta
 

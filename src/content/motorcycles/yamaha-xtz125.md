@@ -93,14 +93,14 @@ accessoryCategoryIds:
   - gloves-rain
 rankingReportNames: []
 publishedAt: 2026-11-07
-reviewedAt: 2026-11-07
+reviewedAt: 2026-12-01
 seoTitle: "Yamaha XTZ125: precio y ficha técnica"
 seoDescription: "Yamaha XTZ125: trail de 124 cc con carburador, caja de 5, disco delantero de 220 mm y tanque de 11 litros. Ficha técnica y precio de lista."
 licenceHint: "124 cc, clase A 1.2 según ANSV."
-warranty: "5 años o 36.000 km, lo que ocurra primero, si no entra en la exclusión de fuera de ruta."
+warranty: "La ficha muestra la insignia de 5 años. No publica kilómetros ni si cubre esta trail."
 dataNotes:
   - "Yamaha publica el monto como precio de lista, con vigencia hasta el 30 de noviembre de 2026. Incluye IVA e impuestos internos si corresponden, y no incluye flete, seguro ni gastos registrales. Observado el 7 de noviembre de 2026."
-  - "La ficha del modelo muestra la insignia de 5 años. Las condiciones publicadas dan 5 años o 36.000 km y excluyen ATV, side by side y vehículos fuera de ruta (off road)."
+  - "La ficha del modelo muestra la insignia de 5 años y no publica un tope de kilómetros. La página de lanzamiento de la Crypton Finn, que el 1 de diciembre de 2026 ya no está en línea, decía 5 años o 36.000 km y excluía los vehículos fuera de ruta. Conviene pedir el plazo de esta trail por escrito."
   - "Yamaha no publica potencia, torque ni consumo, ni indica ABS."
 ---
 
