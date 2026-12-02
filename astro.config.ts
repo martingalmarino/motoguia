@@ -1,6 +1,8 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
+import { satteri } from '@astrojs/markdown-satteri';
 import { indexingEnabled, siteOrigin } from './src/config/site';
+import { proseTableScrollPlugin } from './src/lib/markdown/prose-table-scroll';
 import { isSitemapPath } from './src/lib/seo/sitemap';
 import { buildSitemapMeta } from './src/lib/seo/sitemap-meta';
 
@@ -12,6 +14,11 @@ export default defineConfig({
   trailingSlash: 'always',
   build: {
     format: 'directory',
+  },
+  markdown: {
+    processor: satteri({
+      hastPlugins: [proseTableScrollPlugin],
+    }),
   },
   integrations: [
     sitemap({

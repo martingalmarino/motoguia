@@ -2648,6 +2648,31 @@ input[type='radio'] {
   margin-top: 0.4em;
 }
 
+/* El marco y el scroll viven en el contenedor que arma el Markdown.
+   La tabla vuelve a ser tabla: al 100% llena el marco y, si no entra,
+   se desplaza adentro sin agrandar la página. */
+.prose .table-scroll {
+  display: block;
+  width: 0;
+  min-width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+
+.prose .table-scroll:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.article > .prose:has(.table-scroll) {
+  min-width: 0;
+}
+
 .prose table {
   width: 100%;
   border-collapse: collapse;
@@ -2658,6 +2683,17 @@ input[type='radio'] {
   border-radius: var(--radius);
   background: #fff;
   box-shadow: var(--shadow-sm);
+}
+
+.prose .table-scroll table {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
 }
 
 .prose th,
@@ -4906,12 +4942,18 @@ thead .sticky-col {
     text-wrap: wrap;
   }
 
-  /* Article content */
-  .article .prose table {
-    display: block;
-    width: 100%;
+  /* Article content. El scroll de una tabla ancha queda en .table-scroll;
+     forzar display:block en la tabla la achica al contenido. */
+  .article .prose .table-scroll {
+    max-width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
+  }
+
+  .article .prose .table-scroll table {
+    display: table;
+    width: 100%;
+    overflow: visible;
   }
 
   .article .prose th,
