@@ -19,6 +19,12 @@ sources:
     url: https://www.argentina.gob.ar/manejo-una-moto
   - name: "Wikimedia Commons - Motorcycle touring Patagonia (foto de portada, CC BY 2.0)"
     url: https://commons.wikimedia.org/wiki/File:Motorcycle_touring_Patagonia.jpg
+  - name: "Argentina.gob.ar - Decreto 196/2025 (reemplaza el artículo 40 de la reglamentación del Decreto 779/1995)"
+    url: https://www.argentina.gob.ar/normativa/nacional/decreto-196-2025-410682/actualizacion
+  - name: "Normas GBA - Ley 15.143 de la Provincia de Buenos Aires (casco con patente y chaleco)"
+    url: https://normas.gba.gob.ar/documentos/0zvAEKC8.html
+  - name: "Argentina.gob.ar - Ley 5834 de la Ciudad de Buenos Aires, artículo 1 (chaleco del acompañante)"
+    url: https://www.argentina.gob.ar/normativa/provincial/ley-5834-123456789-0abc-defg-438-5000xvorpyel/actualizacion
 tags:
   - feriados
   - documentacion
@@ -58,7 +64,7 @@ Además de los papeles, argentina.gob.ar detalla otras obligaciones para circula
 
 **Casco, siempre abrochado.** Tanto vos como tu acompañante tienen que usar un casco normalizado. Es un casco específico para moto, con exterior duro y liso con marcas retrorreflectivas, relleno amortiguador, acolchado que lo ajuste a la cabeza y un sistema de cintas y hebilla que sujete por debajo del mentón. Tiene que ir siempre abrochado. Los cascos industriales no sirven para andar en moto. Si la moto no tiene parabrisas, el conductor tiene que usar anteojos.
 
-**Patente en la moto y en el casco.** El número va en la placa de la moto y también en cada costado del casco, con números y letras reflectantes. Si estás en CABA y llevás acompañante, esa persona tiene que usar un chaleco reflectante con el número de patente. La página oficial aclara que otras jurisdicciones también piden este requisito.
+**Patente en la moto y en el casco.** El número va en la placa de la moto. La reglamentación nacional, el Decreto 196/2025, que reemplazó el artículo 40 del Decreto 779/1995, ya no pide que la patente esté en el casco. En la Provincia de Buenos Aires, en cambio, la Ley 15.143 sí exige que el conductor y el acompañante de ciclomotores y motocicletas lleven la identificación del dominio en ambos laterales del casco, con letras y números reflectantes. Esa exigencia rige en el perímetro geográfico que delimita cada municipio, según el artículo 9 de esa ley. En la Ciudad de Buenos Aires, la Ley 5834, artículo 1, pide que, si llevás acompañante, esa persona use un chaleco reflectante con el número de dominio impreso en la parte delantera y trasera. Ese artículo trata del chaleco del acompañante y no menciona la patente en el casco.
 
 **Ni celular ni auriculares.** Está prohibido usar el celular o auriculares mientras manejás.
 
@@ -70,7 +76,7 @@ Tres días dan para un viaje corto, y conviene calcular la nafta con anticipaci�
 
 Si el clima se complica, unos [guantes impermeables](/accesorios/guantes-impermeables-moto/) mejoran el agarre y te evitan las manos mojadas. Y cuando pares a comer o a pernoctar, una [traba o cadena de seguridad](/accesorios/trabas-cadenas-seguridad-moto/) suma una capa de protección para dejar la moto.
 
-El feriado es nacional y el descanso es de tres días. Con el DNI, la licencia, la cédula, el pago de la patente, el seguro vigente y el certificado de revisión técnica en regla —y el casco normalizado, abrochado y con la patente visible— salís a la ruta en las condiciones que pide la norma.
+El feriado es nacional y el descanso es de tres días. Con el DNI, la licencia, la cédula, el pago de la patente, el seguro vigente y el certificado de revisión técnica en regla —y el casco normalizado y abrochado— salís a la ruta. La patente en el casco ya no la pide la reglamentación nacional, el Decreto 196/2025; la Provincia de Buenos Aires sí la exige, según la Ley 15.143.
 
 ---
 
