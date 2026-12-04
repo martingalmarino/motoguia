@@ -176,17 +176,11 @@ function calculateCaba(valuation: number): { annual: number; lines: PatentLine[]
   return { annual: total, lines };
 }
 
+/** Tope del Art. 305 inc. 4 del CTP, fijado por el Art. 58 de la Ley 11.090. */
+const CORDOBA_VALUATION_EXEMPT_MAX = 2_500_000;
+
 function calculateCordoba(input: PatentInput): PatentResult {
   const { valuation, year } = input;
-  if (input.displacementCc === 0) {
-    return metaResult(CORDOBA, {
-      kind: 'unconfirmed',
-      annual: null,
-      installments: null,
-      lines: [],
-      message: 'Córdoba reduce 50% a híbridos/eléctricos fabricados en la provincia (Art. 60). Sin ese dato no aplicamos el descuento ni estimamos un monto.',
-    });
-  }
   const numericYear = year === '0km' ? FISCAL_YEAR : year;
   if (numericYear <= 2021 && !(numericYear >= 2014 && valuation >= 19_400_000)) {
     return metaResult(CORDOBA, {
@@ -195,6 +189,24 @@ function calculateCordoba(input: PatentInput): PatentResult {
       installments: null,
       lines: [],
       message: `Según Art. 57, los motovehículos modelo ${numericYear} no están alcanzados por el impuesto provincial (salvo valuación ≥ $19.400.000 en modelos 2014–2021).`,
+    });
+  }
+  if (valuation <= CORDOBA_VALUATION_EXEMPT_MAX) {
+    return metaResult(CORDOBA, {
+      kind: 'exempt',
+      annual: 0,
+      installments: null,
+      lines: [],
+      message: 'Según el Art. 305 inc. 4 del Código Tributario Provincial y el Art. 58 de la Ley 11.090, están exentos los motovehículos cuya valuación no supera $2.500.000.',
+    });
+  }
+  if (input.displacementCc === 0) {
+    return metaResult(CORDOBA, {
+      kind: 'unconfirmed',
+      annual: null,
+      installments: null,
+      lines: [],
+      message: 'Córdoba reduce 50% a híbridos/eléctricos fabricados en la provincia (Art. 60). Sin ese dato no aplicamos el descuento ni estimamos un monto.',
     });
   }
   let base = 0;
@@ -329,17 +341,17 @@ function calculateCatamarca(input: PatentInput): PatentResult {
   return metaResult(CATAMARCA, { kind: 'amount', annual: total, installments: 12, lines });
 }
 
+/**
+ * Art. 307 inc. 13 a) CTP: antigüedad al 31/12 del último período fiscal vencido.
+ * En 2026 ese cierre es el 31/12/2025, así que más de 15 años llega hasta el modelo 2009.
+ * No usa modelAge (2026 − año), que también tomaría el 2010.
+ */
+function tucumanAntiquityExceeds15Years(year: number | '0km'): boolean {
+  if (year === '0km') return false;
+  return FISCAL_YEAR - 1 - year > 15;
+}
+
 function calculateTucuman(input: PatentInput): PatentResult {
-  const age = modelAge(input.year);
-  if (input.displacementCc > 125 && age > 15) {
-    return metaResult(TUCUMAN, {
-      kind: 'unconfirmed',
-      annual: null,
-      installments: null,
-      lines: [],
-      message: 'La exención por antigüedad (>15 años) depende de un tope de valor que fija el Poder Ejecutivo y no está en la fuente usada. No estimamos este caso.',
-    });
-  }
   if (input.displacementCc > 0 && input.displacementCc <= 125) {
     return metaResult(TUCUMAN, {
       kind: 'exempt',
@@ -349,14 +361,13 @@ function calculateTucuman(input: PatentInput): PatentResult {
       message: 'En Tucumán están exentas las motocicletas de hasta 125 cc (CTP Art. 307 inc. 12).',
     });
   }
-  if (age > 15) {
+  if (tucumanAntiquityExceeds15Years(input.year)) {
     return metaResult(TUCUMAN, {
       kind: 'exempt',
       annual: 0,
       installments: null,
       lines: [],
-      message: 'En Tucumán, las unidades con más de 15 años pueden estar exentas (CTP Art. 307). El tope de valor lo fija el Poder Ejecutivo: dato a confirmar si aplica a tu valuación.',
-      warning: 'La exención por antigüedad tiene un tope de valor que no está detallado en la fuente usada; confirmalo en Rentas Tucumán.',
+      message: 'En Tucumán están exentas las motos modelo 2009 y anteriores: al 31/12/2025 tienen más de 15 años de antigüedad (CTP Art. 307 inc. 13 a).',
     });
   }
   const base = input.valuation * 0.02;
