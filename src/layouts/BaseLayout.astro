@@ -41,6 +41,12 @@ const {
 <!doctype html>
 <html lang={site.language}>
   <head>
+    <script is:inline async src="https://www.googletagmanager.com/gtm.js?id=GTM-W3MTDZMC"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="generator" content={Astro.generator} />
