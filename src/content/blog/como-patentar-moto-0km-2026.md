@@ -5,6 +5,7 @@ seoTitle: "Cómo patentar una moto 0 km en 2026: papeles, costo y trámite onlin
 category: Trámites
 pubDate: 2026-11-27
 author: Lautaro Diaz
+updatedDate: 2026-12-03
 heroImage:
   path: /images/blog/como-patentar-moto-0km-2026.jpg
   alt: "Frente de una concesionaria de motos CFMoto en Villa Devoto, Buenos Aires, con motos nuevas detrás de la vidriera y un cartel de financiación prendaria"
@@ -17,6 +18,10 @@ sources:
     url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/inscripcion.htm
   - name: "DNRPA - Anexo II, aranceles de motovehículos (consultado el 27/11/2026)"
     url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/anexo_aranceles20260901_motovehiculos.pdf
+  - name: "DNRPA - Anexo II, aranceles de motovehículos, Resolución 586/2026 (vigente desde el 2/12/2026)"
+    url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/RESOL-2026-586-anexo2_7866588.pdf
+  - name: "Boletín Oficial - Ministerio de Justicia, Resolución 586/2026 (2/12/2026)"
+    url: https://www.boletinoficial.gob.ar/detalleAviso/primera/351241/20261202?anexos=1
   - name: "DNRPA - Manual RUNA, registración de vehículos 0 km"
     url: https://www.dnrpa.gov.ar/portal_dnrpa/runa/Manual_RUNA_07102025.pdf
   - name: "Boletín Oficial - Resolución 308/2026 del Ministerio de Justicia (módulo MRPA)"
@@ -63,9 +68,9 @@ Ya en el Registro se completa el Formulario 13, que da de alta la patente a tu n
 
 ## Cuánto sale patentar una moto 0 km
 
-Acá hay un detalle que confunde. La página general de argentina.gob.ar habla de un 1,5% del valor si el vehículo es nacional y un 2% si es importado. Pero el anexo de aranceles que la DNRPA publica específicamente para motovehículos fija la inscripción inicial de una moto, nacional o importada, en **el 1% del valor**, con un mínimo de 21 MRPA.
+Acá hay un detalle que confunde. La página general de argentina.gob.ar habla de un 1,5% del valor si el vehículo es nacional y un 2% si es importado. Pero el anexo de aranceles que la DNRPA publica específicamente para motovehículos, vigente desde el 2 de diciembre de 2026 por la Resolución 586/2026, fija la inscripción inicial tradicional de una moto, nacional o importada, en **el 1% del valor**, con un mínimo de 30 MRPA. Si la inscripción se peticiona por el sistema RUNA, el arancel es del 0,80% del valor, con un mínimo de 24 MRPA. El cuadro completo está en nuestra nota sobre [los nuevos aranceles del Registro para motos](/blog/aranceles-dnrpa-motos-resolucion-586-2026/).
 
-Ese 1% se calcula sobre el precio de venta (con los gastos e impuestos de la operación que figuran en la factura) o sobre el valor de la tabla de valuación de la DNRPA, lo que sea mayor. El MRPA es el módulo que fijó la Resolución 308/2026 del Ministerio de Justicia: vale media UVA y se actualiza cada cuatro meses.
+Ese porcentaje, 1% o 0,80% según la vía, se calcula sobre el precio de venta (con los gastos e impuestos de la operación que figuran en la factura) o sobre el valor de la tabla de valuación de la DNRPA, lo que sea mayor. El MRPA es el módulo que fijó la Resolución 308/2026 del Ministerio de Justicia: vale media UVA y se actualiza cada cuatro meses.
 
 | Qué incluye el arancel de inscripción inicial de una moto |
 |---|
@@ -76,7 +81,7 @@ Ese 1% se calcula sobre el precio de venta (con los gastos e impuestos de la ope
 | Alta en el impuesto a la radicación |
 | Constancia de inscripción de moto 0 km con plazo de gracia |
 
-*Fuente: DNRPA, Anexo II de aranceles de motovehículos (consultado el 27/11/2026).*
+*Fuente: DNRPA, Anexo II de aranceles de motovehículos de la Resolución 586/2026, vigente desde el 2/12/2026.*
 
 Para tener una idea: la [Honda Wave 110S](/motos/honda/honda-wave-110s/) tiene un precio sugerido de $3.529.700 en su versión de entrada, con vigencia del 1 al 30 de noviembre según la web de Honda. El 1% de ese precio da $35.297. Es solo una referencia: el número final sale de la factura o de la tabla de valuación, y aparte se pagan los sellos e impuestos provinciales. Para tu caso puntual, lo más seguro es pasar los datos por el [estimador de costos de la DNRPA](https://www2.jus.gov.ar/site/#!/estimador).
 
@@ -104,10 +109,10 @@ Si querés sumar todo, la [calculadora de costo mensual de una moto](/herramient
 
 ## Nuestra lectura
 
-En una 0 km, la concesionaria arma casi todo el expediente: la solicitud, la verificación y la carga en RUNA. Lo que queda de tu lado son dos controles. El primero, revisar en RUNA que el monto de la factura sea solo el de la moto, porque de ahí sale el 1%. El segundo, preguntar antes de firmar cuánto te cobran por gestoría o "gastos de patentamiento", y compararlo con lo que da el estimador oficial. Así sabés qué parte es arancel oficial y qué parte es servicio de la concesionaria.
+En una 0 km, la concesionaria arma casi todo el expediente: la solicitud, la verificación y la carga en RUNA. Lo que queda de tu lado son dos controles. El primero, revisar en RUNA que el monto de la factura sea solo el de la moto, porque de ahí sale el arancel. El segundo, preguntar antes de firmar cuánto te cobran por gestoría o "gastos de patentamiento", y compararlo con lo que da el estimador oficial. Así sabés qué parte es arancel oficial y qué parte es servicio de la concesionaria.
 
 ---
 
-*Información consultada el 27 de noviembre de 2026.*
+*Información consultada el 27 de noviembre de 2026. Aranceles de inscripción actualizados el 3 de diciembre de 2026 según la Resolución 586/2026.*
 
 **Foto:** Just a Man / Wikimedia Commons (CC BY 4.0)
