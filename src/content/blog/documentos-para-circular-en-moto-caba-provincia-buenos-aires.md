@@ -37,7 +37,7 @@ sources:
     url: https://www.argentina.gob.ar/manejo-una-moto
   - name: "Argentina.gob.ar - Derecho Fácil: Circulación vial (documentación)"
     url: https://www.argentina.gob.ar/justicia/derechofacil/leysimple/circulacion-vial
-  - name: "Buenos Aires Ciudad - Código de Tránsito y Transporte, Ley 2148, texto consolidado (artículos 5.2.2, 5.2.3, 5.3.2 y 6.10.3)"
+  - name: "Buenos Aires Ciudad - Código de Tránsito y Transporte, Ley 2148, texto consolidado (artículos 3.2.7, 5.2.2, 5.2.3, 5.3.2 y 6.10.3)"
     url: https://static.buenosaires.gob.ar/sites/default/files/2025-02/C%C3%B3digo%20de%20Tr%C3%A1nsito%20y%20Transporte.pdf
   - name: "Normas GBA - Ley 13.927 de la Provincia de Buenos Aires, texto actualizado (artículos 1, 48 y siguientes)"
     url: https://normas.gba.gob.ar/documentos/0YqDnfd0.html
@@ -76,7 +76,13 @@ El Decreto 196/2025 reescribió la reglamentación de esa ley. El artículo 40 r
 
 Con el Decreto 196/2025, la Licencia Nacional de Conducir se otorga en formato digital y la tarjeta es optativa. Las dos tienen la misma validez legal. La versión digital está en Mi Argentina, con un código QR que los agentes escanean. El código dura 24 horas, así que podés mostrarlo aunque no tengas señal en ese momento. La Ciudad y la Provincia de Buenos Aires están entre las jurisdicciones que adhirieron a esta modalidad, según informó el Gobierno nacional.
 
-Si recién sacaste la licencia, durante los primeros seis meses sos principiante: tenés que llevar el cartel que lo identifica y no podés circular por zonas céntricas, autopistas ni semiautopistas. Qué clase te corresponde según la cilindrada lo explicamos en la guía de [licencia de moto en Argentina](/guias/licencia-moto-argentina/).
+Si recién sacaste la licencia, la condición de principiante no es la misma en la norma nacional y en la Ciudad.
+
+En la reglamentación nacional, el Decreto 196/2025, artículo 13, inciso d, establece que los conductores principiantes, durante los primeros seis meses, deben conducir con un cartel que identifique esa condición y que, en ese lapso, no pueden conducir en zonas céntricas, autopistas ni semiautopistas.
+
+En la Ciudad de Buenos Aires, el Código de Tránsito y Transporte, Ley 2148, artículo 3.2.7, dispone otra cosa. Quien obtiene la licencia por primera vez, tanto para motovehículos como para automóviles, tiene la condición de conductor principiante por dos años. Durante los primeros seis meses debe llevar un distintivo de 10 por 15 centímetros con la letra “P” en color blanco sobre fondo verde, y en esos seis primeros meses no puede circular por arterias donde se permitan velocidades superiores a 70 kilómetros por hora. Esa condición y las restricciones que se desprenden de ella se aplican a todos quienes circulen por la Ciudad, con independencia de la jurisdicción que haya otorgado la licencia.
+
+Qué clase te corresponde según la cilindrada lo explicamos en la guía de [licencia de moto en Argentina](/guias/licencia-moto-argentina/).
 
 ## Cédula verde y el fin de la cédula azul
 
