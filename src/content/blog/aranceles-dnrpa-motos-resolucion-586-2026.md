@@ -22,6 +22,8 @@ sources:
     url: https://www.boletinoficial.gob.ar/detalleAviso/primera/346584/20260831
   - name: "Boletín Oficial - Ministerio de Justicia, Resolución 308/2026 (módulo MRPA)"
     url: https://www.boletinoficial.gob.ar/detalleAviso/primera/344105/20260707
+  - name: "Argentina.gob.ar - Disposición 829/2025, términos y condiciones de uso de RUNA"
+    url: https://www.argentina.gob.ar/normativa/nacional/disposici%C3%B3n-829-2025-420778/texto
   - name: "DNRPA - Aranceles de los Registros de la Propiedad Automotor (consultado el 3/12/2026)"
     url: https://www.dnrpa.gov.ar/portal_dnrpa/aranceles2.php
   - name: "Primera Edición - Aumentan aranceles para patentar motos y reponer chapas patente (2/12/2026)"
@@ -41,9 +43,11 @@ status: published
 indexable: true
 ---
 
-Desde el 2 de diciembre cambió lo que cobra el Registro del Automotor por los trámites de una moto. La Resolución 586/2026 del Ministerio de Justicia sube el mínimo de la inscripción inicial tradicional de 21 a 30 MRPA y el arancel de las placas metálicas adicionales, de 10 a 18. A la vez, crea una tarifa más baja, del 0,80% del valor, para lo que se pida por RUNA (Registro Único Nacional del Automotor).
+Desde el 2 de diciembre cambió lo que cobra el Registro del Automotor por los trámites de una moto. La Resolución 586/2026 del Ministerio de Justicia sube el mínimo de la inscripción inicial tradicional de 21 a 30 MRPA y el arancel de las placas metálicas adicionales, de 10 a 18. A la vez, crea una tarifa más baja, del 0,80% del valor, para lo que se pida por RUNA.
 
 El MRPA es el Módulo de Registro de la Propiedad del Automotor, la unidad con la que se fijan los aranceles de los trámites del Registro. Vale 0,5 UVA (Unidad de Valor Adquisitivo del BCRA) y se actualiza cada cuatro meses, según la Resolución 308/2026.
+
+RUNA es el Registro Único Nacional del Automotor, la plataforma digital de la DNRPA para gestionar trámites registrales. Por ahí se pueden hacer trámites digitales, como la inscripción de una moto 0 km y la transferencia remota.
 
 Los números salen del Anexo II (Motovehículos) que publicó la DNRPA y están en módulos, no en pesos.
 
