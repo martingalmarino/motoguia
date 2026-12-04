@@ -43,6 +43,8 @@ indexable: true
 
 Desde el 2 de diciembre cambió lo que cobra el Registro del Automotor por los trámites de una moto. La Resolución 586/2026 del Ministerio de Justicia sube el mínimo de la inscripción inicial tradicional de 21 a 30 MRPA y el arancel de las placas metálicas adicionales, de 10 a 18. A la vez, crea una tarifa más baja, del 0,80% del valor, para lo que se pida por RUNA.
 
+El MRPA es el Módulo de Registro de la Propiedad del Automotor, la unidad con la que se fijan los aranceles de los trámites del Registro. Vale 0,5 UVA (Unidad de Valor Adquisitivo del BCRA) y se actualiza cada cuatro meses, según la Resolución 308/2026.
+
 Los números salen del Anexo II (Motovehículos) que publicó la DNRPA y están en módulos, no en pesos.
 
 ## Qué cambió para las motos desde el 2 de diciembre
@@ -78,7 +80,7 @@ Si dividís cada mínimo por su porcentaje, ves desde qué valor, medido en mód
 
 Eso significa que la suba del mínimo pega en las motos de menor valor. Si el valor de tu moto, medido en módulos, supera los 3.000, por la vía tradicional pagás el 1% y por RUNA el 0,80%. Entre 2.100 y 3.000, antes la inscripción tradicional cobraba el 1% y ahora cobra el mínimo de 30 MRPA.
 
-No convertimos los módulos a pesos. El MRPA vale media UVA y se actualiza cada cuatro meses, según la Resolución 308/2026, así que el monto en pesos cambia aunque los módulos no. Para llevarlo a pesos, usá el [estimador de costos de la DNRPA](https://www2.jus.gov.ar/site/#!/estimador) y compará el resultado con los módulos de esta nota.
+No convertimos los módulos a pesos, porque su monto en pesos cambia con la UVA aunque la cantidad de módulos no. Para llevarlo a pesos, usá el [estimador de costos de la DNRPA](https://www2.jus.gov.ar/site/#!/estimador) y compará el resultado con los módulos de esta nota.
 
 ## Qué no cambió
 
