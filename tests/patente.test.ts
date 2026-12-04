@@ -57,15 +57,68 @@ describe('calculadora de patente', () => {
     expect(result.installments).toBe(1);
   });
 
-  it('no estima en Tucumán la exención por antigüedad sin el tope oficial', () => {
+  it('exime en Tucumán el modelo 2009 de más de 125 cc por antigüedad', () => {
+    const result = calculatePatent({
+      jurisdiction: 'tucuman',
+      valuation: 3_200_000,
+      year: 2009,
+      displacementCc: 150,
+    });
+    expect(result.kind).toBe('exempt');
+    expect(result.annual).toBe(0);
+    expect(result.message).toMatch(/Art\. 307 inc\. 13 a\)/);
+    expect(result.warning).toBeUndefined();
+  });
+
+  it('no exime en Tucumán el modelo 2010 de más de 125 cc por antigüedad', () => {
     const result = calculatePatent({
       jurisdiction: 'tucuman',
       valuation: 3_200_000,
       year: 2010,
       displacementCc: 150,
     });
-    expect(result.kind).toBe('unconfirmed');
-    expect(result.annual).toBeNull();
+    expect(result.kind).toBe('amount');
+    expect(result.annual).toBe(64_000);
+    expect(result.message).toBeUndefined();
+    expect(result.warning).toBeUndefined();
+  });
+
+  it('sigue eximiendo en Tucumán hasta 125 cc aunque el modelo sea 2009', () => {
+    const result = calculatePatent({
+      jurisdiction: 'tucuman',
+      valuation: 3_200_000,
+      year: 2009,
+      displacementCc: 125,
+    });
+    expect(result.kind).toBe('exempt');
+    expect(result.annual).toBe(0);
+    expect(result.message).toMatch(/125 cc/);
+    expect(result.message).toMatch(/inc\. 12/);
+  });
+
+  it('cobra el 2% en Tucumán a una eléctrica de 15 años o menos', () => {
+    const result = calculatePatent({
+      jurisdiction: 'tucuman',
+      valuation: 3_200_000,
+      year: 2011,
+      displacementCc: 0,
+    });
+    expect(result.kind).toBe('amount');
+    expect(result.annual).toBe(64_000);
+    expect(result.warning).toBeUndefined();
+  });
+
+  it('exime en Tucumán una eléctrica modelo 2009 sin avisar un tope de valor', () => {
+    const result = calculatePatent({
+      jurisdiction: 'tucuman',
+      valuation: 3_200_000,
+      year: 2009,
+      displacementCc: 0,
+    });
+    expect(result.kind).toBe('exempt');
+    expect(result.annual).toBe(0);
+    expect(result.message).toMatch(/Art\. 307 inc\. 13 a\)/);
+    expect(result.warning).toBeUndefined();
   });
 
   it('explica el cobro municipal en la Provincia de Buenos Aires sin calcular un monto', () => {
@@ -112,5 +165,56 @@ describe('calculadora de patente', () => {
     });
     expect(result.kind).toBe('unconfirmed');
     expect(result.annual).toBeNull();
+  });
+
+  it('exime en Córdoba la valuación de exactamente $2.500.000', () => {
+    const result = calculatePatent({
+      jurisdiction: 'cordoba',
+      valuation: 2_500_000,
+      year: 2024,
+      displacementCc: 150,
+    });
+    expect(result.kind).toBe('exempt');
+    expect(result.annual).toBe(0);
+    expect(result.message).toMatch(/Art\. 305 inc\. 4/);
+    expect(result.message).toMatch(/Art\. 58 de la Ley 11\.090/);
+  });
+
+  it('no exime en Córdoba por valuación cuando supera $2.500.000', () => {
+    const result = calculatePatent({
+      jurisdiction: 'cordoba',
+      valuation: 2_500_001,
+      year: 2024,
+      displacementCc: 150,
+    });
+    expect(result.kind).toBe('amount');
+    expect(result.annual).toBe(21_250);
+    expect(result.warning).toMatch(/municipal/i);
+    expect(result.message ?? '').not.toMatch(/305/);
+  });
+
+  it('exime en Córdoba una eléctrica cuya valuación no supera $2.500.000', () => {
+    const result = calculatePatent({
+      jurisdiction: 'cordoba',
+      valuation: 2_500_000,
+      year: 2024,
+      displacementCc: 0,
+    });
+    expect(result.kind).toBe('exempt');
+    expect(result.annual).toBe(0);
+    expect(result.message).toMatch(/Art\. 305 inc\. 4/);
+    expect(result.message).toMatch(/Art\. 58 de la Ley 11\.090/);
+  });
+
+  it('mantiene en Córdoba la exención por modelo del Art. 57', () => {
+    const result = calculatePatent({
+      jurisdiction: 'cordoba',
+      valuation: 3_200_000,
+      year: 2021,
+      displacementCc: 150,
+    });
+    expect(result.kind).toBe('exempt');
+    expect(result.annual).toBe(0);
+    expect(result.message).toMatch(/Art\. 57/);
   });
 });
