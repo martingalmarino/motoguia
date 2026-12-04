@@ -2,10 +2,12 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/editorial/Breadcrumbs.astro';
 import ArticleToc from '../../components/editorial/ArticleToc.astro';
+import BlogPostList from '../../components/editorial/BlogPostList.astro';
 import MotorcycleCard from '../../components/catalog/MotorcycleCard.astro';
 import AdSlot from '../../components/monetization/AdSlot.astro';
 import { authorPath, blogPostPath, paths } from '../../config/site';
 import { getPublishedBlogPosts, getPublishedMotorcycles, render } from '../../lib/content/catalog';
+import { selectRelatedPosts, type RelatedPostCandidate } from '../../lib/content/related-posts';
 import { formatDate, isoDate } from '../../lib/format';
 import { breadcrumbLd, newsArticleLd } from '../../lib/seo/jsonld';
 import { getImage } from 'astro:assets';
@@ -49,6 +51,25 @@ const related = entry.data.relatedMotorcycles
   .map((id) => motos.find((moto) => moto.data.id === id))
   .filter((moto): moto is (typeof motos)[number] => Boolean(moto))
   .slice(0, 3);
+
+const publishedPosts = await getPublishedBlogPosts();
+
+function asRelatedCandidate(post: (typeof publishedPosts)[number] | typeof entry): RelatedPostCandidate {
+  return {
+    id: post.id,
+    pubDate: post.data.pubDate,
+    status: post.data.status,
+    category: post.data.category,
+    tags: post.data.tags,
+    relatedMotorcycles: post.data.relatedMotorcycles,
+  };
+}
+
+const relatedPosts = selectRelatedPosts(asRelatedCandidate(entry), publishedPosts.map(asRelatedCandidate))
+  .flatMap((candidate) => {
+    const post = publishedPosts.find((item) => item.id === candidate.id);
+    return post ? [post] : [];
+  });
 
 const authorSlug = entry.data.author
   .toLowerCase()
@@ -157,6 +178,19 @@ const authorUrl = authorPath(authorSlug);
               <MotorcycleCard entry={moto} />
             ))}
           </div>
+        </section>
+      )
+    }
+
+    {
+      relatedPosts.length > 0 && (
+        <section class="section" aria-labelledby="posts-relacionados">
+          <div class="section-heading">
+            <div>
+              <h2 id="posts-relacionados">Posts relacionados</h2>
+            </div>
+          </div>
+          <BlogPostList posts={relatedPosts} />
         </section>
       )
     }
