@@ -41,7 +41,7 @@ status: published
 indexable: true
 ---
 
-Desde el 2 de diciembre cambió lo que cobra el Registro del Automotor por los trámites de una moto. La Resolución 586/2026 del Ministerio de Justicia sube el mínimo de la inscripción inicial tradicional de 21 a 30 MRPA y el arancel de las placas metálicas adicionales, de 10 a 18. A la vez, crea una tarifa más baja, del 0,80% del valor, para lo que se pida por RUNA.
+Desde el 2 de diciembre cambió lo que cobra el Registro del Automotor por los trámites de una moto. La Resolución 586/2026 del Ministerio de Justicia sube el mínimo de la inscripción inicial tradicional de 21 a 30 MRPA y el arancel de las placas metálicas adicionales, de 10 a 18. A la vez, crea una tarifa más baja, del 0,80% del valor, para lo que se pida por RUNA (Registro Único Nacional del Automotor).
 
 El MRPA es el Módulo de Registro de la Propiedad del Automotor, la unidad con la que se fijan los aranceles de los trámites del Registro. Vale 0,5 UVA (Unidad de Valor Adquisitivo del BCRA) y se actualiza cada cuatro meses, según la Resolución 308/2026.
 
@@ -66,19 +66,19 @@ El aumento de las placas se aplica a las que se piden aparte. Las de la primera 
 
 ## Qué cuesta menos: los trámites por RUNA
 
-La resolución explica el motivo: la DNRPA amplió el sistema RUNA para gestionar de forma íntegramente digital y remota las transferencias, y un trámite digital tiene menor costo operativo para los Registros. Por eso fija aranceles diferenciales para las inscripciones iniciales y las transferencias que se peticionen por ahí.
+La resolución explica el motivo: la DNRPA amplió el sistema RUNA para gestionar de forma íntegramente digital y remota las transferencias, sin necesidad de ir a una oficina registral, y un trámite totalmente digital tiene menor costo operativo para los Registros. Por eso fija aranceles diferenciales para las inscripciones iniciales y las transferencias que se peticionen por ahí. En el cuadro, «tradicional» es la inscripción inicial o la transferencia que no se pide por RUNA: esas siguen en el 1% del valor.
 
 La diferencia es del 20%: 0,80% del valor en lugar del 1%, y un mínimo de 24 MRPA en lugar de 30 para inscribir, o de 12 en lugar de 15 para transferir. En la inscripción inicial y en la transferencia por RUNA, la cédula que se expide es digital.
 
-Si vas a comprar una 0 km, en nuestra [guía para patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/) contamos que la concesionaria carga la venta en RUNA. El mínimo de 21 MRPA que figura ahí es el del cuadro anterior. Preguntale por qué vía va a presentar el trámite, porque de eso depende qué fila te toca. La resolución no detalla los pasos de la transferencia remota, así que confirmá en tu Registro cómo se pide.
+Si vas a comprar una 0 km, en nuestra [guía para patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/) contamos que la concesionaria carga la venta en RUNA. Preguntale por qué vía va a presentar el trámite, porque de eso depende qué fila te toca. La resolución no detalla los pasos de la transferencia remota, así que confirmá en tu Registro cómo se pide.
 
 ## Cuándo pagás el mínimo y cuándo el 1%
 
 El arancel es un porcentaje del valor, pero no baja del mínimo. Al inscribir, el valor es el precio de la factura, con gastos e impuestos, o el de la tabla de valuación de la DNRPA, el que resulte mayor. Al transferir, es el de esa tabla o el declarado en el formulario 08, también el mayor.
 
-Si dividís cada mínimo por su porcentaje, ves desde qué valor, medido en módulos, rige el porcentaje: 3.000 MRPA para inscribir (30 al 1% o 24 al 0,80%) y 1.500 MRPA para transferir (15 al 1% o 12 al 0,80%). Antes del 2 de diciembre, el umbral para inscribir era de 2.100 MRPA. Es un cálculo nuestro sobre el anexo.
+Para saber si pagás el mínimo o el porcentaje, mirá el valor de la moto medido en módulos. Al inscribir, el corte está en 3.000 MRPA. Hasta ese valor, pagás el mínimo: 30 MRPA por la vía tradicional o 24 MRPA por RUNA. Por encima de 3.000 MRPA, pagás el porcentaje: 1% por la vía tradicional o 0,80% por RUNA. Al transferir, el corte está en 1.500 MRPA: hasta ese valor se paga el mínimo (15 MRPA en la vía tradicional o 12 MRPA por RUNA) y por encima, el porcentaje (1% o 0,80%). Esos cortes son un cálculo nuestro sobre el anexo: salen de dividir cada mínimo por su porcentaje.
 
-Eso significa que la suba del mínimo pega en las motos de menor valor. Si el valor de tu moto, medido en módulos, supera los 3.000, por la vía tradicional pagás el 1% y por RUNA el 0,80%. Entre 2.100 y 3.000, antes la inscripción tradicional cobraba el 1% y ahora cobra el mínimo de 30 MRPA.
+Antes del 2 de diciembre, el corte para inscribir era de 2.100 MRPA, porque el mínimo tradicional era 21. La suba del mínimo pega en las motos de menor valor: si el valor está entre 2.100 y 3.000 MRPA, antes la inscripción tradicional cobraba el 1% y ahora cobra el mínimo de 30 MRPA.
 
 No convertimos los módulos a pesos, porque su monto en pesos cambia con la UVA aunque la cantidad de módulos no. Para llevarlo a pesos, usá el [estimador de costos de la DNRPA](https://www2.jus.gov.ar/site/#!/estimador) y compará el resultado con los módulos de esta nota.
 
