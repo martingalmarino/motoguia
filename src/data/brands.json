@@ -221,6 +221,7 @@
     "importer": null,
     "chineseHub": true,
     "website": "https://www.morbidelli.com/ar-es/",
+    "logo": { "src": "/images/marcas/morbidelli.png", "width": 672, "height": 162, "sourceUrl": "https://www.morbidelli.com/_nuxt/morbidelli-dark.CUzgpJZS.png" },
     "sourceIds": ["morbidelli-ar", "morbidelli-about"]
   },
   {
@@ -232,6 +233,7 @@
     "importer": null,
     "chineseHub": false,
     "website": "https://www.triumphmotorcycles.com.ar/",
+    "logo": { "src": "/images/marcas/triumph.svg", "width": 400, "height": 83, "sourceUrl": "https://www.triumphmotorcycles.com.ar/img/triumph_logo.svg" },
     "sourceIds": ["triumph-ar"]
   }
 ]
