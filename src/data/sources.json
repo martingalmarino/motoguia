@@ -1957,4 +1957,305 @@
         "precio-zanella-zb-110"
       ]
     }
+,
+    {
+      "id": "benelli-ar",
+      "title": "Benelli Argentina",
+      "url": "https://www.benelli.com/ar-es/",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "benelli"
+      ]
+    },
+    {
+      "id": "benelli-about",
+      "title": "Acerca de Benelli",
+      "url": "https://www.benelli.com/ar-es/about-us",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "benelli-origen"
+      ]
+    },
+    {
+      "id": "benelli-trk-902-xplorer",
+      "title": "Benelli TRK 902 Xplorer",
+      "url": "https://www.benelli.com/es-es/products/trk-902-xplorer",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "ES",
+      "supports": [
+        "trk-902-x"
+      ]
+    },
+    {
+      "id": "benelli-trk-902-stradale",
+      "title": "Benelli TRK 902 Stradale",
+      "url": "https://www.benelli.com/es-es/products/trk-902-stradale",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "ES",
+      "supports": [
+        "trk-902-stradale"
+      ]
+    },
+    {
+      "id": "benelli-bkx-300",
+      "title": "Benelli BKX 300",
+      "url": "https://www.benelli.com/es-es/products/bkx-300",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "ES",
+      "supports": [
+        "bkx-300"
+      ]
+    },
+    {
+      "id": "keeway-ar",
+      "title": "Keeway Argentina",
+      "url": "https://www.keeway.com/ar-es/",
+      "publisher": "Keeway",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "keeway"
+      ]
+    },
+    {
+      "id": "keeway-about",
+      "title": "Acerca de Keeway",
+      "url": "https://www.keeway.com/ar-es/about-us",
+      "publisher": "Keeway",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "keeway-origen"
+      ]
+    },
+    {
+      "id": "keeway-c-02pro",
+      "title": "Keeway C-02 PRO",
+      "url": "https://www.keeway.com/ar-es/products/c-02-pro",
+      "publisher": "Keeway Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "c-02pro"
+      ]
+    },
+    {
+      "id": "morbidelli-ar",
+      "title": "Morbidelli Argentina",
+      "url": "https://www.morbidelli.com/ar-es/",
+      "publisher": "Morbidelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "morbidelli"
+      ]
+    },
+    {
+      "id": "morbidelli-about",
+      "title": "Acerca de Morbidelli",
+      "url": "https://www.morbidelli.com/ar-es/about-us",
+      "publisher": "Morbidelli",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "morbidelli-origen"
+      ]
+    },
+    {
+      "id": "morbidelli-nz250",
+      "title": "Morbidelli NZ250",
+      "url": "https://www.morbidelli.com/ar-es/products/morbidelli-nz250",
+      "publisher": "Morbidelli Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "nz250"
+      ]
+    },
+    {
+      "id": "triumph-ar",
+      "title": "Triumph Motorcycles Argentina",
+      "url": "https://www.triumphmotorcycles.com.ar/",
+      "publisher": "Triumph Motorcycles",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "triumph"
+      ]
+    },
+    {
+      "id": "triumph-tiger-900-alpine",
+      "title": "Triumph Tiger 900 Alpine Edition",
+      "url": "https://www.triumphmotorcycles.com.ar/bikes/adventure/tiger/tiger-900-alpine-edition",
+      "publisher": "Triumph Motorcycles Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "tiger-900-alpine"
+      ]
+    },
+    {
+      "id": "triumph-tiger-900-desert",
+      "title": "Triumph Tiger 900 Desert Edition",
+      "url": "https://www.triumphmotorcycles.com.ar/bikes/adventure/tiger/tiger-900-desert-edition",
+      "publisher": "Triumph Motorcycles Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "tiger-900-desert"
+      ]
+    },
+    {
+      "id": "triumph-tiger-1200-alpine",
+      "title": "Triumph Tiger 1200 Alpine Edition",
+      "url": "https://www.triumphmotorcycles.com.ar/bikes/adventure/tiger/tiger-1200-alpine-edition",
+      "publisher": "Triumph Motorcycles Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "tiger-1200-alpine"
+      ]
+    },
+    {
+      "id": "triumph-tiger-1200-desert",
+      "title": "Triumph Tiger 1200 Desert Edition",
+      "url": "https://www.triumphmotorcycles.com.ar/bikes/adventure/tiger/tiger-1200-desert-edition",
+      "publisher": "Triumph Motorcycles Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "tiger-1200-desert"
+      ]
+    },
+    {
+      "id": "hero-hunk-250r",
+      "title": "Hero Hunk 250R",
+      "url": "https://heromotos.com.ar/urbanas/hunk-250r/",
+      "publisher": "Hero Argentina",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "hunk-250r"
+      ]
+    },
+    {
+      "id": "corven-energy-110-max",
+      "title": "Corven Energy 110 Max",
+      "url": "https://corvenmotos.com.ar/energy-110-max/",
+      "publisher": "Corven Motos",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "energy-110-max"
+      ]
+    },
+    {
+      "id": "corven-energy-110-max-pdf",
+      "title": "Ficha técnica Corven Energy 110 Max (PDF)",
+      "url": "https://corvenmotos.com.ar/wp-content/uploads/2026/10/Ficha-Tecnica-Corven-Energy-110-Max-1.pdf",
+      "publisher": "Corven Motos",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "energy-110-max-specs"
+      ]
+    },
+    {
+      "id": "lanacion-corven-energy-max-2026-11",
+      "title": "Corven actualizó una de sus motos que cuesta poco más de $2 millones",
+      "url": "https://www.lanacion.com.ar/autos/corven-actualizo-una-de-sus-motos-que-cuesta-poco-mas-de-2-millones-nid02112026/",
+      "publisher": "La Nación",
+      "publishedAt": "2026-11-02",
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "precio-corven-energy-110-max"
+      ]
+    },
+    {
+      "id": "eleconomista-corven-energy-max-2026-10",
+      "title": "Se renovó una de las motos más vendidas del mercado",
+      "url": "https://eleconomista.com.ar/autos/se-renovo-una-motos-mas-vendidas-mercado-cambio-cuanto-sale-n99242",
+      "publisher": "El Economista",
+      "publishedAt": "2026-10-27",
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "precio-corven-energy-110-max"
+      ]
+    },
+    {
+      "id": "lamoto-corven-energy-max-2026-10",
+      "title": "Corven Energy Max, nueva CUB 110 con Full LED y CBS",
+      "url": "https://lamoto.com.ar/lanzamientos/corven-energy-max-nueva-cub-110-con-full-led-cbs-y-precio-confirmado-en-argentina/",
+      "publisher": "La Moto",
+      "publishedAt": "2026-10-27",
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "precio-corven-energy-110-max"
+      ]
+    },
+    {
+      "id": "zanella-zb-125-sport",
+      "title": "Zanella ZB 125 SPORT",
+      "url": "https://zanellaglobal.com/ar/producto/zb-125-sport/",
+      "publisher": "Zanella",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "zb-125-sport"
+      ]
+    },
+    {
+      "id": "zanella-zb-125-sport-pdf",
+      "title": "Ficha técnica Zanella ZB 125 SPORT 2025 (PDF)",
+      "url": "https://zanellaglobal.com/ar/wp-content/uploads/2025/08/FT-ZB-125-SPORT-2025_.pdf",
+      "publisher": "Zanella",
+      "publishedAt": null,
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "zb-125-sport-specs"
+      ]
+    },
+    {
+      "id": "automundo-zanella-zb-2026-11",
+      "title": "Zanella renovó sus motos ZB: qué cambia y qué se mantiene",
+      "url": "https://automundo.com.ar/zanella-zb-110-125-renovacion-precios-2026/",
+      "publisher": "Automundo",
+      "publishedAt": "2026-11-07",
+      "accessedAt": "2026-12-04",
+      "countryScope": "AR",
+      "supports": [
+        "precio-zanella-zb-125-sport"
+      ]
+    }
   ]

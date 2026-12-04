@@ -187,5 +187,51 @@
     "website": "https://cfmotoargentina.com.ar/",
     "logo": { "src": "/images/marcas/cfmoto.png", "width": 1200, "height": 256, "sourceUrl": "https://cfmotoargentina.com.ar/wp-content/uploads/2026/10/logo-cfmoto-scaled.webp" },
     "sourceIds": ["cfmoto-ar", "cfmoto-sobre"]
+  },
+  {
+    "id": "benelli",
+    "name": "Benelli",
+    "slug": "benelli",
+    "originCountry": "IT",
+    "originNote": "El sitio de Benelli dice que en 2005 la marca fue adquirida por Keeway y por Qianjiang. Qianjiang se hizo cargo de la producción, y Keeway dirigió la administración, el diseño y la comercialización desde Pesaro. El Centro Stile está en Pesaro (Italia) desde 2015.",
+    "importer": null,
+    "chineseHub": true,
+    "website": "https://www.benelli.com/ar-es/",
+    "logo": { "src": "/images/marcas/benelli.svg", "width": 992, "height": 219, "sourceUrl": "https://www.benelli.com/brand/horizontal-logo-black.svg" },
+    "sourceIds": ["benelli-ar", "benelli-about"]
+  },
+  {
+    "id": "keeway",
+    "name": "Keeway",
+    "slug": "keeway",
+    "originCountry": "HU",
+    "originNote": "El sitio del grupo dice que Keeway Motorcycles fue fundada en Hungría en 1999, y que el grupo tiene filiales en Italia, España, Hungría, Alemania, Estados Unidos y China.",
+    "importer": null,
+    "chineseHub": true,
+    "website": "https://www.keeway.com/ar-es/",
+    "logo": { "src": "/images/marcas/keeway.svg", "width": 176, "height": 22, "sourceUrl": "https://www.keeway.com/ar-es/" },
+    "sourceIds": ["keeway-ar", "keeway-about"]
+  },
+  {
+    "id": "morbidelli",
+    "name": "Morbidelli",
+    "slug": "morbidelli",
+    "originCountry": "IT",
+    "originNote": "El sitio del grupo dice que en 2024 Keeway Group adquirió Morbidelli a través de MBP, con sede en Bolonia (Italia).",
+    "importer": null,
+    "chineseHub": true,
+    "website": "https://www.morbidelli.com/ar-es/",
+    "sourceIds": ["morbidelli-ar", "morbidelli-about"]
+  },
+  {
+    "id": "triumph",
+    "name": "Triumph",
+    "slug": "triumph",
+    "originCountry": "GB",
+    "originNote": "La descripción del sitio de Triumph Motorcycles Argentina dice «Made in Hinckley». Hinckley está en el Reino Unido. El sitio no publica la razón social del importador.",
+    "importer": null,
+    "chineseHub": false,
+    "website": "https://www.triumphmotorcycles.com.ar/",
+    "sourceIds": ["triumph-ar"]
   }
 ]
