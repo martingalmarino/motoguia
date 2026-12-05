@@ -5,7 +5,7 @@ import { formatArs } from '../format';
 export const FISCAL_YEAR = 2026;
 
 export const DNRPA_VALUATION_URL = 'https://www.dnrpa.gov.ar/portal_dnrpa/valuaciones2';
-export const DNRPA_VALUATION_CITE = 'Valuación: tabla DNRPA vigente desde 01/11/2026 (DN 00160/2026)';
+export const DNRPA_VALUATION_CITE = 'Valuación: tabla DNRPA vigente desde 01/12/2026 (DN 00160/2026)';
 
 export type PatentLine = { label: string; amount: number } | { label: string; text: string };
 
