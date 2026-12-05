@@ -24,7 +24,7 @@ price:
   maxARS: 4020800
   priceType: list
   includesRegistration: null
-  observedAt: 2026-11-05
+  observedAt: 2026-12-05
   sourceIds:
     - honda-wave
 engine:
