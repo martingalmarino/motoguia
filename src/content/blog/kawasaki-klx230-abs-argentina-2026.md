@@ -112,7 +112,7 @@ Con 233 cc, la KLX230 entra en la clase A 1.3, la de motos de más de 150 cc y h
 
 ## Nuestra lectura
 
-La KLX230 ABS llega a un segmento en el que Honda tiene la XR190L y la Tornado, y en el que Hero ofrece la Xpulse 200 4V. Lo que la diferencia en los papeles es la rueda de 21 pulgadas, las suspensiones largas y el ABS delantero que se apaga para la tierra. En contra juega un asiento alto para quien no tiene buena talla. Lo que falta para compararla bien es el precio de lista publicado por la marca: cuando Kawasaki lo suba a su sitio, vas a poder ver de verdad dónde queda entre la XR190L y la Tornado.
+La KLX230 ABS llega a un segmento en el que Honda tiene la XR190L y la Tornado, y en el que Hero ofrece la Xpulse 200 4V. Lo que la diferencia en los papeles es la rueda de 21 pulgadas, las suspensiones largas y el ABS delantero que se apaga para la tierra. En contra juega un asiento alto para quien no tiene buena talla. Lo que falta para compararla bien es el precio de lista publicado por la marca: cuando Kawasaki lo suba a su sitio, vas a poder ver de verdad cómo queda frente a la XR190L y la Tornado.
 
 ---
 
