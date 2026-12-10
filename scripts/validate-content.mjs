@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { validateConcesionariasDir } from '../src/lib/concesionarias/schema.ts';
 
 const root = process.cwd();
 const errors = [];
@@ -146,6 +147,8 @@ for (const file of motorcycles.filter((name) => name.endsWith('.md'))) {
   const days = Math.floor((Date.now() - Date.parse(observedAt)) / 86_400_000);
   if (days > STALE_WARNING_DAYS) warnings.push(`${file}: price observed ${days} days ago (${observedAt})`);
 }
+errors.push(...validateConcesionariasDir(join(root, 'src/data/concesionarias'), join(root, 'src/data/brands.json')));
+
 if (warnings.length) console.warn(`validate-content warnings:\n${warnings.join('\n')}`);
 
 if (errors.length) {

@@ -18,7 +18,8 @@
     "launch-check": "node scripts/launch-check.mjs",
     "og": "node scripts/build-og.mjs",
     "prices": "node scripts/update-prices.mjs",
-    "valuacion:dnrpa": "node scripts/build-dnrpa-valuacion.mjs"
+    "valuacion:dnrpa": "node scripts/build-dnrpa-valuacion.mjs",
+    "concesionarias": "node scripts/concesionarias/build.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "^4.0.19",

@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "honda",
+    "nombre": "Honda",
+    "fuente_nombre": "Honda Motos",
+    "fuente_url": "https://motos.honda.com.ar/concesionarios/",
+    "brand_id": "honda"
+  },
+  {
+    "slug": "yamaha",
+    "nombre": "Yamaha",
+    "fuente_nombre": "Yamaha Motor Argentina",
+    "fuente_url": "https://www.yamaha-motor.com.ar/concesionarios/listar",
+    "brand_id": "yamaha"
+  },
+  {
+    "slug": "gilera",
+    "nombre": "Gilera",
+    "fuente_nombre": "Gilera",
+    "fuente_url": "https://gilera.com.ar/concesionarios/",
+    "brand_id": "gilera"
+  },
+  {
+    "slug": "hero",
+    "nombre": "Hero",
+    "fuente_nombre": "Hero Motos",
+    "fuente_url": "https://heromotos.com.ar/tiendas-y-talleres/",
+    "brand_id": "hero"
+  },
+  {
+    "slug": "corven",
+    "nombre": "Corven",
+    "fuente_nombre": "Corven Motos",
+    "fuente_url": "https://corvenmotos.com.ar/concesionarios/",
+    "brand_id": "corven"
+  },
+  {
+    "slug": "mondial",
+    "nombre": "Mondial",
+    "fuente_nombre": "Mondial",
+    "fuente_url": "https://mondial.com.ar/concesionarios/",
+    "brand_id": "mondial"
+  },
+  {
+    "slug": "bajaj",
+    "nombre": "Bajaj",
+    "fuente_nombre": "Bajaj",
+    "fuente_url": "https://bajaj.com.ar/concesionarios/",
+    "brand_id": "bajaj"
+  },
+  {
+    "slug": "sunra",
+    "nombre": "SUNRA",
+    "fuente_nombre": "SUNRA Argentina",
+    "fuente_url": "https://sunra.com.ar/concesionarios-arg/",
+    "brand_id": "sunra"
+  },
+  {
+    "slug": "kawasaki",
+    "nombre": "Kawasaki",
+    "fuente_nombre": "Kawasaki Argentina",
+    "fuente_url": "https://kawasaki.ar/concesionarios/",
+    "brand_id": null
+  }
+]
