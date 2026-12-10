@@ -115,6 +115,22 @@ describe('textos públicos', () => {
     expect(partesTelefono('3492/429482')).toEqual([{ text: '3492/429482', tel: '3492429482' }]);
   });
 
+  it('antepone el 11 a un número de 8 dígitos en CABA y Buenos Aires', () => {
+    expect(partesTelefono('4483-1775', 'caba')).toEqual([{ text: '4483-1775', tel: '+541144831775' }]);
+    expect(partesTelefono('4483-1775', 'buenos-aires')).toEqual([{ text: '4483-1775', tel: '+541144831775' }]);
+    expect(partesTelefono('4250-0923 / 4250-4042', 'caba')).toEqual([
+      { text: '4250-0923', tel: '+541142500923' },
+      { text: ' / ', tel: null },
+      { text: '4250-4042', tel: '+541142504042' },
+    ]);
+    expect(partesTelefono('4250-0923 / 4250-4042', 'buenos-aires')).toEqual([
+      { text: '4250-0923', tel: '+541142500923' },
+      { text: ' / ', tel: null },
+      { text: '4250-4042', tel: '+541142504042' },
+    ]);
+    expect(partesTelefono('4483-1775', 'cordoba')).toEqual([{ text: '4483-1775', tel: null }]);
+  });
+
   it('normaliza la clave de localidad y elige la variante más frecuente', () => {
     expect(claveLocalidad('Córdoba')).toBe('cordoba');
     expect(claveLocalidad('CORDOBA')).toBe('cordoba');
@@ -236,13 +252,14 @@ describe('páginas de concesionarias', () => {
     const telefonos = slugsMarca().flatMap((slug) => {
       const filas = JSON.parse(readFileSync(join(process.cwd(), 'src/data/concesionarias', `${slug}.json`), 'utf8')) as {
         telefono: string | null;
+        provincia: string;
       }[];
-      return filas.flatMap((fila) => (fila.telefono ? [fila.telefono] : []));
+      return filas.flatMap((fila) => (fila.telefono ? [{ telefono: fila.telefono, provincia: fila.provincia }] : []));
     });
     expect(telefonos.length).toBeGreaterThan(800);
     let sinEnlace = 0;
-    for (const telefono of telefonos) {
-      const partes = partesTelefono(telefono);
+    for (const { telefono, provincia } of telefonos) {
+      const partes = partesTelefono(telefono, provincia);
       expect(partes.map((parte) => parte.text).join('')).toBe(telefono);
       for (const parte of partes) {
         if (parte.tel) {
@@ -258,7 +275,7 @@ describe('páginas de concesionarias', () => {
         expect(partes.some((parte) => parte.tel?.includes(telefono.replace(/\D/g, '')))).toBe(false);
       }
     }
-    expect(sinEnlace).toBe(48);
+    expect(sinEnlace).toBe(19);
   });
 
   it('cita una fuente por marca con la fecha en formato corto', () => {

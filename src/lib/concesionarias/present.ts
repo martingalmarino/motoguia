@@ -72,8 +72,9 @@ const SEPARADOR_DURO = /\s*(?:\/+|\||\by\b)\s*/gi;
  * Si el número que sigue a "/", "-" o espacio tiene el mismo largo que la parte
  * local del anterior, hereda su código de área. Sin ese código no hay enlace.
  * "3492/429482" (sin espacios, 10 dígitos al unirlo) es un solo número.
+ * En CABA y Buenos Aires, un número de exactamente 8 dígitos se enlaza con +5411.
  */
-export function partesTelefono(value: string): ParteTelefono[] {
+export function partesTelefono(value: string, provincia?: string | null): ParteTelefono[] {
   const corte = EXTENSION.exec(value);
   const cuerpo = corte ? value.slice(0, corte.index) : value;
   const extension = corte ? value.slice(corte.index) : '';
@@ -84,7 +85,7 @@ export function partesTelefono(value: string): ParteTelefono[] {
   }
   if (tokenMixto(cuerpo)) return [{ text: value, tel: null }];
 
-  const partes = partirCuerpo(cuerpo);
+  const partes = partirCuerpo(cuerpo, provincia);
   if (extension) partes.push({ text: extension, tel: null });
   if (!partes.some((parte) => parte.tel)) return [{ text: value, tel: null }];
 
@@ -303,7 +304,16 @@ function gruposPorEspacio(texto: string): Grupo[] {
   return grupos;
 }
 
-function resolverGrupo(grupo: Grupo, sigue: boolean, base: { actual: BaseNumero | null }): ParteTelefono {
+function provinciaConArea11(provincia: string | null | undefined): boolean {
+  return provincia === 'caba' || provincia === 'buenos-aires';
+}
+
+function resolverGrupo(
+  grupo: Grupo,
+  sigue: boolean,
+  base: { actual: BaseNumero | null },
+  provincia?: string | null,
+): ParteTelefono {
   const cantidad = grupo.digits.length;
   if (cantidad < 6 || cantidad > 15) return { text: grupo.text, tel: null };
   if (sigue && cantidad < 10 && base.actual) {
@@ -311,16 +321,30 @@ function resolverGrupo(grupo: Grupo, sigue: boolean, base: { actual: BaseNumero 
     if (area && area.length + cantidad >= 10 && area.length + cantidad <= 15) {
       return { text: grupo.text, tel: area + grupo.digits };
     }
-    return { text: grupo.text, tel: null };
+    return enlaceOchoDigitos(grupo, provincia);
   }
   if (cantidad >= 10) {
     base.actual = { text: grupo.text, digits: grupo.digits };
     return { text: grupo.text, tel: grupo.digits };
   }
+  return enlaceOchoDigitos(grupo, provincia);
+}
+
+/** En CABA y Buenos Aires, 8 dígitos son la parte local: el enlace lleva +5411. */
+function enlaceOchoDigitos(grupo: Grupo, provincia?: string | null): ParteTelefono {
+  if (grupo.digits.length === 8 && provinciaConArea11(provincia)) {
+    return { text: grupo.text, tel: `+5411${grupo.digits}` };
+  }
   return { text: grupo.text, tel: null };
 }
 
-function emitirGrupos(texto: string, corto: boolean, base: { actual: BaseNumero | null }, partes: ParteTelefono[]): void {
+function emitirGrupos(
+  texto: string,
+  corto: boolean,
+  base: { actual: BaseNumero | null },
+  partes: ParteTelefono[],
+  provincia?: string | null,
+): void {
   const grupos = gruposPorEspacio(texto);
   let cursor = 0;
   let sigue = corto;
@@ -330,7 +354,7 @@ function emitirGrupos(texto: string, corto: boolean, base: { actual: BaseNumero 
       partes.push({ text: grupo.text, tel: null });
       sigue = true;
     } else {
-      partes.push(resolverGrupo(grupo, sigue, base));
+      partes.push(resolverGrupo(grupo, sigue, base, provincia));
       if (digitosDe(grupo.text).length >= 6) sigue = base.actual !== null;
     }
     cursor = grupo.rawEnd;
@@ -338,7 +362,7 @@ function emitirGrupos(texto: string, corto: boolean, base: { actual: BaseNumero 
   if (cursor < texto.length) partes.push({ text: texto.slice(cursor), tel: null });
 }
 
-function partirCuerpo(cuerpo: string): ParteTelefono[] {
+function partirCuerpo(cuerpo: string, provincia?: string | null): ParteTelefono[] {
   const partes: ParteTelefono[] = [];
   const base: { actual: BaseNumero | null } = { actual: null };
   for (const trozo of partirEnTrozos(cuerpo)) {
@@ -348,7 +372,7 @@ function partirCuerpo(cuerpo: string): ParteTelefono[] {
     }
     for (const sub of etiquetasYNumeros(trozo.text)) {
       if (sub.kind === 'label') partes.push({ text: sub.text, tel: null });
-      else emitirGrupos(sub.text, trozo.corto, base, partes);
+      else emitirGrupos(sub.text, trozo.corto, base, partes, provincia);
     }
   }
   return partes;

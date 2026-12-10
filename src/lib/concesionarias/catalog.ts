@@ -180,7 +180,7 @@ function aVista(registro: Registro, marca: MarcaRef): LocalVista {
     direccion: textoPublico(registro.direccion),
     localidad: textoPublico(registro.localidad),
     localidadClave: claveLocalidad(registro.localidad),
-    telefono: registro.telefono ? partesTelefono(registro.telefono) : null,
+    telefono: registro.telefono ? partesTelefono(registro.telefono, registro.provincia) : null,
     web,
     horario: textoPublico(registro.horario),
     servicios: textoServicios(registro.servicios),
