@@ -2257,5 +2257,97 @@
       "supports": [
         "precio-zanella-zb-125-sport"
       ]
+    },
+    {
+      "id": "resolucion-381-2008",
+      "title": "Resolución 381/2008: cascos de provisión obligatoria en la categoría L",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/resolucion-381-2008-147595/texto",
+      "publisher": "Argentina.gob.ar",
+      "publishedAt": "2008-11-24",
+      "accessedAt": "2026-12-10",
+      "countryScope": "AR",
+      "supports": [
+        "casco-lcm-categoria-l"
+      ]
+    },
+    {
+      "id": "ley-13927-texto-senado-ba",
+      "title": "Ley 13.927 de la Provincia de Buenos Aires, texto actualizado (Senado)",
+      "url": "https://legislativa.senado-ba.gov.ar/Carpeta_Sel_Normativas/11972-textosistematizado.pdf",
+      "publisher": "Senado de la Provincia de Buenos Aires",
+      "publishedAt": null,
+      "accessedAt": "2026-12-10",
+      "countryScope": "AR",
+      "supports": [
+        "casco-pba-art48",
+        "patente-casco-pba",
+        "combustible-casco-pba"
+      ]
+    },
+    {
+      "id": "oms-cascos-2023-04-05",
+      "title": "New WHO guide aims to boost the use of life-saving helmets for motorcycle riders",
+      "url": "https://www.who.int/news/item/05-04-2023-new-who-guide-aims-to-boost-the-use-of-life-saving-helmets-for-motorcycle-riders",
+      "publisher": "Organización Mundial de la Salud",
+      "publishedAt": "2023-04-05",
+      "accessedAt": "2026-12-10",
+      "countryScope": "INT",
+      "supports": [
+        "oms-casco-riesgo-muerte"
+      ]
+    },
+    {
+      "id": "unece-reglamento-22-rev5",
+      "title": "Reglamento ONU n.º 22, revisión 5: cascos de protección para motos y ciclomotores",
+      "url": "https://unece.org/sites/default/files/2025-05/R022r5e%20%282%29.pdf",
+      "publisher": "CEPE / Naciones Unidas",
+      "publishedAt": "2021-08-24",
+      "accessedAt": "2026-12-10",
+      "countryScope": "INT",
+      "supports": [
+        "ece-r22-tipos",
+        "ece-r22-marcado",
+        "ece-r22-serie-06"
+      ]
+    },
+    {
+      "id": "arai-garantia",
+      "title": "Warranty Information",
+      "url": "https://www.araiamericas.com/warranty-information",
+      "publisher": "Arai Helmet Americas",
+      "publishedAt": null,
+      "accessedAt": "2026-12-10",
+      "countryScope": "INT",
+      "supports": [
+        "arai-reemplazo-cinco-anos"
+      ]
+    },
+    {
+      "id": "arai-instrucciones",
+      "title": "Instrucciones generales de uso del casco Arai",
+      "url": "https://www.araiamericas.com/sites/default/files/2021-05/General%20Instructions%20Mult-Language.pdf",
+      "publisher": "Arai Helmet Americas",
+      "publishedAt": null,
+      "accessedAt": "2026-12-10",
+      "countryScope": "INT",
+      "supports": [
+        "arai-ajuste",
+        "arai-impacto",
+        "arai-eps"
+      ]
+    },
+    {
+      "id": "shoei-instrucciones-seguridad",
+      "title": "Safety instructions for proper usage of your helmet",
+      "url": "https://www.shoei.com/user-manual/docs/317-safety-instructions.pdf",
+      "publisher": "Shoei",
+      "publishedAt": "2025-07-01",
+      "accessedAt": "2026-12-10",
+      "countryScope": "INT",
+      "supports": [
+        "shoei-medida-cabeza",
+        "shoei-un-impacto",
+        "shoei-reemplazo-tres-anos"
+      ]
     }
   ]
