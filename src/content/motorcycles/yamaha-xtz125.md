@@ -19,11 +19,11 @@ manufacturingCountry: null
 assemblyCountry: null
 importer: Yamaha Motor Argentina S.A.
 price:
-  minARS: 5787300
-  maxARS: 5787300
+  minARS: 5903000
+  maxARS: 5903000
   priceType: list
   includesRegistration: false
-  observedAt: 2026-11-07
+  observedAt: 2026-12-10
   sourceIds:
     - yamaha-xtz125
 engine:
@@ -99,7 +99,7 @@ seoDescription: "Yamaha XTZ125: trail de 124 cc con carburador, caja de 5, disco
 licenceHint: "124 cc, clase A 1.2 según ANSV."
 warranty: "La ficha muestra la insignia de 5 años. No publica kilómetros ni si cubre esta trail."
 dataNotes:
-  - "Yamaha publica el monto como precio de lista, con vigencia hasta el 30 de noviembre de 2026. Incluye IVA e impuestos internos si corresponden, y no incluye flete, seguro ni gastos registrales. Observado el 7 de noviembre de 2026."
+  - "Yamaha publica el monto como precio de lista, con vigencia hasta el 31 de diciembre de 2026. Incluye IVA e impuestos internos si corresponden, y no incluye flete, seguro ni gastos registrales. Observado el 10 de diciembre de 2026."
   - "La ficha del modelo muestra la insignia de 5 años y no publica un tope de kilómetros. La página de lanzamiento de la Crypton Finn, que el 1 de diciembre de 2026 ya no está en línea, decía 5 años o 36.000 km y excluía los vehículos fuera de ruta. Conviene pedir el plazo de esta trail por escrito."
   - "Yamaha no publica potencia, torque ni consumo, ni indica ABS."
 ---

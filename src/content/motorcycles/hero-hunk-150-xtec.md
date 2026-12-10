@@ -19,11 +19,11 @@ manufacturingCountry: null
 assemblyCountry: AR
 importer: Gilera Motors
 price:
-  minARS: 4190000
-  maxARS: 4190000
+  minARS: 4230000
+  maxARS: 4230000
   priceType: list
   includesRegistration: false
-  observedAt: 2026-11-07
+  observedAt: 2026-12-10
   sourceIds:
     - hero-hunk-150-xtec
     - hero-urbanas
@@ -62,7 +62,7 @@ fuel:
     - hero-hunk-150-xtec
 electric: null
 editorial:
-  summary: "La Hero Hunk 150 XTEC es una calle de 149,2 cc y 14,15 hp, con ABS en el disco delantero y caja de 5 velocidades. Hero publica un precio sugerido 2026 de $4.190.000, sin patentamiento ni seguro."
+  summary: "La Hero Hunk 150 XTEC es una calle de 149,2 cc y 14,15 hp, con ABS en el disco delantero y caja de 5 velocidades. Hero publica un precio sugerido 2026 de $4.230.000, sin patentamiento ni seguro."
   suitableFor:
     - "Uso urbano para quien busca una 150 con ABS delantero y precio de lista publicado"
   strengths:
@@ -107,7 +107,7 @@ warranty: "4 años o 40.000 km."
 dataNotes:
   - "El ABS figura en el freno delantero: disco de 276 mm con ABS. El trasero es un disco de 220 mm."
   - "El comunicado del 20 de noviembre de 2025, fechado en el texto como Buenos Aires, septiembre de 2025, dice que la Hunk 150 XTEC se ensambla en Argentina con componentes importados de India."
-  - "El precio en pesos es $4.190.000, rotulado Precio 2026, sugerido y de contado, sin patentamiento ni seguro. Observado el 7 de noviembre de 2026. La página también imprime “Precio 2025: Q 16.490”, en quetzales."
+  - "El precio en pesos es $4.230.000, rotulado Precio 2026 en la ficha y como precio desde en la página de urbanas. Es sugerido, de contado, y no incluye patentamiento ni seguro. Observado el 10 de diciembre de 2026. La página del modelo también imprime “Precio 2025: Q 16.490”, en quetzales."
   - "El peso sin carga es 146,5 kg. La compresión publicada es 9,1:1. El informe nombra HERO HUNK 150 sin distinguir DD y XTEC, y ese nombre no corresponde a una sola de las dos."
 ---
 
@@ -117,4 +117,4 @@ El freno delantero es un disco de 276 mm con ABS y el trasero, un disco de 220 m
 
 Mide 2.001 mm de largo y 1.339 mm entre ejes. Pesa 146,5 kg sin carga y el tanque es de 12,4 litros. La garantía publicada es de 4 años o 40.000 km.
 
-El precio sugerido de contado, rotulado Precio 2026, es de $4.190.000. No incluye patentamiento ni seguro.
+El precio sugerido de contado, rotulado Precio 2026, es de $4.230.000. No incluye patentamiento ni seguro.

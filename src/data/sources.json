@@ -1146,7 +1146,7 @@
     "url": "https://motos.honda.com.ar/modelos/xr300l-tornado",
     "publisher": "Honda Motos Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-10",
+    "accessedAt": "2026-12-10",
     "countryScope": "AR",
     "supports": [
       "xr300l-tornado",
@@ -1171,7 +1171,7 @@
     "url": "https://motos.honda.com.ar/modelos/xr190l",
     "publisher": "Honda Motos Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-10",
+    "accessedAt": "2026-12-10",
     "countryScope": "AR",
     "supports": [
       "xr190l",
@@ -1196,7 +1196,7 @@
     "url": "https://motos.honda.com.ar/modelos/cb125f-twister",
     "publisher": "Honda Motos Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-10",
+    "accessedAt": "2026-12-10",
     "countryScope": "AR",
     "supports": [
       "cb125f-twister",
@@ -1352,7 +1352,7 @@
     "url": "https://motos.honda.com.ar/modelos/cb300f-twister",
     "publisher": "Honda Motos Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-07",
+    "accessedAt": "2026-12-10",
     "countryScope": "AR",
     "supports": ["cb300f-twister", "precio-cb300f"]
   },
@@ -1472,7 +1472,7 @@
     "url": "https://www.yamaha-motor.com.ar/modelo/xtz125",
     "publisher": "Yamaha Motor Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-07",
+    "accessedAt": "2026-12-10",
     "countryScope": "AR",
     "supports": ["xtz125", "precio-xtz125"]
   },
@@ -1482,7 +1482,7 @@
     "url": "https://www.yamaha-motor.com.ar/modelo/crypton-finn",
     "publisher": "Yamaha Motor Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-12-01",
+    "accessedAt": "2026-12-10",
     "countryScope": "AR",
     "supports": ["crypton-finn", "crypton-finn-specs", "precio-crypton-finn"]
   },
@@ -1776,7 +1776,7 @@
       "url": "https://heromotos.com.ar/urbanas/hunk125r/",
       "publisher": "Hero Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-11-07",
+      "accessedAt": "2026-12-10",
       "countryScope": "AR",
       "supports": [
         "hunk-125r",
@@ -1801,7 +1801,7 @@
       "url": "https://heromotos.com.ar/urbanas/hunk-150-xtec/",
       "publisher": "Hero Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-11-07",
+      "accessedAt": "2026-12-10",
       "countryScope": "AR",
       "supports": [
         "hunk-150-xtec",

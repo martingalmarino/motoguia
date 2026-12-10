@@ -19,11 +19,11 @@ manufacturingCountry: null
 assemblyCountry: null
 importer: Yamaha Motor Argentina S.A.
 price:
-  minARS: 3690000
-  maxARS: 3690000
+  minARS: 3790000
+  maxARS: 3790000
   priceType: list
   includesRegistration: false
-  observedAt: 2026-11-07
+  observedAt: 2026-12-10
   sourceIds:
     - yamaha-crypton-finn
 engine:
@@ -71,7 +71,7 @@ editorial:
   limitations:
     - "Yamaha no publica potencia, torque, consumo ni altura del asiento"
     - "El precio de lista no incluye flete, seguro ni gastos registrales"
-  ownershipNotes: "La ficha publica cinco años de garantía y no dice un tope de kilómetros. El precio de lista observado el 7 de noviembre de 2026 no incluye flete, seguro ni gastos registrales."
+  ownershipNotes: "La ficha publica cinco años de garantía y no dice un tope de kilómetros. El precio de lista observado el 10 de diciembre de 2026 no incluye flete, seguro ni gastos registrales."
 images:
   - path: /images/motos/yamaha-crypton-finn.jpg
     alt: Yamaha Crypton Finn azul, foto de catálogo de Yamaha Motor Argentina
@@ -100,7 +100,7 @@ licenceHint: "114 cc, clase A 1.2 según ANSV."
 warranty: "5 años, según el texto de la ficha. No publica un tope de kilómetros."
 dataNotes:
   - "La tabla técnica declara 114 cm³. En la misma página, el texto la presenta como 115 cc."
-  - "El 7 de noviembre de 2026 la ficha publicaba $3.690.000 como precio de lista, vigente hasta el 30 de noviembre de 2026, sin flete, seguro ni gastos registrales. La página de lanzamiento, que el 1 de diciembre de 2026 ya no está en línea, lo llamaba precio especial de lanzamiento, por el mismo valor. Ese día la ficha no muestra un monto."
+  - "El 10 de diciembre de 2026 la ficha publica $3.790.000 como precio de lista. Los términos del sitio dan vigencia hasta el 31 de diciembre de 2026, incluyen IVA e impuestos internos si corresponden, y no incluyen flete, seguro ni gastos registrales. El 7 de noviembre el monto era $3.690.000. La página de lanzamiento, que el 1 de diciembre de 2026 ya no está en línea, lo llamaba precio especial de lanzamiento."
   - "El texto de la página nombra los frenos como UBS. La tabla técnica dice disco hidráulico adelante y tambor atrás, sin ABS ni CBS."
   - "El texto de la ficha dice cinco años de garantía y no publica un tope de kilómetros. La página de lanzamiento, que el 1 de diciembre de 2026 ya no está en línea, decía 5 años o 36.000 km, excluía ATV, side by side y vehículos fuera de ruta, y lo limitaba a unidades facturadas por un concesionario oficial desde el 1 de julio de 2018. La página de la empresa no fija un plazo único."
 ---
