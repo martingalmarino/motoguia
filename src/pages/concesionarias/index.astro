@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/editorial/PageHeader.astro';
+import Directorio from '../../components/concesionarias/Directorio.astro';
+import FuenteNota from '../../components/concesionarias/FuenteNota.astro';
+import { paths } from '../../config/site';
+import { paginaIndice } from '../../lib/concesionarias/catalog';
+import { breadcrumbLd } from '../../lib/seo/jsonld';
+
+const pagina = paginaIndice();
+const crumbs = [
+  { href: paths.home, label: 'Inicio' },
+  { href: pagina.path, label: 'Concesionarias' },
+];
+---
+
+<BaseLayout
+  title={pagina.title}
+  description={pagina.description}
+  path={pagina.path}
+  noindex={!pagina.indexable}
+  jsonLd={[breadcrumbLd(crumbs.map((item) => ({ name: item.label, path: item.href })))]}
+>
+  <div class="wrap">
+    <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <Directorio id="concesionarias-provincias" titulo="Por provincia" items={pagina.provincias} />
+    <Directorio id="concesionarias-marcas" titulo="Por marca" items={pagina.marcas} />
+    <FuenteNota fuentes={pagina.fuentes} />
+  </div>
+</BaseLayout>

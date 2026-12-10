@@ -1,0 +1,46 @@
+---
+import { paths } from '../../config/site';
+import type { FuenteLinea } from '../../lib/concesionarias/catalog';
+
+interface Props {
+  fuentes: FuenteLinea[];
+}
+
+const { fuentes } = Astro.props;
+---
+
+<div class="cnc-nota">
+  {
+    fuentes.map((fuente) => (
+      <p>
+        Fuente:{' '}
+        <a href={fuente.url} rel="nofollow noopener" target="_blank">
+          listado oficial de {fuente.marca}
+        </a>
+        , verificado el {fuente.fecha}.
+      </p>
+    ))
+  }
+  <p>
+    Si un dato está mal o querés pedir la baja de un local,{' '}
+    <a href={paths.contact}>escribinos desde la página de contacto</a>.
+  </p>
+</div>
+
+<style>
+  .cnc-nota {
+    display: grid;
+    gap: 8px;
+    margin-top: 32px;
+    padding: 16px 18px;
+    border-radius: var(--radius);
+    background: var(--surface-muted);
+    color: var(--text-secondary);
+    font-size: 0.9375rem;
+    min-width: 0;
+  }
+
+  .cnc-nota a {
+    overflow-wrap: anywhere;
+  }
+</style>

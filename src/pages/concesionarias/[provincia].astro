@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHeader from '../../components/editorial/PageHeader.astro';
+import FiltroProvincia from '../../components/concesionarias/FiltroProvincia.astro';
+import FuenteNota from '../../components/concesionarias/FuenteNota.astro';
+import { paths } from '../../config/site';
+import { paginaProvincia, pathIndice, slugsProvincia } from '../../lib/concesionarias/catalog';
+import { breadcrumbLd } from '../../lib/seo/jsonld';
+
+export function getStaticPaths() {
+  return slugsProvincia().map((provincia) => ({ params: { provincia } }));
+}
+
+const slug = Astro.params.provincia;
+const pagina = slug ? paginaProvincia(slug) : null;
+if (!pagina) throw new Error(`No hay locales para la provincia ${slug ?? ''}`);
+
+const crumbs = [
+  { href: paths.home, label: 'Inicio' },
+  { href: pathIndice(), label: 'Concesionarias' },
+  { href: pagina.path, label: pagina.provincia.nombre },
+];
+---
+
+<BaseLayout
+  title={pagina.title}
+  description={pagina.description}
+  path={pagina.path}
+  noindex={!pagina.indexable}
+  jsonLd={[breadcrumbLd(crumbs.map((item) => ({ name: item.label, path: item.href })))]}
+>
+  <div class="wrap">
+    <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <FiltroProvincia grupos={pagina.grupos} marcas={pagina.marcas} localidades={pagina.localidades} />
+    <FuenteNota fuentes={pagina.fuentes} />
+  </div>
+</BaseLayout>
