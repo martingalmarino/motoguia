@@ -2,7 +2,7 @@ import { defineHastPlugin } from 'satteri';
 import type { Element } from 'hast';
 
 /** Colecciones cuyo Markdown se publica dentro de `.prose`. */
-const PROSE_TABLE_DIRS = ['/content/blog/', '/content/guides/', '/content/comparisons/'] as const;
+const PROSE_TABLE_DIRS = ['/content/blog/', '/content/guides/', '/content/comparisons/', '/content/accessory-guides/'] as const;
 
 export function shouldWrapProseTables(fileURL: URL | undefined): boolean {
   if (!fileURL) return false;
@@ -18,7 +18,7 @@ function classNames(element: Element): string[] {
 }
 
 /**
- * Envuelve cada tabla de blog, guías y comparativas en un contenedor.
+ * Envuelve cada tabla de blog, guías, comparativas y accesorios en un contenedor.
  * El marco, el radio y el scroll horizontal viven en el div; la tabla vuelve
  * a ser tabla y puede ocupar el 100% del ancho sin desbordar la página.
  */

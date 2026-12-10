@@ -12,6 +12,15 @@ const crumbs = [
   { href: paths.guides, label: 'Guías' },
   { href: paths.accessories, label: 'Accesorios' },
 ];
+
+function accessoryKind(ids: string[]): 'helmet' | 'gloves' | 'lock' {
+  for (const id of ids) {
+    if (id === 'gloves-rain') return 'gloves';
+    if (id === 'security') return 'lock';
+    if (id === 'helmets') return 'helmet';
+  }
+  return 'helmet';
+}
 ---
 
 <BaseLayout
@@ -31,16 +40,35 @@ const crumbs = [
       <h2 id="accesorios-lista" class="visually-hidden">Guías de accesorios</h2>
       <div class="editorial-cards">
         {
-          items.map((item) => (
-            <a class="editorial-card" href={`${paths.accessories}${item.id}/`}>
-              <span class="editorial-card__kicker">
-                <Icon name="helmet" size={16} /> Accesorios
-              </span>
-              <h3>{item.data.title}</h3>
-              <p>{item.data.description}</p>
-              <span class="editorial-card__meta">Actualizada el {formatDate(item.data.reviewedAt)}</span>
-            </a>
-          ))
+          items.map((item) => {
+            const kind = accessoryKind(item.data.accessoryCategoryIds);
+            return (
+              <a class="editorial-card" href={`${paths.accessories}${item.id}/`}>
+                <span class="editorial-card__kicker">
+                  {kind === 'helmet' && <Icon name="helmet" size={16} />}
+                  {kind === 'gloves' && (
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                      <path d="M9 11.5V7.2a1.35 1.35 0 0 1 2.7 0V11" />
+                      <path d="M11.7 10.6V5.6a1.35 1.35 0 0 1 2.7 0V11" />
+                      <path d="M14.4 10.8V7.4a1.35 1.35 0 0 1 2.7 0V13" />
+                      <path d="M8.6 13.2 6.7 11.2a1.7 1.7 0 0 0-2.5 2.3l2.4 2.6" />
+                      <path d="M8.2 16c-1.5.8-2.4 2.1-2.4 3.6V20.5A1.5 1.5 0 0 0 7.3 22h8.4a2 2 0 0 0 1.8-1.1l2.3-4.6a1.8 1.8 0 0 0-1.6-2.6H17" />
+                    </svg>
+                  )}
+                  {kind === 'lock' && (
+                    <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                      <rect x="5" y="11" width="14" height="10" rx="2" />
+                      <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+                    </svg>
+                  )}
+                  Accesorios
+                </span>
+                <h3>{item.data.title}</h3>
+                <p>{item.data.description}</p>
+                <span class="editorial-card__meta">Actualizada el {formatDate(item.data.reviewedAt)}</span>
+              </a>
+            );
+          })
         }
       </div>
       <p class="muted">

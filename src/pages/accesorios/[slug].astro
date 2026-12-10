@@ -1,12 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Breadcrumbs from '../../components/editorial/Breadcrumbs.astro';
+import FaqList from '../../components/editorial/FaqList.astro';
 import SourceList from '../../components/editorial/SourceList.astro';
 import ArticleToc from '../../components/editorial/ArticleToc.astro';
+import Icon from '../../components/ui/Icon.astro';
 import { paths } from '../../config/site';
-import { getPublishedAccessoryGuides, render } from '../../lib/content/catalog';
+import { getPublishedAccessoryGuides, getPublishedGuides, render } from '../../lib/content/catalog';
 import { formatDate, isoDate } from '../../lib/format';
-import { articleLd, breadcrumbLd } from '../../lib/seo/jsonld';
+import { articleLd, breadcrumbLd, faqLd } from '../../lib/seo/jsonld';
 
 export async function getStaticPaths() {
   const items = await getPublishedAccessoryGuides();
@@ -21,6 +23,30 @@ const crumbs = [
   { href: paths.accessories, label: 'Accesorios' },
   { href: path, label: entry.data.title },
 ];
+const faqs = (entry.data.faqs ?? []).map((item) => ({ question: item.q, answer: item.a }));
+const cover = entry.data.cover;
+const showAffiliateNotice = entry.data.hasAffiliateLinks === true;
+const [guides, accessories] = await Promise.all([getPublishedGuides(), getPublishedAccessoryGuides()]);
+const relatedNotes = entry.data.relatedArticleIds.flatMap((id) => {
+  if (id === entry.id) return [];
+  const accessory = accessories.find((item) => item.id === id);
+  if (accessory) return [{ href: `${paths.accessories}${accessory.id}/`, title: accessory.data.title }];
+  const guide = guides.find((item) => item.id === id);
+  if (guide) return [{ href: `${paths.guides}${guide.id}/`, title: guide.data.title }];
+  return [];
+});
+const tocHeadings = [...headings];
+if (faqs.length > 0 && !tocHeadings.some((heading) => heading.slug === 'preguntas-frecuentes')) {
+  tocHeadings.push({ depth: 2, slug: 'preguntas-frecuentes', text: 'Preguntas frecuentes' });
+}
+if (relatedNotes.length > 0 && !tocHeadings.some((heading) => heading.slug === 'notas-relacionadas')) {
+  tocHeadings.push({ depth: 2, slug: 'notas-relacionadas', text: 'Notas relacionadas' });
+}
+
+function photoCredit(credit: string) {
+  const text = credit.trim();
+  return /^foto\b/i.test(text) ? text : `Foto: ${text}`;
+}
 ---
 
 <BaseLayout
@@ -38,7 +64,9 @@ const crumbs = [
       path,
       datePublished: isoDate(entry.data.publishedAt),
       dateModified: isoDate(entry.data.reviewedAt),
+      ...(cover ? { image: cover.src } : {}),
     }),
+    ...(faqs.length > 0 ? [faqLd(faqs)] : []),
   ]}
 >
   <div class="wrap">
@@ -53,15 +81,86 @@ const crumbs = [
             {entry.data.author} · Actualizada el <time datetime={isoDate(entry.data.reviewedAt)}>{formatDate(entry.data.reviewedAt)}</time>
           </p>
         </header>
-        <p class="notice">
-          Algunos enlaces de compra pueden ser de afiliado: si comprás a través de ellos, podemos recibir una comisión. <a href={paths.affiliates}>Más información</a>.
-        </p>
+        {
+          cover && (
+            <figure class="accessory-cover">
+              <img src={cover.src} alt={cover.alt} />
+              <figcaption>{photoCredit(cover.credit)}</figcaption>
+            </figure>
+          )
+        }
+        {
+          showAffiliateNotice && (
+            <p class="notice">
+              Algunos enlaces de compra pueden ser de afiliado: si comprás a través de ellos, podemos recibir una comisión. <a href={paths.affiliates}>Más información</a>.
+            </p>
+          )
+        }
         <div class="prose">
           <Content />
         </div>
+        {
+          faqs.length > 0 && (
+            <section class="accessory-extra" aria-labelledby="preguntas-frecuentes">
+              <h2 id="preguntas-frecuentes">Preguntas frecuentes</h2>
+              <FaqList faqs={faqs} />
+            </section>
+          )
+        }
         <SourceList ids={entry.data.sourceIds} />
+        {
+          relatedNotes.length > 0 && (
+            <section class="accessory-extra" aria-labelledby="notas-relacionadas">
+              <h2 id="notas-relacionadas">Notas relacionadas</h2>
+              <ul class="related-links">
+                {relatedNotes.map((note) => (
+                  <li>
+                    <a class="link-arrow accessory-related__link" href={note.href}>
+                      <span>{note.title}</span>
+                      <Icon name="arrow" size={16} />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )
+        }
       </article>
-      <ArticleToc headings={headings} title="En esta guía" />
+      <ArticleToc headings={tocHeadings} title="En esta guía" />
     </div>
   </div>
 </BaseLayout>
+
+<style>
+  .accessory-cover {
+    margin: 0;
+  }
+
+  .accessory-cover img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius);
+  }
+
+  .accessory-cover figcaption {
+    margin-top: 0.45rem;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--text-secondary);
+  }
+
+  .accessory-extra {
+    display: grid;
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .accessory-related__link {
+    align-items: flex-start;
+    max-width: 100%;
+  }
+
+  .accessory-related__link span {
+    min-width: 0;
+  }
+</style>

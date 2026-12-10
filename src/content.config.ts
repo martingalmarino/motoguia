@@ -1,6 +1,6 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
-import { articleSchema, blogSchema, comparisonSchema, motorcycleSchema, rankingSchema } from './lib/content/schema';
+import { accessoryGuideSchema, articleSchema, blogSchema, comparisonSchema, motorcycleSchema, rankingSchema } from './lib/content/schema';
 
 const motorcycles = defineCollection({
   loader: glob({ base: './src/content/motorcycles', pattern: '**/*.md' }),
@@ -24,9 +24,7 @@ const comparisons = defineCollection({
 
 const accessoryGuides = defineCollection({
   loader: glob({ base: './src/content/accessory-guides', pattern: '**/*.md' }),
-  schema: articleSchema.extend({
-    accessoryCategoryIds: motorcycleSchema.shape.accessoryCategoryIds,
-  }),
+  schema: accessoryGuideSchema,
 });
 
 const blog = defineCollection({
