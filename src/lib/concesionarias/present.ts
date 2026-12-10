@@ -68,14 +68,20 @@ const SEPARADOR_DURO = /\s*(?:\/+|\||\by\b)\s*/gi;
 
 /**
  * Parte un teléfono en enlaces tel:.
- * Separa por espacio cuando cada parte tiene 6 o más dígitos, corta en "int"
- * y le pone el código de área al número corto que sigue a "/".
- * Si un número no se puede separar limpio, queda como texto, sin enlace.
+ * Separa por espacio cuando cada parte tiene 6 o más dígitos y corta en "int".
+ * Si el número que sigue a "/", "-" o espacio tiene el mismo largo que la parte
+ * local del anterior, hereda su código de área. Sin ese código no hay enlace.
+ * "3492/429482" (sin espacios, 10 dígitos al unirlo) es un solo número.
  */
 export function partesTelefono(value: string): ParteTelefono[] {
   const corte = EXTENSION.exec(value);
   const cuerpo = corte ? value.slice(0, corte.index) : value;
   const extension = corte ? value.slice(corte.index) : '';
+  if (/^\d+\/\d+$/.test(cuerpo) && digitosDe(cuerpo).length === 10) {
+    const partes: ParteTelefono[] = [{ text: cuerpo, tel: digitosDe(cuerpo) }];
+    if (extension) partes.push({ text: extension, tel: null });
+    return partes;
+  }
   if (tokenMixto(cuerpo)) return [{ text: value, tel: null }];
 
   const partes = partirCuerpo(cuerpo);
@@ -149,13 +155,14 @@ function unirTextos(partes: ParteTelefono[]): ParteTelefono[] {
 type BaseNumero = { text: string; digits: string };
 
 function areaDe(anterior: string, corto: number): string | null {
+  if (corto < 4 || corto > 8) return null;
   const texto = anterior.trim();
   const digitos = digitosDe(texto);
   const parentesis = texto.match(/\((\d{2,5})\)/);
   if (parentesis) {
     const area = parentesis[1];
     const indice = digitos.indexOf(area);
-    if (indice >= 0 && indice <= 3 && digitos.slice(indice + area.length).length === corto && corto >= 4) {
+    if (indice >= 0 && indice <= 3 && digitos.slice(indice + area.length).length === corto) {
       return digitos.slice(0, indice + area.length);
     }
     return null;
@@ -163,8 +170,11 @@ function areaDe(anterior: string, corto: number): string | null {
   const prefijo = texto.match(/^(\d{2,5})[\s.\-]/);
   if (prefijo && digitos.startsWith(prefijo[1])) {
     const local = digitos.slice(prefijo[1].length);
-    if (local.length === corto && corto >= 4) return prefijo[1];
+    if (local.length === corto) return prefijo[1];
+    return null;
   }
+  if (corto === 8 && digitos.length === 10 && digitos.startsWith('11')) return '11';
+  if (corto === 8 && digitos.length === 11 && digitos.startsWith('011')) return '011';
   return null;
 }
 
@@ -293,16 +303,17 @@ function gruposPorEspacio(texto: string): Grupo[] {
   return grupos;
 }
 
-function resolverGrupo(grupo: Grupo, corto: boolean, base: { actual: BaseNumero | null }): ParteTelefono {
+function resolverGrupo(grupo: Grupo, sigue: boolean, base: { actual: BaseNumero | null }): ParteTelefono {
   const cantidad = grupo.digits.length;
   if (cantidad < 6 || cantidad > 15) return { text: grupo.text, tel: null };
-  if (corto && base.actual && cantidad < base.actual.digits.length) {
+  if (sigue && cantidad < 10 && base.actual) {
     const area = areaDe(base.actual.text, cantidad);
-    if (area && area.length + cantidad >= 8 && area.length + cantidad <= 15) {
+    if (area && area.length + cantidad >= 10 && area.length + cantidad <= 15) {
       return { text: grupo.text, tel: area + grupo.digits };
     }
+    return { text: grupo.text, tel: null };
   }
-  if (cantidad >= 8 || !corto) {
+  if (cantidad >= 10) {
     base.actual = { text: grupo.text, digits: grupo.digits };
     return { text: grupo.text, tel: grupo.digits };
   }
@@ -312,9 +323,16 @@ function resolverGrupo(grupo: Grupo, corto: boolean, base: { actual: BaseNumero 
 function emitirGrupos(texto: string, corto: boolean, base: { actual: BaseNumero | null }, partes: ParteTelefono[]): void {
   const grupos = gruposPorEspacio(texto);
   let cursor = 0;
+  let sigue = corto;
   for (const grupo of grupos) {
     if (grupo.rawStart > cursor) partes.push({ text: texto.slice(cursor, grupo.rawStart), tel: null });
-    partes.push(grupo.sep ? { text: grupo.text, tel: null } : resolverGrupo(grupo, corto, base));
+    if (grupo.sep) {
+      partes.push({ text: grupo.text, tel: null });
+      sigue = true;
+    } else {
+      partes.push(resolverGrupo(grupo, sigue, base));
+      if (digitosDe(grupo.text).length >= 6) sigue = base.actual !== null;
+    }
     cursor = grupo.rawEnd;
   }
   if (cursor < texto.length) partes.push({ text: texto.slice(cursor), tel: null });

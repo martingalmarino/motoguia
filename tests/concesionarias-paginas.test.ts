@@ -100,7 +100,19 @@ describe('textos públicos', () => {
       { text: '11-5365-7145', tel: '1153657145' },
       { text: ' int 2001', tel: null },
     ]);
-    expect(partesTelefono('3492/429482')).toEqual([{ text: '3492/429482', tel: null }]);
+  });
+
+  it('completa el código de área o deja el número corto como texto', () => {
+    expect(partesTelefono('0230-4373666 / 43846666')).toEqual([
+      { text: '0230-4373666', tel: '02304373666' },
+      { text: ' / 43846666', tel: null },
+    ]);
+    expect(partesTelefono('1128393525 - 42246686')).toEqual([
+      { text: '1128393525', tel: '1128393525' },
+      { text: ' - ', tel: null },
+      { text: '42246686', tel: '1142246686' },
+    ]);
+    expect(partesTelefono('3492/429482')).toEqual([{ text: '3492/429482', tel: '3492429482' }]);
   });
 
   it('normaliza la clave de localidad y elige la variante más frecuente', () => {
@@ -236,7 +248,7 @@ describe('páginas de concesionarias', () => {
         if (parte.tel) {
           const visibles = parte.text.replace(/\D/g, '');
           expect(parte.tel.endsWith(visibles)).toBe(true);
-          expect(parte.tel.length).toBeGreaterThanOrEqual(6);
+          expect(parte.tel.length).toBeGreaterThanOrEqual(10);
           expect(parte.tel.length).toBeLessThanOrEqual(15);
         } else if (/\d/.test(parte.text)) {
           sinEnlace += 1;
@@ -246,7 +258,7 @@ describe('páginas de concesionarias', () => {
         expect(partes.some((parte) => parte.tel?.includes(telefono.replace(/\D/g, '')))).toBe(false);
       }
     }
-    expect(sinEnlace).toBe(15);
+    expect(sinEnlace).toBe(48);
   });
 
   it('cita una fuente por marca con la fecha en formato corto', () => {
