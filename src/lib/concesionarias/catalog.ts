@@ -3,8 +3,10 @@ import { join } from 'node:path';
 import type { z } from 'astro/zod';
 import { formatInteger } from '../format';
 import {
+  ETIQUETA_SIN_LOCALIDAD,
   SIN_DATO,
   SIN_LOCALIDAD,
+  claveLocalidad,
   comboSePublica,
   cuentaLocales,
   fechaCorta,
@@ -14,6 +16,7 @@ import {
   textoPublico,
   textoServicios,
   tituloLocal,
+  varianteMasFrecuente,
   type ParteTelefono,
 } from './present';
 
@@ -176,7 +179,7 @@ function aVista(registro: Registro, marca: MarcaRef): LocalVista {
     oficial: registro.tipo === 'oficial',
     direccion: textoPublico(registro.direccion),
     localidad: textoPublico(registro.localidad),
-    localidadClave: registro.localidad ?? SIN_LOCALIDAD,
+    localidadClave: claveLocalidad(registro.localidad),
     telefono: registro.telefono ? partesTelefono(registro.telefono) : null,
     web,
     horario: textoPublico(registro.horario),
@@ -354,14 +357,27 @@ export function paginaProvincia(slug: string): PaginaProvincia | null {
       return { slug: marca.slug, titulo: marca.nombre, locales: vistas(propias) };
     })
     .filter((grupo): grupo is GrupoMarca => grupo !== null);
-  const localidades = new Map<string, OpcionFiltro>();
+  const localidades = new Map<string, OpcionFiltro & { variantes: Map<string, number> }>();
   for (const grupo of grupos) {
     for (const local of grupo.locales) {
-      const actual = localidades.get(local.localidadClave);
-      if (actual) actual.cantidad += 1;
-      else localidades.set(local.localidadClave, { valor: local.localidadClave, nombre: local.localidad, cantidad: 1 });
+      const actual = localidades.get(local.localidadClave) ?? {
+        valor: local.localidadClave,
+        nombre: ETIQUETA_SIN_LOCALIDAD,
+        cantidad: 0,
+        variantes: new Map<string, number>(),
+      };
+      actual.cantidad += 1;
+      if (local.localidadClave !== SIN_LOCALIDAD) {
+        actual.variantes.set(local.localidad, (actual.variantes.get(local.localidad) ?? 0) + 1);
+      }
+      localidades.set(local.localidadClave, actual);
     }
   }
+  const opcionesLocalidad = [...localidades.values()].map(({ valor, cantidad, variantes }) => ({
+    valor,
+    cantidad,
+    nombre: valor === SIN_LOCALIDAD ? ETIQUETA_SIN_LOCALIDAD : varianteMasFrecuente(variantes),
+  }));
   const title = `Concesionarias de motos en ${provincia.nombre}`;
   return {
     path: pathProvincia(slug),
@@ -374,7 +390,7 @@ export function paginaProvincia(slug: string): PaginaProvincia | null {
     provincia,
     grupos,
     marcas: grupos.map((grupo) => ({ valor: grupo.slug, nombre: grupo.titulo, cantidad: grupo.locales.length })),
-    localidades: [...localidades.values()].sort((a, b) => {
+    localidades: opcionesLocalidad.sort((a, b) => {
       if (a.valor === SIN_LOCALIDAD) return 1;
       if (b.valor === SIN_LOCALIDAD) return -1;
       return collator.compare(a.nombre, b.nombre);

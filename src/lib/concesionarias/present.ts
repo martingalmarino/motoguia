@@ -1,5 +1,8 @@
+import { fold } from '../format';
+
 export const SIN_DATO = 'No informado';
 export const SIN_LOCALIDAD = '__sin_localidad__';
+export const ETIQUETA_SIN_LOCALIDAD = 'Sin localidad informada';
 
 /** Una provincia entra al índice de Google solo con esta cantidad de locales. */
 export const MIN_LOCALES_PROVINCIA_INDEX = 5;
@@ -60,30 +63,275 @@ export function textoServicios(servicios: readonly string[]): string {
 
 export type ParteTelefono = { text: string; tel: string | null };
 
-const TELEFONO_LARGO = /\(?\+?\d(?:[\d\s().-]*\d){5,}\)?/g;
+const EXTENSION = /\s+int\b/i;
+const SEPARADOR_DURO = /\s*(?:\/+|\||\by\b)\s*/gi;
 
 /**
  * Parte un teléfono en enlaces tel:.
- * Si hay dos o más números largos, cada uno es un enlace y el resto queda como texto.
- * Si hay uno solo, el texto completo es un enlace con todos los dígitos (incluye internos cortos).
+ * Separa por espacio cuando cada parte tiene 6 o más dígitos, corta en "int"
+ * y le pone el código de área al número corto que sigue a "/".
+ * Si un número no se puede separar limpio, queda como texto, sin enlace.
  */
 export function partesTelefono(value: string): ParteTelefono[] {
-  const matches = [...value.matchAll(new RegExp(TELEFONO_LARGO.source, 'g'))];
-  if (matches.length >= 2) {
-    const parts: ParteTelefono[] = [];
-    let last = 0;
-    for (const match of matches) {
-      const start = match.index ?? 0;
-      if (start > last) parts.push({ text: value.slice(last, start), tel: null });
-      const text = match[0];
-      const tel = text.replace(/\D/g, '');
-      parts.push({ text, tel: tel.length >= 6 ? tel : null });
-      last = start + text.length;
+  const corte = EXTENSION.exec(value);
+  const cuerpo = corte ? value.slice(0, corte.index) : value;
+  const extension = corte ? value.slice(corte.index) : '';
+  if (tokenMixto(cuerpo)) return [{ text: value, tel: null }];
+
+  const partes = partirCuerpo(cuerpo);
+  if (extension) partes.push({ text: extension, tel: null });
+  if (!partes.some((parte) => parte.tel)) return [{ text: value, tel: null }];
+
+  const unidas = unirTextos(partes);
+  if (unidas.map((parte) => parte.text).join('') !== value) return [{ text: value, tel: null }];
+  return unidas;
+}
+
+/** Misma localidad aunque cambien mayúsculas o acentos. El vacío queda en el filtro. */
+export function claveLocalidad(nombre: string | null | undefined): string {
+  if (nombre == null || nombre.trim() === '') return SIN_LOCALIDAD;
+  return fold(nombre).replace(/\s+/g, ' ');
+}
+
+/** La etiqueta del filtro es la variante que más se repite. */
+export function varianteMasFrecuente(conteo: ReadonlyMap<string, number>): string {
+  let mejor = '';
+  let mejorCantidad = -1;
+  let mejorPuntaje = -1;
+  for (const [variante, cantidad] of conteo) {
+    const puntaje = puntajeVariante(variante);
+    if (cantidad > mejorCantidad || (cantidad === mejorCantidad && puntaje > mejorPuntaje)) {
+      mejor = variante;
+      mejorCantidad = cantidad;
+      mejorPuntaje = puntaje;
     }
-    if (last < value.length) parts.push({ text: value.slice(last), tel: null });
-    return parts;
   }
-  const digits = value.replace(/\D/g, '');
-  if (digits.length >= 6) return [{ text: value, tel: digits }];
-  return [{ text: value, tel: null }];
+  return mejor;
+}
+
+function puntajeVariante(texto: string): number {
+  const minuscula = texto !== texto.toUpperCase() ? 2 : 0;
+  const acento = /[^\u0000-\u007f]/.test(texto) ? 1 : 0;
+  return minuscula + acento;
+}
+
+function digitosDe(texto: string): string {
+  return texto.replace(/\D/g, '');
+}
+
+function esParentesis(texto: string): boolean {
+  return /^\([^)]*\)$/.test(texto) && !/[a-z]/i.test(texto);
+}
+
+function esPrefijo(texto: string): boolean {
+  return esParentesis(texto) || digitosDe(texto).length < 6;
+}
+
+function esLargo(texto: string): boolean {
+  return !esParentesis(texto) && digitosDe(texto).length >= 6;
+}
+
+function tokenMixto(texto: string): boolean {
+  return [...texto.matchAll(/\S+/g)].some((token) => /[a-z]/i.test(token[0]) && /\d/.test(token[0]));
+}
+
+function unirTextos(partes: ParteTelefono[]): ParteTelefono[] {
+  const unidas: ParteTelefono[] = [];
+  for (const parte of partes) {
+    if (!parte.text) continue;
+    const previa = unidas.at(-1);
+    if (previa && previa.tel === null && parte.tel === null) previa.text += parte.text;
+    else unidas.push({ ...parte });
+  }
+  return unidas;
+}
+
+type BaseNumero = { text: string; digits: string };
+
+function areaDe(anterior: string, corto: number): string | null {
+  const texto = anterior.trim();
+  const digitos = digitosDe(texto);
+  const parentesis = texto.match(/\((\d{2,5})\)/);
+  if (parentesis) {
+    const area = parentesis[1];
+    const indice = digitos.indexOf(area);
+    if (indice >= 0 && indice <= 3 && digitos.slice(indice + area.length).length === corto && corto >= 4) {
+      return digitos.slice(0, indice + area.length);
+    }
+    return null;
+  }
+  const prefijo = texto.match(/^(\d{2,5})[\s.\-]/);
+  if (prefijo && digitos.startsWith(prefijo[1])) {
+    const local = digitos.slice(prefijo[1].length);
+    if (local.length === corto && corto >= 4) return prefijo[1];
+  }
+  return null;
+}
+
+function rayaSepara(izquierda: string, derecha: string): boolean {
+  if (digitosDe(izquierda).length < 6 || digitosDe(derecha).length < 6) return false;
+  const tokens = [...izquierda.matchAll(/\S+/g)].map((token) => token[0]);
+  let cola = 0;
+  for (let i = tokens.length - 1; i >= 0; i--) {
+    const token = tokens[i];
+    const cantidad = digitosDe(token).length;
+    if (!esParentesis(token) && cantidad >= 6) return cola === 0;
+    cola += cantidad;
+  }
+  return true;
+}
+
+type Trozo = { kind: 'num' | 'sep'; text: string; corto: boolean };
+
+function partirEnTrozos(cuerpo: string): Trozo[] {
+  const separadores: { start: number; end: number; text: string; corto: boolean }[] = [];
+  for (const match of cuerpo.matchAll(new RegExp(SEPARADOR_DURO.source, 'gi'))) {
+    const text = match[0];
+    separadores.push({
+      start: match.index ?? 0,
+      end: (match.index ?? 0) + text.length,
+      text,
+      corto: text.includes('/'),
+    });
+  }
+  for (const match of cuerpo.matchAll(/ - /g)) {
+    const start = match.index ?? 0;
+    const end = start + match[0].length;
+    const izquierda = segmentoAntes(cuerpo, start, separadores);
+    const derecha = segmentoDespues(cuerpo, end, separadores);
+    if (rayaSepara(izquierda, derecha)) {
+      separadores.push({ start, end, text: match[0], corto: true });
+      separadores.sort((a, b) => a.start - b.start);
+    }
+  }
+  const limpios: typeof separadores = [];
+  for (const separador of separadores) {
+    const previo = limpios.at(-1);
+    if (previo && separador.start < previo.end) continue;
+    limpios.push(separador);
+  }
+  const trozos: Trozo[] = [];
+  let cursor = 0;
+  let corto = false;
+  for (const separador of limpios) {
+    if (separador.start > cursor) trozos.push({ kind: 'num', text: cuerpo.slice(cursor, separador.start), corto });
+    trozos.push({ kind: 'sep', text: separador.text, corto: false });
+    corto = separador.corto;
+    cursor = separador.end;
+  }
+  if (cursor < cuerpo.length) trozos.push({ kind: 'num', text: cuerpo.slice(cursor), corto });
+  return trozos;
+}
+
+function segmentoAntes(texto: string, indice: number, separadores: { end: number }[]): string {
+  let desde = 0;
+  for (const separador of separadores) {
+    if (separador.end <= indice && separador.end > desde) desde = separador.end;
+  }
+  return texto.slice(desde, indice);
+}
+
+function segmentoDespues(texto: string, indice: number, separadores: { start: number }[]): string {
+  let hasta = texto.length;
+  for (const separador of separadores) {
+    if (separador.start >= indice && separador.start < hasta) hasta = separador.start;
+  }
+  return texto.slice(indice, hasta);
+}
+
+function etiquetasYNumeros(texto: string): { kind: 'label' | 'num'; text: string }[] {
+  if (!/[a-z]/i.test(texto)) return [{ kind: 'num', text: texto }];
+  const partes: { kind: 'label' | 'num'; text: string }[] = [];
+  const letras = /[A-Za-zÁÉÍÓÚáéíóúÑñ][A-Za-zÁÉÍÓÚáéíóúÑñ.]*:?/g;
+  let cursor = 0;
+  for (const match of texto.matchAll(letras)) {
+    const inicio = match.index ?? 0;
+    if (inicio > cursor) partes.push({ kind: 'num', text: texto.slice(cursor, inicio) });
+    partes.push({ kind: 'label', text: match[0] });
+    cursor = inicio + match[0].length;
+  }
+  if (cursor < texto.length) partes.push({ kind: 'num', text: texto.slice(cursor) });
+  return partes;
+}
+
+type Grupo = { text: string; digits: string; sep?: boolean; rawStart: number; rawEnd: number };
+
+function gruposPorEspacio(texto: string): Grupo[] {
+  const tokens = [...texto.matchAll(/\S+/g)];
+  const grupos: Grupo[] = [];
+  let i = 0;
+  while (i < tokens.length) {
+    while (i < tokens.length && digitosDe(tokens[i][0]).length === 0 && !esParentesis(tokens[i][0])) i++;
+    if (i >= tokens.length) break;
+    const desde = i;
+    if (esPrefijo(tokens[i][0])) {
+      while (i < tokens.length && esPrefijo(tokens[i][0])) i++;
+      if (i < tokens.length && esLargo(tokens[i][0])) i++;
+    } else {
+      i++;
+    }
+    while (i < tokens.length && esPrefijo(tokens[i][0])) {
+      let k = i;
+      while (k < tokens.length && esPrefijo(tokens[k][0])) k++;
+      if (k < tokens.length && esLargo(tokens[k][0])) break;
+      i = k;
+    }
+    const inicio = tokens[desde].index ?? 0;
+    const ultimo = tokens[i - 1];
+    const fin = (ultimo.index ?? 0) + ultimo[0].length;
+    const slice = texto.slice(inicio, fin);
+    const raya = slice.match(/^(\d{6,})-(\d{6,})$/);
+    if (raya && i - desde === 1) {
+      const corte = inicio + raya[1].length;
+      grupos.push({ text: raya[1], digits: raya[1], rawStart: inicio, rawEnd: corte });
+      grupos.push({ text: '-', sep: true, digits: '', rawStart: corte, rawEnd: corte + 1 });
+      grupos.push({ text: raya[2], digits: raya[2], rawStart: corte + 1, rawEnd: fin });
+    } else {
+      grupos.push({ text: slice, digits: digitosDe(slice), rawStart: inicio, rawEnd: fin });
+    }
+  }
+  return grupos;
+}
+
+function resolverGrupo(grupo: Grupo, corto: boolean, base: { actual: BaseNumero | null }): ParteTelefono {
+  const cantidad = grupo.digits.length;
+  if (cantidad < 6 || cantidad > 15) return { text: grupo.text, tel: null };
+  if (corto && base.actual && cantidad < base.actual.digits.length) {
+    const area = areaDe(base.actual.text, cantidad);
+    if (area && area.length + cantidad >= 8 && area.length + cantidad <= 15) {
+      return { text: grupo.text, tel: area + grupo.digits };
+    }
+  }
+  if (cantidad >= 8 || !corto) {
+    base.actual = { text: grupo.text, digits: grupo.digits };
+    return { text: grupo.text, tel: grupo.digits };
+  }
+  return { text: grupo.text, tel: null };
+}
+
+function emitirGrupos(texto: string, corto: boolean, base: { actual: BaseNumero | null }, partes: ParteTelefono[]): void {
+  const grupos = gruposPorEspacio(texto);
+  let cursor = 0;
+  for (const grupo of grupos) {
+    if (grupo.rawStart > cursor) partes.push({ text: texto.slice(cursor, grupo.rawStart), tel: null });
+    partes.push(grupo.sep ? { text: grupo.text, tel: null } : resolverGrupo(grupo, corto, base));
+    cursor = grupo.rawEnd;
+  }
+  if (cursor < texto.length) partes.push({ text: texto.slice(cursor), tel: null });
+}
+
+function partirCuerpo(cuerpo: string): ParteTelefono[] {
+  const partes: ParteTelefono[] = [];
+  const base: { actual: BaseNumero | null } = { actual: null };
+  for (const trozo of partirEnTrozos(cuerpo)) {
+    if (trozo.kind === 'sep') {
+      partes.push({ text: trozo.text, tel: null });
+      continue;
+    }
+    for (const sub of etiquetasYNumeros(trozo.text)) {
+      if (sub.kind === 'label') partes.push({ text: sub.text, tel: null });
+      else emitirGrupos(sub.text, trozo.corto, base, partes);
+    }
+  }
+  return partes;
 }

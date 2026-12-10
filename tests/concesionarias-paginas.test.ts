@@ -14,10 +14,13 @@ import {
   slugsProvincia,
 } from '../src/lib/concesionarias/catalog';
 import {
+  ETIQUETA_SIN_LOCALIDAD,
   MIN_LOCALES_COMBO,
   MIN_LOCALES_MARCA_INDEX,
   MIN_LOCALES_PROVINCIA_INDEX,
   SIN_DATO,
+  SIN_LOCALIDAD,
+  claveLocalidad,
   comboSePublica,
   fechaCorta,
   marcaSeIndexa,
@@ -25,6 +28,7 @@ import {
   provinciaSeIndexa,
   textoServicios,
   tituloLocal,
+  varianteMasFrecuente,
 } from '../src/lib/concesionarias/present';
 import { buildSitemapMeta } from '../src/lib/seo/sitemap-meta';
 import { isSitemapPath } from '../src/lib/seo/sitemap';
@@ -71,14 +75,42 @@ describe('textos públicos', () => {
     expect(doble.map((parte) => parte.text).join('')).toBe('11-40492739 / 11-40492873');
 
     const interno = partesTelefono('03547426698 int 101');
-    expect(interno).toEqual([{ text: '03547426698 int 101', tel: '03547426698101' }]);
-
-    const corto = partesTelefono('3492/429482');
-    expect(corto).toEqual([{ text: '3492/429482', tel: '3492429482' }]);
+    expect(interno).toEqual([
+      { text: '03547426698', tel: '03547426698' },
+      { text: ' int 101', tel: null },
+    ]);
 
     const nombres = partesTelefono('Abel: 1121668537 | Fede: 1121663776');
     expect(nombres.filter((parte) => parte.tel).map((parte) => parte.tel)).toEqual(['1121668537', '1121663776']);
     expect(nombres.map((parte) => parte.text).join('')).toBe('Abel: 1121668537 | Fede: 1121663776');
+  });
+
+  it('separa los teléfonos reales y deja sin enlace el que no se puede partir', () => {
+    expect(partesTelefono('1145065661 1153287883')).toEqual([
+      { text: '1145065661', tel: '1145065661' },
+      { text: ' ', tel: null },
+      { text: '1153287883', tel: '1153287883' },
+    ]);
+    expect(partesTelefono('(02227) 422-123 / 421-664')).toEqual([
+      { text: '(02227) 422-123', tel: '02227422123' },
+      { text: ' / ', tel: null },
+      { text: '421-664', tel: '02227421664' },
+    ]);
+    expect(partesTelefono('11-5365-7145 int 2001')).toEqual([
+      { text: '11-5365-7145', tel: '1153657145' },
+      { text: ' int 2001', tel: null },
+    ]);
+    expect(partesTelefono('3492/429482')).toEqual([{ text: '3492/429482', tel: null }]);
+  });
+
+  it('normaliza la clave de localidad y elige la variante más frecuente', () => {
+    expect(claveLocalidad('Córdoba')).toBe('cordoba');
+    expect(claveLocalidad('CORDOBA')).toBe('cordoba');
+    expect(claveLocalidad('Cordoba')).toBe('cordoba');
+    expect(claveLocalidad(null)).toBe(SIN_LOCALIDAD);
+    expect(claveLocalidad('   ')).toBe(SIN_LOCALIDAD);
+    expect(varianteMasFrecuente(new Map([['CORDOBA', 4], ['Córdoba', 8], ['Cordoba', 1]]))).toBe('Córdoba');
+    expect(varianteMasFrecuente(new Map([['SANTA FE', 5], ['Santa Fe', 5]]))).toBe('Santa Fe');
   });
 });
 
@@ -166,6 +198,55 @@ describe('páginas de concesionarias', () => {
     expect(honda?.titulo).toBe('MOTOLANDIA');
     expect(honda?.oficial).toBe(true);
     expect(honda?.telefono?.[0]?.tel).toBeTruthy();
+  });
+
+  it('une localidades que solo cambian en mayúsculas o acentos', () => {
+    const cordoba = paginaProvincia('cordoba');
+    expect(cordoba).not.toBeNull();
+    const opcion = cordoba!.localidades.filter((item) => item.valor === 'cordoba');
+    expect(opcion).toEqual([{ valor: 'cordoba', nombre: 'Córdoba', cantidad: 13 }]);
+    const caba = paginaProvincia('caba');
+    expect(caba!.localidades.find((item) => item.valor === SIN_LOCALIDAD)?.nombre).toBe(ETIQUETA_SIN_LOCALIDAD);
+    const sinDato = caba!.grupos.flatMap((grupo) => grupo.locales).find((local) => local.localidadClave === SIN_LOCALIDAD);
+    expect(sinDato?.localidad).toBe(SIN_DATO);
+    for (const slug of slugsProvincia()) {
+      const pagina = paginaProvincia(slug);
+      const valores = pagina!.localidades.map((item) => item.valor);
+      expect(new Set(valores).size).toBe(valores.length);
+      for (const local of pagina!.grupos.flatMap((grupo) => grupo.locales)) {
+        if (local.localidad === SIN_DATO) expect(local.localidadClave).toBe(SIN_LOCALIDAD);
+        else expect(local.localidadClave).toBe(claveLocalidad(local.localidad));
+      }
+    }
+  });
+
+  it('reconstruye cada teléfono publicado y no mete el interno en el enlace', () => {
+    const telefonos = slugsMarca().flatMap((slug) => {
+      const filas = JSON.parse(readFileSync(join(process.cwd(), 'src/data/concesionarias', `${slug}.json`), 'utf8')) as {
+        telefono: string | null;
+      }[];
+      return filas.flatMap((fila) => (fila.telefono ? [fila.telefono] : []));
+    });
+    expect(telefonos.length).toBeGreaterThan(800);
+    let sinEnlace = 0;
+    for (const telefono of telefonos) {
+      const partes = partesTelefono(telefono);
+      expect(partes.map((parte) => parte.text).join('')).toBe(telefono);
+      for (const parte of partes) {
+        if (parte.tel) {
+          const visibles = parte.text.replace(/\D/g, '');
+          expect(parte.tel.endsWith(visibles)).toBe(true);
+          expect(parte.tel.length).toBeGreaterThanOrEqual(6);
+          expect(parte.tel.length).toBeLessThanOrEqual(15);
+        } else if (/\d/.test(parte.text)) {
+          sinEnlace += 1;
+        }
+      }
+      if (/\bint\b/i.test(telefono)) {
+        expect(partes.some((parte) => parte.tel?.includes(telefono.replace(/\D/g, '')))).toBe(false);
+      }
+    }
+    expect(sinEnlace).toBe(15);
   });
 
   it('cita una fuente por marca con la fecha en formato corto', () => {
