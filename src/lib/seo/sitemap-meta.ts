@@ -1,6 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import brands from '../../data/brands.json';
+import { entradasSitemapConcesionarias } from '../concesionarias/catalog';
 
 export type SitemapMeta = { lastmod: string; images: string[] };
 
@@ -73,6 +74,10 @@ export function buildSitemapMeta(): Map<string, SitemapMeta> {
   for (const [path, dates] of rankingDates) meta.set(path, { lastmod: latest(dates)!, images: [] });
   const newestRanking = latest([...rankingDates.values()].flat());
   if (newestRanking) meta.set('/motos-mas-vendidas/', { lastmod: newestRanking, images: [] });
+
+  for (const entry of entradasSitemapConcesionarias()) {
+    meta.set(entry.path, { lastmod: entry.lastmod, images: [] });
+  }
 
   const newestModel = latest(modelDates);
   if (newestModel) {

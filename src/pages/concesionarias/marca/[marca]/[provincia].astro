@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../../components/editorial/PageHeader.astro';
+import ListaLocales from '../../../../components/concesionarias/ListaLocales.astro';
+import FuenteNota from '../../../../components/concesionarias/FuenteNota.astro';
+import { paths } from '../../../../config/site';
+import { paginaCombo, pathIndice, pathMarca, slugsCombo } from '../../../../lib/concesionarias/catalog';
+import { breadcrumbLd } from '../../../../lib/seo/jsonld';
+
+export function getStaticPaths() {
+  return slugsCombo().map((combo) => ({ params: { marca: combo.marca, provincia: combo.provincia } }));
+}
+
+const marcaSlug = Astro.params.marca;
+const provinciaSlug = Astro.params.provincia;
+const pagina = marcaSlug && provinciaSlug ? paginaCombo(marcaSlug, provinciaSlug) : null;
+if (!pagina) throw new Error(`No hay página para ${marcaSlug ?? ''} en ${provinciaSlug ?? ''}`);
+
+const crumbs = [
+  { href: paths.home, label: 'Inicio' },
+  { href: pathIndice(), label: 'Concesionarias' },
+  { href: pathMarca(pagina.marca.slug), label: pagina.marca.nombre },
+  { href: pagina.path, label: pagina.provincia.nombre },
+];
+---
+
+<BaseLayout
+  title={pagina.title}
+  description={pagina.description}
+  path={pagina.path}
+  noindex={!pagina.indexable}
+  jsonLd={[breadcrumbLd(crumbs.map((item) => ({ name: item.label, path: item.href })))]}
+>
+  <div class="wrap">
+    <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <div class="cnc-lista">
+      <h2 class="visually-hidden">Locales</h2>
+      <ListaLocales locales={pagina.locales} heading="h3" />
+    </div>
+    <FuenteNota fuentes={pagina.fuentes} />
+  </div>
+</BaseLayout>
+
+<style>
+  .cnc-lista {
+    margin-top: 24px;
+    min-width: 0;
+  }
+</style>

@@ -1,0 +1,120 @@
+---
+import GrupoLocales from './GrupoLocales.astro';
+import type { GrupoMarca, OpcionFiltro } from '../../lib/concesionarias/catalog';
+
+interface Props {
+  grupos: GrupoMarca[];
+  marcas: OpcionFiltro[];
+  localidades: OpcionFiltro[];
+}
+
+const { grupos, marcas, localidades } = Astro.props;
+---
+
+<div data-cnc-provincia>
+  <div class="cnc-filters">
+    <p class="cnc-filters__title">Filtrar</p>
+    <label class="cnc-field">
+      Marca
+      <select data-cnc-marca>
+        <option value="">Todas</option>
+        {marcas.map((marca) => <option value={marca.valor}>{marca.nombre} ({marca.cantidad})</option>)}
+      </select>
+    </label>
+    <label class="cnc-field">
+      Localidad
+      <select data-cnc-localidad>
+        <option value="">Todas</option>
+        {localidades.map((localidad) => <option value={localidad.valor}>{localidad.nombre} ({localidad.cantidad})</option>)}
+      </select>
+    </label>
+    <p class="cnc-estado" data-cnc-estado hidden aria-live="polite"></p>
+  </div>
+  {grupos.map((grupo) => <GrupoLocales titulo={grupo.titulo} locales={grupo.locales} />)}
+  <script is:inline>
+    (function () {
+      var root = document.querySelector('[data-cnc-provincia]');
+      if (!root) return;
+      var marca = root.querySelector('[data-cnc-marca]');
+      var localidad = root.querySelector('[data-cnc-localidad]');
+      var cards = root.querySelectorAll('[data-cnc-card]');
+      var grupos = root.querySelectorAll('[data-cnc-grupo]');
+      var estado = root.querySelector('[data-cnc-estado]');
+      function aplicar() {
+        var marcaElegida = marca.value;
+        var localidadElegida = localidad.value;
+        var visibles = 0;
+        for (var i = 0; i < cards.length; i++) {
+          var card = cards[i];
+          var ok =
+            (marcaElegida === '' || card.getAttribute('data-marca') === marcaElegida) &&
+            (localidadElegida === '' || card.getAttribute('data-localidad') === localidadElegida);
+          card.hidden = !ok;
+          if (ok) visibles++;
+        }
+        for (var g = 0; g < grupos.length; g++) {
+          var grupo = grupos[g];
+          grupo.hidden = !grupo.querySelector('[data-cnc-card]:not([hidden])');
+        }
+        if (!estado) return;
+        if (marcaElegida === '' && localidadElegida === '') {
+          estado.hidden = true;
+          estado.textContent = '';
+          return;
+        }
+        estado.hidden = false;
+        estado.textContent =
+          visibles === 0
+            ? 'Ningún local coincide con ese filtro.'
+            : visibles === 1
+              ? 'Se muestra 1 local.'
+              : 'Se muestran ' + visibles + ' locales.';
+      }
+      marca.addEventListener('change', aplicar);
+      localidad.addEventListener('change', aplicar);
+    })();
+  </script>
+</div>
+
+<style>
+  .cnc-filters {
+    display: grid;
+    gap: 12px;
+    margin-top: 8px;
+    min-width: 0;
+  }
+
+  .cnc-filters__title {
+    margin: 0;
+    font-weight: 700;
+    color: var(--brand-navy);
+  }
+
+  .cnc-field {
+    display: grid;
+    gap: 6px;
+    min-width: 0;
+    color: var(--brand-navy);
+  }
+
+  .cnc-field select {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .cnc-estado {
+    margin: 0;
+    color: var(--text-secondary);
+  }
+
+  @media (min-width: 720px) {
+    .cnc-filters {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cnc-filters__title,
+    .cnc-estado {
+      grid-column: 1 / -1;
+    }
+  }
+</style>

@@ -1,0 +1,37 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import PageHeader from '../../../components/editorial/PageHeader.astro';
+import GrupoLocales from '../../../components/concesionarias/GrupoLocales.astro';
+import FuenteNota from '../../../components/concesionarias/FuenteNota.astro';
+import { paths } from '../../../config/site';
+import { paginaMarca, pathIndice, slugsMarca } from '../../../lib/concesionarias/catalog';
+import { breadcrumbLd } from '../../../lib/seo/jsonld';
+
+export function getStaticPaths() {
+  return slugsMarca().map((marca) => ({ params: { marca } }));
+}
+
+const slug = Astro.params.marca;
+const pagina = slug ? paginaMarca(slug) : null;
+if (!pagina) throw new Error(`No hay locales para la marca ${slug ?? ''}`);
+
+const crumbs = [
+  { href: paths.home, label: 'Inicio' },
+  { href: pathIndice(), label: 'Concesionarias' },
+  { href: pagina.path, label: pagina.marca.nombre },
+];
+---
+
+<BaseLayout
+  title={pagina.title}
+  description={pagina.description}
+  path={pagina.path}
+  noindex={!pagina.indexable}
+  jsonLd={[breadcrumbLd(crumbs.map((item) => ({ name: item.label, path: item.href })))]}
+>
+  <div class="wrap">
+    <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    {pagina.grupos.map((grupo) => <GrupoLocales titulo={grupo.titulo} locales={grupo.locales} enlace={grupo.enlace} />)}
+    <FuenteNota fuentes={pagina.fuentes} />
+  </div>
+</BaseLayout>

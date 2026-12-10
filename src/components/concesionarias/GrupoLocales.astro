@@ -1,0 +1,45 @@
+---
+import ListaLocales from './ListaLocales.astro';
+import type { LocalVista } from '../../lib/concesionarias/catalog';
+
+interface Props {
+  titulo: string;
+  locales: LocalVista[];
+  enlace?: { href: string; texto: string } | null;
+}
+
+const { titulo, locales, enlace = null } = Astro.props;
+---
+
+<section class="cnc-grupo" data-cnc-grupo>
+  <div class="cnc-grupo__head">
+    <h2 class="cnc-break">{titulo}</h2>
+    {enlace && <a href={enlace.href}>{enlace.texto}</a>}
+  </div>
+  <ListaLocales locales={locales} heading="h3" />
+</section>
+
+<style>
+  .cnc-grupo {
+    margin-top: 32px;
+    min-width: 0;
+  }
+
+  .cnc-grupo__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: 12px;
+  }
+
+  .cnc-grupo__head a {
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+
+  .cnc-break {
+    overflow-wrap: anywhere;
+  }
+</style>
