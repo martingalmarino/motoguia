@@ -206,6 +206,26 @@ export const articleSchema = z.object({
   seoDescription: z.string(),
 });
 
+export const accessoryGuideSchema = articleSchema.extend({
+  accessoryCategoryIds: motorcycleSchema.shape.accessoryCategoryIds,
+  faqs: z
+    .array(
+      z.object({
+        q: z.string().trim().min(1),
+        a: z.string().trim().min(1),
+      }),
+    )
+    .optional(),
+  cover: z
+    .object({
+      src: z.string().regex(/^\/(?!\/)/, 'cover.src must be a site path'),
+      alt: z.string().trim().min(1),
+      credit: z.string().trim().min(1),
+    })
+    .optional(),
+  hasAffiliateLinks: z.boolean().optional(),
+});
+
 export const comparisonSchema = articleSchema.extend({
   modelIds: z.array(z.string()).min(2).max(3),
 });
