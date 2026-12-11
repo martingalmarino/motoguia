@@ -2557,5 +2557,47 @@
         "en-1621-1-fuerza-transmitida",
         "en-1621-1-energia-50-j"
       ]
+    },
+    {
+      "id": "sist-en-13634-2018",
+      "title": "SIST EN 13634:2018, vista previa de EN 13634:2017: calzado de protección para motociclistas",
+      "url": "https://preview.sist.si/sist-preview/63780/8e0076ab49a040e6b97442844c28e542/SIST-EN-13634-2018.pdf",
+      "publisher": "Slovenski inštitut za standardizacijo (SIST) / CEN",
+      "publishedAt": "2018-02-01",
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-13634-alcance",
+        "en-13634-cuatro-propiedades",
+        "en-13634-alturas-h1-h2"
+      ]
+    },
+    {
+      "id": "satra-boletin-en13634-2018",
+      "title": "Revision of standard for motorcyclists' boots (SATRA Bulletin, abril 2018)",
+      "url": "https://web.archive.org/web/20240422191454/https://www.satra.com/bulletin/article.php?id=2061",
+      "publisher": "SATRA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-13634-historial",
+        "en-13634-marcado-cuatro-numeros",
+        "en-13634-marcas-opcionales"
+      ]
+    },
+    {
+      "id": "rospa-calzado-moto",
+      "title": "Prepare yourself: botas, guantes y etiqueta del equipo de moto",
+      "url": "https://www.rospa.com/road-safety/road-safety-projects/novice-riders/preparing-yourself-for-riding",
+      "publisher": "RoSPA (Royal Society for the Prevention of Accidents)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "bota-sobre-el-tobillo",
+        "cordones-y-cadena",
+        "sra-srb-src"
+      ]
     }
   ]
