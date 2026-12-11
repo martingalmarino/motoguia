@@ -2403,5 +2403,89 @@
         "abus-candado-u",
         "abus-dos-trabas"
       ]
+    },
+    {
+      "id": "satra-en-13594-guantes",
+      "title": "Safety standards for motorcyclists’ protective gloves",
+      "url": "https://www.satra.com/spotlight/article.php?id=483",
+      "publisher": "SATRA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-13594-niveles",
+        "en-13594-ensayos",
+        "en-13594-marca-ce"
+      ]
+    },
+    {
+      "id": "decreto-779-1995-anexo1",
+      "title": "Decreto 779/1995, Anexo 1 actualizado de la reglamentación de la Ley 24.449",
+      "url": "https://www.argentina.gob.ar/normativa/recurso/30389/texactdto779-1995-anexo1/htm",
+      "publisher": "Argentina.gob.ar",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "AR",
+      "supports": [
+        "anexo1-sin-guantes",
+        "anexo1-art40-sustituido",
+        "anexo1-casco-ece"
+      ]
+    },
+    {
+      "id": "shima-manual-guantes-en13594",
+      "title": "Información de usuario de guantes de moto según EN 13594:2015",
+      "url": "https://shima.pl/wp-content/uploads/2026/05/Booklet_Cat2.pdf",
+      "publisher": "Shima",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "etiqueta-pictograma-kp",
+        "prueba-de-talle",
+        "membrana-y-cuidado"
+      ]
+    },
+    {
+      "id": "ohio-more-guia-conductor",
+      "title": "Motorcycle Ohio MORE: Basic Riding Skills Rider’s Guide",
+      "url": "https://dam.assets.ohio.gov/image/upload/publicsafety.ohio.gov/mop0098.pdf",
+      "publisher": "Motorcycle Ohio / Ohio Department of Public Safety",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "guantes-segun-clima",
+        "traje-de-lluvia",
+        "visibilidad-retrorreflectante"
+      ]
+    },
+    {
+      "id": "roadsafety-wales-equipo-2024",
+      "title": "Quality kit can save your skin",
+      "url": "https://roadsafetywales.org.uk/news/posts/2024/march/quality-kit-can-save-your-skin/",
+      "publisher": "Road Safety Wales",
+      "publishedAt": "2024-03-26",
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "manos-primer-gesto",
+        "guantes-todo-el-ano",
+        "fluorescente-y-reflectivo"
+      ]
+    },
+    {
+      "id": "ushuaia-manual-motovehiculos",
+      "title": "Manual de conducción de motovehículos",
+      "url": "https://www.ushuaia.gob.ar/documents/18/a68fb6ff-ecba-4cd9-9c6a-800cb1df43c2",
+      "publisher": "Dirección Municipal de Tránsito de Ushuaia, Departamento de Educación Vial",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "AR",
+      "supports": [
+        "guantes-aunque-haga-calor",
+        "ropa-de-lluvia",
+        "pantalon-sin-flamear"
+      ]
     }
   ]
