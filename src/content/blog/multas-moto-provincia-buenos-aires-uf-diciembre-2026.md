@@ -13,14 +13,12 @@ heroImage:
 sources:
   - name: "Boletín Oficial de la Provincia de Buenos Aires - Resolución 6-SSPYSVMTRAGP-2026, valor de la Unidad Fija para noviembre y diciembre de 2026 (04/11/2026)"
     url: https://boletinoficial.gba.gob.ar/secciones/14490/ver
-  - name: "Normas GBA - Resolución RESO-2026-6-GDEBA-SSPYSVMTRAGP, determinación del valor bimestral de las Unidades Fijas (consultado el 08/12/2026)"
-    url: https://normas.gba.gob.ar/documentos/xqGWdEuj.pdf
   - name: "InfraccionesBA, Ministerio de Transporte bonaerense - Valor de la Unidad Fija (consultado el 08/12/2026)"
     url: https://infraccionesba.gba.gob.ar/unidad-fija-detalle
   - name: "Normas GBA - Decreto 532/09, texto actualizado, Anexo V: Régimen General de Contravenciones y Sanciones (consultado el 08/12/2026)"
-    url: https://normas.gba.gob.ar/documentos/B3yPzhj0.html
+    url: https://normas.gba.gob.ar/ar-b/decreto/2009/532/36346
   - name: "Normas GBA - Ley 13.927, Código de Tránsito de la Provincia de Buenos Aires, texto actualizado (artículos 38, 48, 48 quater y 48 quinquies) (consultado el 08/12/2026)"
-    url: https://normas.gba.gob.ar/documentos/0YqDnfd0.html
+    url: https://normas.gba.gob.ar/ar-b/ley/2008/13927/2954
   - name: "Argentina.gob.ar - Ley 24.449 de Tránsito, texto actualizado (artículo 77) (consultado el 08/12/2026)"
     url: https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion
   - name: "La Opinión Semanario - Multas por infracciones de tránsito: nuevos valores en la provincia de Buenos Aires (06/12/2026)"

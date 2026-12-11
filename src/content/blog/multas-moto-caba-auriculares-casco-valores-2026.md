@@ -7,7 +7,7 @@ pubDate: 2026-12-11
 author: Lautaro Diaz
 heroImage:
   path: /images/blog/multas-moto-caba-auriculares-casco-valores-2026.jpg
-  alt: "Moto con conductor y acompañante cruza una avenida del centro porteño al atardecer, entre edificios altos, un colectivo y peatones en la senda peatonal"
+  alt: "Motociclista con casco integral negro, campera con detalles reflectivos y guantes circula por una avenida urbana entre autos y conos viales"
   width: 1600
   height: 900
 sources:
@@ -27,8 +27,8 @@ sources:
     url: https://www.ambito.com/informacion-general/manejar-auriculares-argentina-multas-montos-y-cuantos-puntos-te-descuentan-n6349149
   - name: "TN - Manejar con auriculares puede costar hasta $1.170.000 de multa: qué sanciones rigen en CABA y PBA (10/12/2026)"
     url: https://tn.com.ar/autos/novedades/2026/12/10/manejar-con-auriculares-puede-costar-hasta-1170000-de-multa-que-sanciones-rigen-en-caba-y-pba/
-  - name: "Wikimedia Commons - Staring at the sun (foto de portada, Armando Maynez, CC BY 2.0)"
-    url: https://commons.wikimedia.org/wiki/File:Staring_at_the_sun_-_Flickr_-_Armando_Maynez.jpg
+  - name: "Wikimedia Commons - Rider on Blue Honda Valkyrie on E Sands Av.jpg (foto de portada, Noah Wulf, CC BY-SA 3.0)"
+    url: https://commons.wikimedia.org/wiki/File:Rider_on_Blue_Honda_Valkyrie_on_E_Sands_Av.jpg
 tags:
   - multas
   - normativa
@@ -100,4 +100,4 @@ En CABA, las faltas más comunes en moto (casco, celular, auriculares, papeles q
 
 ---
 
-**Foto:** Armando Maynez / Wikimedia Commons, CC BY 2.0
+**Foto:** Noah Wulf / Wikimedia Commons, CC BY-SA 3.0
