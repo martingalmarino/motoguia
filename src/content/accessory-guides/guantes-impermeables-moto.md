@@ -31,24 +31,24 @@ cover:
   credit: "Lance Cpl. M. C. Nerl / Wikimedia Commons, dominio público (obra oficial de las fuerzas de Estados Unidos). Recortada y redimensionada."
 faqs:
   - q: "¿Los guantes son obligatorios?"
-    a: "La Ley 24.449 no los menciona: no dice «guantes» ni «indumentaria». El artículo 40 inciso j pide casco y, si no hay parabrisas, anteojos. El Decreto 196/2025 y el Anexo 1 actualizado del Decreto 779/95 tampoco nombran los guantes ni la EN 13594. Otras normas: No informado."
+    a: "La Ley 24.449 no los menciona: no dice «guantes» ni «indumentaria». El artículo 40 inciso j pide casco y, si no hay parabrisas, anteojos. El Decreto 196/2025 y el Anexo 1 actualizado del Decreto 779/95 tampoco nombran los guantes ni la EN 13594. Ni la ley ni esos decretos los exigen."
   - q: "¿Qué significa EN 13594?"
     a: "Es la norma europea de 2015 para guantes de protección del motociclista. El nivel 1 deja más destreza y el nivel 2 protege más. SATRA exige el ensayo de impacto en el nivel 2. El manual llama KP a la protección de los nudillos, incluida en ese nivel y opcional en el 1. En la etiqueta muestra un pictograma de uso en moto, el número del nivel y, si corresponde, las letras KP. En los textos argentinos que revisamos no es obligatoria."
   - q: "¿Sirven los guantes de ciclista o de gimnasio?"
-    a: "Esas páginas no publican un ensayo de esos guantes: No informado. La guía de Ohio dice que, en un choque, el guante pensado para la moto protege más que la ropa de calle. SATRA aclara que hay guantes de uso que el fabricante no diseñó para proteger."
+    a: "La guía de Ohio dice que, en un choque, el guante pensado para la moto protege más que la ropa de calle. SATRA aclara que hay guantes de uso que el fabricante no diseñó para proteger."
   - q: "¿Un guante impermeable abriga?"
-    a: "No es el mismo dato. Ohio separa el guante liviano del calor, el aislado del invierno y el impermeable de la lluvia. El manual de usuario trata el aislamiento y la membrana como dos ajustes distintos. Cuánto abriga uno impermeable: No informado."
+    a: "Impermeable y abrigo no son lo mismo. Ohio separa el guante liviano del calor, el aislado del invierno y el impermeable de la lluvia. El manual de usuario trata el aislamiento y la membrana como dos ajustes distintos."
   - q: "¿Cómo mido mi talle de guante?"
-    a: "Esas páginas no dan una medida en centímetros: No informado. El manual pide probarlo con la campera: ajustado sin cortar la circulación, que no se salga al tirarlo, sin pliegues grandes en la palma, y con dedos suficientes para los comandos."
+    a: "El manual pide probarlo con la campera: ajustado sin cortar la circulación, que no se salga al tirarlo, sin pliegues grandes en la palma, y con dedos suficientes para los comandos."
   - q: "¿Cómo evito que el impermeable se levante con el viento?"
-    a: "Ohio pide un traje de lluvia pensado para la moto, porque está hecho para aguantar el viento. El manual de Ushuaia pide que el pantalón no quede flojo ni se sacuda. Un accesorio puntual para sujetarlo: No informado."
+    a: "Ohio pide un traje de lluvia pensado para la moto, porque está hecho para aguantar el viento. El manual de Ushuaia pide que el pantalón no quede flojo ni se sacuda."
 seoTitle: "Guantes e impermeable para moto: cómo elegirlos"
 seoDescription: "Qué guante usar en verano, invierno y lluvia, qué norma mirar en la etiqueta y cómo elegir un impermeable que no se vuele ni se enganche."
 ---
 
 ## Lo esencial
 
-En un choque, lo primero que hacés es sacar las manos. Road Safety Wales lo escribió el 26 de marzo de 2024: es instintivo, para protegerte. Una cifra de lesiones: No informado. El guante, dicen, hace falta todo el año.
+En un choque, lo primero que hacés es sacar las manos. Road Safety Wales lo escribió el 26 de marzo de 2024: es instintivo, para protegerte. El guante, dicen, hace falta todo el año.
 
 SATRA dice que la abrasión —el raspón contra el piso— es una de las heridas más comunes. El guante de la norma europea protege las manos y tiene que dejarte usar los comandos. Si se sale, o si se abre una costura, la mano queda expuesta. La guía de manejo de Ohio agrega que en un choque ese guante protege más que la ropa de calle: mejor agarre y menos abrasión. El manual de uso de Shima marca el límite: protección limitada, y un impacto chico solo si la etiqueta declara los nudillos. Ningún guante cubre un aplastamiento.
 
@@ -60,7 +60,7 @@ La Ley 24.449 no usa las palabras «guantes» ni «indumentaria». El artículo 
 
 El Decreto 196/2025, en el artículo 16, sustituye el artículo 40 del Anexo 1 del Decreto 779/95. Ahí hacen falta licencia, seguro obligatorio y cédula. El resto de los requisitos de seguridad del artículo 40 de la ley lo fija la autoridad de aplicación. Ni ese decreto ni el Anexo 1 actualizado nombran «guantes», «indumentaria» o la EN 13594. El artículo 29 del anexo pide casco con certificación ECE R22-05. ECE es la Comisión Económica de las Naciones Unidas para Europa. La etiqueta está en la guía del casco.
 
-Otras normas, provinciales o de un instituto de normalización: No informado.
+Ni la ley ni esos decretos los exigen.
 
 ## Qué norma mirar
 
@@ -70,9 +70,9 @@ Hay dos niveles. El nivel 1 protege menos y deja más destreza. El nivel 2 prote
 
 SATRA describe costura, corte y desgarro (EN 388: cuchilla circular y resistencia al desgarro), abrasión por impacto, retención en la mano y ergonomía para seguir manejando. El material no puede dañar: el pH (la acidez), el cromo VI (cromo hexavalente) del cuero, ni un herraje duro como un remache o una hebilla. El ensayo de impacto es obligatorio en el nivel 2 y en todo guante hecho para atenuar un golpe.
 
-El largo mínimo del puño: No informado. Las fuentes no coinciden.
+El largo del puño varía según el diseño.
 
-La marca CE la pone el fabricante después de un organismo notificado. CE es la conformidad con el reglamento europeo de equipos de protección personal (en inglés, PPE: personal protective equipment). SATRA cita el Reglamento (UE) 2016/425. UE es la Unión Europea. Es una norma europea, y los textos argentinos de arriba no la exigen. Que otra norma del país la obligue: No informado.
+La marca CE la pone el fabricante después de un organismo notificado. CE es la conformidad con el reglamento europeo de equipos de protección personal (en inglés, PPE: personal protective equipment). SATRA cita el Reglamento (UE) 2016/425. UE es la Unión Europea. Es una norma europea, y ni la ley ni los decretos de arriba la exigen.
 
 En la etiqueta, el manual de Shima describe un pictograma de uso en moto, el número 1 o 2 del nivel, y las letras KP. El manual no traduce KP: las define como la protección contra impactos que cubre los nudillos, opcional en el nivel 1. En el nivel 2, esa protección está. Mirá la etiqueta del guante.
 
@@ -80,7 +80,7 @@ En la etiqueta, el manual de Shima describe un pictograma de uso en moto, el nú
 
 El guante se elige por el clima y por tu mano, no por la cilindrada. Una moto de 110, 125 o 150 se compara en [esta guía](/guias/moto-110-125-150/). En una [GLH 150](/motos/honda/honda-glh-150/) el criterio es el mismo.
 
-Ushuaia pide guantes aunque haga calor, y que sean flexibles para el manubrio, el freno y el embrague. Ohio separa el liviano, el aislado y el impermeable. El aislado puede llevar puño largo, sobre la manga, y una tira de ajuste. Shima lo pide un poco más holgado, para que el aire aísle. Ohio define la hipotermia como una temperatura del cuerpo por debajo de lo normal, cuando no alcanza a generar el calor que necesita. Perforación del guante de calor: No informado.
+Ushuaia pide guantes aunque haga calor, y que sean flexibles para el manubrio, el freno y el embrague. Ohio separa el liviano, el aislado y el impermeable. El aislado puede llevar puño largo, sobre la manga, y una tira de ajuste. Shima lo pide un poco más holgado, para que el aire aísle. Ohio define la hipotermia como una temperatura del cuerpo por debajo de lo normal, cuando no alcanza a generar el calor que necesita.
 
 | Clima | Qué buscar | Límite |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ Antes de un viaje de verano, sumalo a la [revisión de antes de salir](/blog/pri
 
 ## Cómo elegir el talle y probarlo
 
-Una tabla de centímetros: No informado. La prueba es con el guante puesto.
+La prueba es con el guante puesto.
 
 Primero, la mano. Shima pide probarlo con la campera: que ajuste sin cortar la circulación, que el puño y la manga se superpongan, que no se salga al tirarlo y que, al tomar el manubrio, la yema no toque el fondo o apenas lo toque, y la palma no haga pliegues. En cuero, un poco más justo, porque cede.
 
@@ -100,7 +100,7 @@ Después, los comandos. Con el cierre hecho, los dedos tienen que llegar al fren
 
 ## Guantes impermeables para moto
 
-Impermeable y abrigo no son el mismo dato. Ohio nombra por separado el guante liviano, el aislado y el impermeable. Un conductor abrigado y seco, dice, atiende más que uno mojado y con frío. Cuánto abriga el impermeable: No informado.
+Impermeable y abrigo no son el mismo dato. Ohio nombra por separado el guante liviano, el aislado y el impermeable. Un conductor abrigado y seco, dice, atiende más que uno mojado y con frío.
 
 En el manual de Shima, el agua la frena una membrana. Un objeto filoso puede perforarla, y ahí deja de ser impermeable. Si la muñeca queda más baja que el codo, el puño va debajo de la capa impermeable de la campera. Si queda más alta, el puño va por encima. Es para que el agua no entre por la unión. El mismo manual no recomienda el cuero bajo la lluvia: empapado y después seco, pierde resistencia.
 
@@ -110,7 +110,7 @@ Si la ropa no repele el agua, Ushuaia aconseja ropa de lluvia para la campera, e
 
 La abrasión es otro dato. Ohio dice que el cuero y el textil de moto protegen, y que el jean no se considera resistente a la abrasión. Wales pide una capa impermeable aparte si la ropa no lo es, y escribe que el jean y la remera el piso los rompe.
 
-Qué mirar. El retrorreflectante, dice Ohio, devuelve la luz a quien te ilumina, más que el color claro solo. El negro se ve mal de día y no se ve de noche. Wales suma fluorescente de día y reflectivo de noche. Ushuaia, bandas reflectivas. El largo: Ohio pide mangas y piernas más largas, para la postura de manejo. Ushuaia pide un pantalón que no quede flojo ni se sacuda con el viento. En Ohio, el cierre corta el viento y se abre para ventilar. El cierre del traje de lluvia, las costuras selladas y si un cubrepantalón largo se engancha en la cadena: No informado.
+Qué mirar. El retrorreflectante, dice Ohio, devuelve la luz a quien te ilumina, más que el color claro solo. El negro se ve mal de día y no se ve de noche. Wales suma fluorescente de día y reflectivo de noche. Ushuaia, bandas reflectivas. El largo: Ohio pide mangas y piernas más largas, para la postura de manejo. Ushuaia pide un pantalón que no quede flojo ni se sacuda con el viento. En Ohio, el cierre corta el viento y se abre para ventilar.
 
 Quien va atrás necesita la misma protección, dice Ohio. Ushuaia incluye campera, pantalón, guantes y botas, según el clima.
 
@@ -120,4 +120,4 @@ Después de manejar, Shima pide un paño húmedo y, si hace falta, jabón suave.
 
 Revisalos después de cada salida y después de un accidente: desgaste, agujeros, costuras y cierres. En cuero, que no esté fino, rígido o quebradizo. Si hay daño, se cambian. En los impermeables, no pinches la membrana.
 
-Cuántos años duran: No informado. El manual no da un plazo. Da el estado: dañados, deformados o gastados de más, se reemplazan.
+Si están dañados, deformados o gastados de más, se reemplazan.
