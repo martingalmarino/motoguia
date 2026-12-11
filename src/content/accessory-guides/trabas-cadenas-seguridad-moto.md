@@ -12,11 +12,6 @@ sourceIds:
   - sold-secure-ratings
   - sold-secure-powered-cycle
   - abus-guia-moto-en-ruta
-  - abus-granit-sledg-77
-  - abus-detecto-8077-cadena
-  - abus-wba-100
-  - abus-steel-o-flex
-  - abus-steel-o-flex-950
 relatedModelIds:
   - honda-wave-110s
   - honda-navi
@@ -34,9 +29,9 @@ faqs:
   - q: "¿Qué es mejor, cadena o candado en U?"
     a: "ABUS marca el candado en U como el tipo más seguro y la cadena como la forma de atar la moto a un punto fijo. En una moto grande, el candado solo en la rueda impide que la manejen y no que se la lleven. Por eso recomiendan usar los dos."
   - q: "¿Sirve la traba de disco sola?"
-    a: "Traba el disco. En el Detecto, ABUS dice que podés usarla sin la cadena en una parada corta. Para que cueste más llevársela, la misma guía pide anclarla a un punto fijo."
+    a: "Traba el disco. ABUS dice que la traba de disco se puede usar sin la cadena en una parada corta. Para que cueste más llevársela, la misma guía pide anclarla a un punto fijo."
   - q: "¿Dónde se ancla la moto en la calle?"
-    a: "A un punto fijo. ABUS pone de ejemplo un poste de luz o un poste de cerco, pasando la cadena o el candado por la rueda o el cuadro, lejos del piso. Esas páginas no dan una altura en centímetros."
+    a: "A un punto fijo. ABUS pone de ejemplo un poste de luz o un poste de cerco, pasando la cadena o el candado por la rueda o el cuadro."
   - q: "¿Qué es Sold Secure?"
     a: "Un esquema de ensayo del Reino Unido. Para motos usa la categoría Powered Cycle, con dos grados: Diamond y Gold. Diamond incluye amoladora angular; Gold, no. No es una norma argentina."
   - q: "¿El seguro obligatorio cubre si me roban la moto?"
@@ -55,16 +50,16 @@ Si vas a dejarla parada en un viaje, sumá la traba a la [revisión de antes de 
 
 ## Tipos de traba
 
-La tabla no ordena marcas. Las medidas son las que ABUS publica en fichas concretas. No son un mínimo del mercado. Sold Secure, en Powered Cycle (motos, ciclomotores, scooters y bicicletas eléctricas), aprueba entre otros productos trabas de disco, cadenas con candado, candados en U, cables y anclas de piso o de pared.
+La tabla no ordena marcas. Describe cada tipo, no un modelo. Sold Secure, en Powered Cycle (motos, ciclomotores, scooters y bicicletas eléctricas), aprueba entre otros productos trabas de disco, cadenas con candado, candados en U, cables y anclas de piso o de pared.
 
 | Tipo | Ventaja | Límite |
 | --- | --- | --- |
-| Traba de disco | Compacta: se pone en el disco. El Granit Sledg 77 publica un bulón de 13 mm de acero especial endurecido y un cable para acordarte de sacarla. | Traba el disco. Para atarla a un poste hace falta la cadena o el candado en U. |
-| Cadena | Flexible. El Detecto XPlus 8077 2.0 publica 120 cm y 12 mm de acero endurecido para rodear un objeto fijo y engancharla al bulón. | Ese combo pesa 5,2 kg. ABUS pide no dejarla sobre el piso ni muy cerca. |
+| Traba de disco | Compacta: se pone en el disco y se puede llevar en el viaje, bajo el asiento o en una mochila. | Traba el disco. Para atarla a un poste hace falta la cadena o el candado en U. |
+| Cadena | Flexible: une la moto al cuadro o a un punto fijo y dificulta que la levanten. | Sin un punto fijo, no impide que se la lleven. |
 | Candado en U | ABUS lo marca como el tipo más seguro. En una moto chica se pasa por la rueda y un poste. | En una moto grande, solo en la rueda, impide que la manejen y no que se la lleven. |
-| Cable | El Steel-O-Flex lleva manguitos de acero endurecido: es flexible y rodea un punto fijo. | Esos manguitos resisten bastante más que un cable simple. Sin material ni diámetro en la caja, no hay dato. |
-| Ancla de piso o de pared | El WBA 100 se fija al piso o a la pared, con grillete de 16 mm y sello Powered Cycle Gold. | Sirve donde está instalada. En un alquiler, consultalo. Se usa con una traba. |
-| Alarma | En el Detecto, un sensor de tres ejes dispara al menos 100 decibelios (dB) durante 15 segundos y la traba se rearma. | Ese ruido dura 15 segundos y usa dos pilas AAA. No reemplaza el anclaje. |
+| Cable | Flexible y liviano. El cable va con manguitos de acero endurecido y puede rodear un punto fijo. | Sin material ni diámetro en la caja, no hay dato. |
+| Ancla de piso o de pared | Se fija al piso o a la pared y puede mostrar un sello Powered Cycle. | Sirve donde está instalada. Se usa con una traba. |
+| Alarma | Un sensor de movimiento, que mira en varias direcciones, dispara un ruido si la moto se mueve. | No reemplaza el anclaje a un punto fijo. |
 
 ABUS recomienda dos trabas de distinto tipo, por ejemplo un candado en U y una cadena. Escribe que quien roba suele especializarse en un tipo, y que dos trabas suman tiempo.
 
@@ -74,9 +69,7 @@ El punto fijo, en los ejemplos de ABUS, es un poste de luz o un poste de cerco. 
 
 En una moto chica o un scooter, el candado en U se puede pasar por la rueda y el poste. En una más grande, solo en la rueda, frena que la manejen y no que la carguen: ahí piden sumar una cadena hasta el punto fijo. La cadena también puede ir al cuadro.
 
-No la dejes apoyada en el piso ni colgando cerca. ABUS lo pide para limitar el ataque a la fuerza. No publica una altura en centímetros.
-
-Para colocar una traba de disco, ABUS describe este uso: se abre, el bulón sale, lo pasás por el disco desde adentro y cerrás el cuerpo con la llave. En una parada corta se puede usar sin la cadena. Si la vas a dejar más tiempo, la cadena es la que la ata al punto fijo.
+La traba de disco se coloca rápido. En una parada corta se puede usar sin la cadena. Si la vas a dejar más tiempo, la cadena es la que la ata al punto fijo.
 
 ## Cómo se mide la resistencia
 
@@ -88,7 +81,7 @@ En la [página general de grados](https://soldsecure.com/ratings) hay cuatro: Di
 
 Para la moto, la página es [Powered Cycle](https://soldsecure.com/ratings/powered-cycle). Ahí hay dos grados, no cuatro: Diamond y Gold. El ensayo Diamond de esa categoría incluye amoladora angular, herramientas eléctricas y ensayo en máquina. El Gold no incluye amoladora. En 2022 los nombres Motorcycle y Motor Scooter pasaron a Powered Cycle. Es el mismo ensayo.
 
-Powered Cycle Gold y Pedal Cycle Diamond, escribe Sold Secure, se ensayan con las mismas herramientas, métodos y tiempos. El WBA 100 muestra los dos sellos. Para la moto, el que corresponde es Powered Cycle.
+Powered Cycle Gold y Pedal Cycle Diamond, escribe Sold Secure, se ensayan con las mismas herramientas, métodos y tiempos. Algunos productos muestran los dos sellos. Para la moto, el que corresponde es Powered Cycle.
 
 Mirá el sello o buscá el producto en su lista: la actualizan y bajan de grado lo que deja de cumplirlo. Algunas aseguradoras piden un grado. Esa página no habla de pólizas argentinas: lo que pide la tuya está en el contrato.
 
