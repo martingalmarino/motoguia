@@ -76,7 +76,7 @@ En una moto chica o un scooter, el candado en U se puede pasar por la rueda y el
 
 No la dejes apoyada en el piso ni colgando cerca. ABUS lo pide para limitar el ataque a la fuerza. No publica una altura en centímetros.
 
-El Sledg 77 se abre, el bulón sale, lo pasás por el disco desde adentro y cerrás el cuerpo con la llave. En una parada corta, el Detecto se puede usar sin la cadena. Si la vas a dejar más tiempo, la cadena es la que la ata al punto fijo.
+Para colocar una traba de disco, ABUS describe este uso: se abre, el bulón sale, lo pasás por el disco desde adentro y cerrás el cuerpo con la llave. En una parada corta se puede usar sin la cadena. Si la vas a dejar más tiempo, la cadena es la que la ata al punto fijo.
 
 ## Cómo se mide la resistencia
 
@@ -96,7 +96,7 @@ Mirá el sello o buscá el producto en su lista: la actualizan y bajan de grado 
 
 Norma o certificación argentina específica para trabas y cadenas: No informado. El artículo 33 inciso b no fija sello, espesor ni material para el candado que compres después.
 
-Leé, si el fabricante lo imprime, el espesor y el material. En los ejemplos de ABUS: bulón de 13 mm o de 13,5 mm, cadena de 12 mm, manguitos de 25 mm en el Steel-O-Flex 950, grillete de 16 mm, acero endurecido. ABUS anota que los manguitos de 25 mm son el espesor que reserva para cables de scooters y motos livianas. Si la caja no publica material ni diámetro, no hay dato.
+Leé, si el fabricante lo imprime, el espesor y el material. Si la caja no publica material ni diámetro, no hay dato.
 
 ## Una cub y una 150
 
@@ -104,13 +104,9 @@ El peso es el de cada ficha de este sitio, en orden de marcha. En la [Wave 110S]
 
 ABUS no publica un peso de corte entre moto chica y moto grande. Si la traba solo impide que la rueda gire, la moto se puede cargar. El punto fijo es el paso que marcan para dificultar eso, en las tres.
 
-El combo Detecto pesa 5,2 kg. Es el peso de esa ficha, no el de todas las cadenas. En una Wave de 102 kg, esos 5,2 kg se cargan y se descargan cada vez.
-
 ## La alarma
 
-En el Detecto XPlus 8077 2.0 el sensor mira los tres ejes. Una vibración menor da siete tonos. Si el movimiento sigue, suenan al menos 100 dB durante 15 segundos y la traba se rearma. Con el reconocimiento del disco, ABUS dice que podés llevarla cerrada sin que suene, porque distingue cuando está puesta.
-
-Se puede usar sin la cadena en una parada corta y con la cadena para anclarla. Trae dos pilas AAA. Si la pila se agota, queda el bulón de acero. La alarma no ata la moto a un poste.
+ABUS describe la traba de disco con alarma como una forma rápida de trabar el disco. Un sensor de movimiento, que mira en varias direcciones, dispara un ruido si la moto se mueve. La alarma no reemplaza el anclaje a un punto fijo.
 
 ## Seguro y robo
 
