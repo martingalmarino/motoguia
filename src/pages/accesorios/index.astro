@@ -24,21 +24,27 @@ function accessoryKind(ids: string[]): 'helmet' | 'gloves' | 'lock' {
 ---
 
 <BaseLayout
-  title="Guías de accesorios para moto"
-  description="Cómo elegir casco, guantes y trabas para moto en Argentina: normas, talles y qué mirar antes de comprar."
+  title="Accesorios para moto: guías de compra en Argentina"
+  description="Guías para elegir casco, guantes, impermeable, trabas y cadenas para moto en Argentina: normas vigentes, criterios prácticos y qué revisar antes de comprar."
   path={paths.accessories}
 >
   <div class="wrap">
     <PageHeader
       crumbs={crumbs}
       eyebrow="Equipamiento"
-      title="Equipamiento y accesorios"
-      lede="Casco, guantes y trabas: qué mirar antes de comprar para andar más seguro."
+      title="Accesorios para moto"
+      lede="Casco, guantes e impermeable, y trabas y cadenas: leelas en ese orden y revisá la norma antes de comprar."
     />
 
     <section class="section" aria-labelledby="accesorios-lista">
       <h2 id="accesorios-lista" class="visually-hidden">Guías de accesorios</h2>
-      <div class="editorial-cards">
+      <div class="stack">
+        <div class="prose">
+          <p>
+            Acá están las tres guías de equipamiento que publicamos: casco, guantes e impermeable, y trabas y cadenas. Elegimos los criterios con la normativa vigente y con fuentes técnicas, sin recomendar marcas ni modelos. No vendemos nada y no publicamos un precio si no hay una lista oficial. Si vas a leerlas en orden, empezá por el casco, seguí con guantes e impermeable y cerrá con trabas y cadenas.
+          </p>
+        </div>
+        <div class="editorial-cards">
         {
           items.map((item) => {
             const kind = accessoryKind(item.data.accessoryCategoryIds);
@@ -70,10 +76,29 @@ function accessoryKind(ids: string[]): 'helmet' | 'gloves' | 'lock' {
             );
           })
         }
+        </div>
       </div>
-      <p class="muted">
-        Si un enlace de compra es de afiliado, lo indicamos. <a href={paths.affiliates}>Cómo trabajamos con afiliados</a>.
-      </p>
+    </section>
+
+    <section class="section" aria-labelledby="accesorios-ley">
+      <div class="section-heading">
+        <div>
+          <h2 id="accesorios-ley">Lo que dice la ley</h2>
+        </div>
+      </div>
+      <div class="stack">
+        <div class="prose">
+          <p>
+            La Ley 24.449, el Decreto 779/95 y el Decreto 196/2025 piden casco normalizado para quien maneja y para el acompañante. Si la moto no tiene parabrisas, quien maneja usa anteojos. Ni la ley ni esos decretos exigen guantes ni indumentaria. El artículo 33 inciso b de la ley menciona un dispositivo antirrobo, pero no fija espesor ni sello para los candados externos.
+          </p>
+          <p>
+            Los papeles para circular en la Ciudad y en la Provincia de Buenos Aires están en <a href={`${paths.blog}documentos-para-circular-en-moto-caba-provincia-buenos-aires/`}>documentos para circular</a>. Los montos de las multas bonaerenses, en <a href={`${paths.blog}multas-moto-provincia-buenos-aires-uf-diciembre-2026/`}>multas de moto en la Provincia</a>. Cómo elegimos las fuentes está en la <a href={paths.methodology}>metodología</a>. Para otras decisiones de compra, seguí por las <a href={paths.guides}>guías</a>.
+          </p>
+        </div>
+        <p class="muted">
+          Si un enlace de compra es de afiliado, lo indicamos. <a href={paths.affiliates}>Cómo trabajamos con afiliados</a>.
+        </p>
+      </div>
     </section>
   </div>
 </BaseLayout>
