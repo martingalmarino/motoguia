@@ -2487,5 +2487,75 @@
         "ropa-de-lluvia",
         "pantalon-sin-flamear"
       ]
+    },
+    {
+      "id": "sist-en-17092-2-2020-preview",
+      "title": "SIST EN 17092-2:2020, vista previa: ropa de protección para motociclistas, clase AAA",
+      "url": "https://cdn.standards.iteh.ai/samples/63246/f050b0e0b3034857a47780b117fc37d2/SIST-EN-17092-2-2020.pdf",
+      "publisher": "Slovenski inštitut za standardizacijo / CEN",
+      "publishedAt": "2020-02-01",
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-17092-clases",
+        "en-17092-zonas",
+        "en-17092-limite-lesiones"
+      ]
+    },
+    {
+      "id": "satra-ensayos-ropa-moto",
+      "title": "Motorcycle Protective Clothing and PPE Testing",
+      "url": "https://www.satra.com/testing/ppe/motorcycle-ppe",
+      "publisher": "SATRA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "darmstadt-abrasion",
+        "costura-desgarro-retencion",
+        "ergonomia-protecciones-en-su-lugar"
+      ]
+    },
+    {
+      "id": "satra-lista-normas-ppe-moto",
+      "title": "Safety standards for motorcyclists’ protective gloves",
+      "url": "https://www.satra.com/knowledge-hub/publications/satra-spotlight/safety-standards-for-motorcyclists-protective-gloves",
+      "publisher": "SATRA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-17092-seis-partes",
+        "en-1621-partes",
+        "marca-ce-reglamento-ppe"
+      ]
+    },
+    {
+      "id": "satra-en-1621-2-espalda",
+      "title": "A European standard for motorcyclists' back protection",
+      "url": "https://www.satra.com/knowledge-hub/publications/satra-spotlight/a-european-standard-for-motorcyclists-back-protection",
+      "publisher": "SATRA",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-1621-2-niveles",
+        "en-1621-2-tipos-espalda",
+        "ce-reglamento-2016-425"
+      ]
+    },
+    {
+      "id": "polymers-2019-en-1621-1",
+      "title": "Effect of Accelerated Ageing on the Mechanical and Structural Properties of the Material System Used in Protectors",
+      "url": "https://www.mdpi.com/2073-4360/11/8/1263",
+      "publisher": "Polymers (MDPI)",
+      "publishedAt": "2019-07-30",
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "en-1621-1-nivel-1-y-2",
+        "en-1621-1-fuerza-transmitida",
+        "en-1621-1-energia-50-j"
+      ]
     }
   ]
