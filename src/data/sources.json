@@ -2349,5 +2349,18 @@
         "shoei-un-impacto",
         "shoei-reemplazo-tres-anos"
       ]
+    },
+    {
+      "id": "decreto-196-2025-texto",
+      "title": "Decreto 196/2025, texto y Anexo C (IF-2025-26401116-APN-SSTAU#MEC)",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/decreto-196-2025-410682/texto",
+      "publisher": "Argentina.gob.ar",
+      "publishedAt": "2025-03-18",
+      "accessedAt": "2026-12-11",
+      "countryScope": "AR",
+      "supports": [
+        "art29-cierre-unece-iram",
+        "anexo-c-cascos-iram-r22-dot"
+      ]
     }
   ]
