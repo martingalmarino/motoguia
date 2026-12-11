@@ -2599,5 +2599,47 @@
         "cordones-y-cadena",
         "sra-srb-src"
       ]
+    },
+    {
+      "id": "msf-manual-operador-carga",
+      "title": "Motorcycle Operator Manual, 18.ª edición (revisión de junio de 2020): pasajeros y carga",
+      "url": "https://www.msf-usa.org/wp-content/uploads/2023/02/motorcycle-operator-manual.pdf",
+      "publisher": "Motorcycle Safety Foundation (MSF)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "carga-sobre-o-delante-del-eje",
+        "alforjas-peso-parejo",
+        "presion-suspension-gvwr"
+      ]
+    },
+    {
+      "id": "ohio-carga-pasajeros-equipaje",
+      "title": "Carrying Passengers and Cargo",
+      "url": "https://motorcycle.ohio.gov/rider-safety-resources/motorcycle-operator-manual/carrying-passengers-and-cargo",
+      "publisher": "Motorcycle Ohio / Ohio Department of Public Safety",
+      "publishedAt": "2026-02-20",
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "baul-para-lo-liviano",
+        "topes-de-accesorio",
+        "luces-escape-y-correas"
+      ]
+    },
+    {
+      "id": "rospa-carga-moto-reparto",
+      "title": "Driving and Riding for Work in the Gig Economy: carga en moto",
+      "url": "https://www.rospa.com/siteassets/pages/road-safety/road-safety-resources/free-road-safety-information/employers/driving-for-work-gig-economy-guide.pdf",
+      "publisher": "RoSPA (Royal Society for the Prevention of Accidents)",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "sobrecarga-y-estabilidad",
+        "alforjas-antes-que-mochila",
+        "reparto-en-moto"
+      ]
     }
   ]
