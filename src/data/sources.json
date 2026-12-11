@@ -2362,5 +2362,46 @@
         "art29-cierre-unece-iram",
         "anexo-c-cascos-iram-r22-dot"
       ]
+    },
+    {
+      "id": "sold-secure-ratings",
+      "title": "Sold Secure: grados Diamond, Gold, Silver y Bronze",
+      "url": "https://soldsecure.com/ratings",
+      "publisher": "Sold Secure",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "sold-secure-cuatro-grados",
+        "sold-secure-diamond-amoladora"
+      ]
+    },
+    {
+      "id": "sold-secure-powered-cycle",
+      "title": "Sold Secure Powered Cycle: Diamond y Gold para motos",
+      "url": "https://soldsecure.com/ratings/powered-cycle",
+      "publisher": "Sold Secure",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "powered-cycle-diamond-gold",
+        "powered-cycle-tipos",
+        "powered-cycle-nombre-2022"
+      ]
+    },
+    {
+      "id": "abus-guia-moto-en-ruta",
+      "title": "ABUS: cómo trabar la moto en la calle",
+      "url": "https://www.abus.com/int/Guide/Motorbike-security/En-route",
+      "publisher": "ABUS",
+      "publishedAt": null,
+      "accessedAt": "2026-12-11",
+      "countryScope": "INT",
+      "supports": [
+        "abus-punto-fijo",
+        "abus-candado-u",
+        "abus-dos-trabas"
+      ]
     }
   ]
