@@ -1,0 +1,35 @@
+---
+import { blogArchivePath, blogCategoryPath, type BlogCategory } from '../../lib/content/blog-archive';
+
+interface Props {
+  categories: BlogCategory[];
+  total: number;
+  /** Sin slug, el chip activo es «Todas». */
+  currentSlug?: string;
+}
+
+const { categories, total, currentSlug } = Astro.props;
+---
+
+<nav class="blog-cats" aria-label="Categorías del blog">
+  <ul class="blog-cats__list">
+    <li>
+      <a class="blog-cats__chip" href={blogArchivePath()} aria-current={currentSlug ? undefined : 'page'}>
+        Todas <span class="blog-cats__count">({total})</span>
+      </a>
+    </li>
+    {
+      categories.map((category) => (
+        <li>
+          <a
+            class="blog-cats__chip"
+            href={blogCategoryPath(category.slug)}
+            aria-current={currentSlug === category.slug ? 'page' : undefined}
+          >
+            {category.name} <span class="blog-cats__count">({category.count})</span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

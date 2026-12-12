@@ -1,0 +1,65 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import BlogArchive from '../../../components/editorial/BlogArchive.astro';
+import { paths } from '../../../config/site';
+import { getPublishedBlogPosts } from '../../../lib/content/catalog';
+import {
+  blogCategories,
+  blogCategoryPath,
+  categoryDescription,
+  categoryLede,
+  paginate,
+  sameCategory,
+} from '../../../lib/content/blog-archive';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedBlogPosts();
+  return blogCategories(posts.map((post) => ({ category: post.data.category }))).map((category) => ({
+    params: { slug: category.slug },
+  }));
+}
+
+const slug = Astro.params.slug;
+if (!slug) throw new Error('Falta el slug de la categoría');
+
+const posts = await getPublishedBlogPosts();
+const categories = blogCategories(posts.map((post) => ({ category: post.data.category })));
+const category = categories.find((item) => item.slug === slug);
+if (!category) throw new Error(`No hay categoría ${slug}`);
+
+const filtered = posts.filter((post) => sameCategory(post.data.category, slug));
+const view = paginate(filtered, 1);
+if (!view) throw new Error(`No se pudo armar la categoría ${slug}`);
+
+const path = blogCategoryPath(slug);
+const crumbs = [
+  { href: paths.home, label: 'Inicio' },
+  { href: paths.blog, label: 'Blog' },
+  { href: path, label: category.name },
+];
+---
+
+<BaseLayout
+  title={category.name}
+  description={categoryDescription(category.count, category.name)}
+  path={path}
+  noindex={!category.indexable}
+>
+  <BlogArchive
+    crumbs={crumbs}
+    eyebrow="Blog"
+    title={category.name}
+    lede={categoryLede(category.count, category.name)}
+    posts={view.items}
+    categories={categories}
+    totalPosts={posts.length}
+    currentSlug={slug}
+    listHeading={`Artículos de ${category.name}`}
+    page={view.page}
+    pageCount={view.pageCount}
+    from={view.from}
+    to={view.to}
+    total={view.total}
+    hrefForPage={(page) => blogCategoryPath(slug, page)}
+  />
+</BaseLayout>

@@ -1,0 +1,76 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import BlogCategoryBar from './BlogCategoryBar.astro';
+import BlogPagination from './BlogPagination.astro';
+import BlogPostList from './BlogPostList.astro';
+import PageHeader from './PageHeader.astro';
+import type { BlogCategory } from '../../lib/content/blog-archive';
+
+interface Props {
+  crumbs: { href: string; label: string }[];
+  eyebrow: string;
+  title: string;
+  lede: string;
+  posts: CollectionEntry<'blog'>[];
+  categories: BlogCategory[];
+  totalPosts: number;
+  currentSlug?: string;
+  listHeading: string;
+  page: number;
+  pageCount: number;
+  from: number;
+  to: number;
+  total: number;
+  hrefForPage: (page: number) => string;
+}
+
+const {
+  crumbs,
+  eyebrow,
+  title,
+  lede,
+  posts,
+  categories,
+  totalPosts,
+  currentSlug,
+  listHeading,
+  page,
+  pageCount,
+  from,
+  to,
+  total,
+  hrefForPage,
+} = Astro.props;
+---
+
+<div class="wrap">
+  <PageHeader crumbs={crumbs} eyebrow={eyebrow} title={title} lede={lede} />
+  <BlogCategoryBar categories={categories} total={totalPosts} currentSlug={currentSlug} />
+  <section class="section" aria-labelledby="blog-lista">
+    <h2 id="blog-lista" class="visually-hidden">{listHeading}</h2>
+    {
+      posts.length === 0 ? (
+        <div class="empty-state">
+          <p>Próximamente: artículos sobre el mercado de motos en Argentina.</p>
+        </div>
+      ) : (
+        <BlogPostList posts={posts} eagerFirst />
+      )
+    }
+    {
+      pageCount > 1 && (
+        <BlogPagination page={page} pageCount={pageCount} from={from} to={to} total={total} hrefForPage={hrefForPage} />
+      )
+    }
+  </section>
+</div>
+
+<style>
+  .empty-state {
+    padding: 3rem 1.5rem;
+    text-align: center;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border-radius: 0.5rem;
+  }
+</style>

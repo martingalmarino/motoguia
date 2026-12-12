@@ -1,0 +1,68 @@
+---
+import { PAGE_ELLIPSIS, pageWindow, paginationSummary } from '../../lib/content/blog-archive';
+
+interface Props {
+  page: number;
+  pageCount: number;
+  from: number;
+  to: number;
+  total: number;
+  hrefForPage: (page: number) => string;
+}
+
+const { page, pageCount, from, to, total, hrefForPage } = Astro.props;
+const tokens = pageWindow(page, pageCount);
+const prevDisabled = page <= 1;
+const nextDisabled = page >= pageCount;
+---
+
+<nav class="blog-pagination" aria-label="Paginación">
+  <div class="blog-pagination__bar">
+    {
+      prevDisabled ? (
+        <span class="blog-pagination__btn is-disabled" aria-disabled="true">
+          ← Anterior
+        </span>
+      ) : (
+        <a class="blog-pagination__btn" href={hrefForPage(page - 1)} rel="prev">
+          ← Anterior
+        </a>
+      )
+    }
+    <ol class="blog-pagination__pages">
+      {
+        tokens.map((token) =>
+          token === PAGE_ELLIPSIS ? (
+            <li aria-hidden="true">
+              <span>…</span>
+            </li>
+          ) : (
+            <li>
+              <a
+                class="blog-pagination__num"
+                href={hrefForPage(token)}
+                aria-current={token === page ? 'page' : undefined}
+                aria-label={`Página ${token}`}
+              >
+                {token}
+              </a>
+            </li>
+          ),
+        )
+      }
+    </ol>
+    <span class="blog-pagination__status">Página {page} de {pageCount}</span>
+    {
+      nextDisabled ? (
+        <span class="blog-pagination__btn is-disabled" aria-disabled="true">
+          Siguiente →
+        </span>
+      ) : (
+        <a class="blog-pagination__btn" href={hrefForPage(page + 1)} rel="next">
+          Siguiente →
+        </a>
+      )
+    }
+  </div>
+  <p class="blog-pagination__summary">{paginationSummary(from, to, total)}</p>
+</nav>
