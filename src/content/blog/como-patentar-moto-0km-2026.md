@@ -5,7 +5,7 @@ seoTitle: "Cómo patentar una moto 0 km en 2026: papeles, costo y trámite onlin
 category: Trámites
 pubDate: 2026-11-27
 author: Lautaro Diaz
-updatedDate: 2026-12-03
+updatedDate: 2026-12-16
 heroImage:
   path: /images/blog/como-patentar-moto-0km-2026.jpg
   alt: "Frente de una concesionaria de motos CFMoto en Villa Devoto, Buenos Aires, con motos nuevas detrás de la vidriera y un cartel de financiación prendaria"
@@ -16,6 +16,8 @@ sources:
     url: https://www.argentina.gob.ar/servicio/inscribir-por-primera-vez-el-dominio-de-un-automotor
   - name: "DNRPA - Guía de trámites: inscripción inicial (consultado el 27/11/2026)"
     url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/inscripcion.htm
+  - name: "DNRPA - Digesto de Normas Técnico-Registrales, Título I, Capítulo VII: verificación de los automotores"
+    url: https://www.dnrpa.gov.ar/nuevodigesto/digesto/Titulo1.pdf
   - name: "DNRPA - Anexo II, aranceles de motovehículos (consultado el 27/11/2026)"
     url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/anexo_aranceles20260901_motovehiculos.pdf
   - name: "DNRPA - Anexo II, aranceles de motovehículos, Resolución 586/2026 (vigente desde el 2/12/2026)"
@@ -61,7 +63,7 @@ Según argentina.gob.ar y la guía de trámites de la DNRPA:
 - **Solicitud Tipo 01** (nacional o importado, según el origen de la moto), completa a tu favor y con la firma certificada por la concesionaria, el Registro o un escribano. Te la entrega la concesionaria.
 - **Factura de compra**, original y fotocopia.
 - **Certificado de fabricación o de importación**.
-- **Formulario 12 de verificación física**, que puede hacer una planta habilitada, la fábrica o la concesionaria oficial que vendió la moto. Según argentina.gob.ar, tiene una validez de 150 días hábiles.
+- **Formulario 12 de verificación física**, que puede hacer una planta habilitada, la fábrica o la concesionaria oficial que vendió la moto. Según el Digesto de la DNRPA, la verificación previa a la inscripción inicial de una 0 km no tiene plazo de vencimiento.
 - **Un documento que acredite tu domicilio** o el de guarda habitual de la moto.
 
 Ya en el Registro se completa el Formulario 13, que da de alta la patente a tu nombre.
