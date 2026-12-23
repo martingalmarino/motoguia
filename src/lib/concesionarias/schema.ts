@@ -78,6 +78,7 @@ export const registroSchema = z
       .string()
       .url()
       .refine((value) => /^https?:\/\//i.test(value), 'web debe ser http(s)')
+      .refine((value) => !/^https?:\/\/https?:\/\//i.test(value), 'web tiene el protocolo repetido')
       .nullable(),
     horario: z.string().min(1).nullable(),
     tipo: z.enum(['oficial', 'multimarca']).nullable(),
@@ -179,6 +180,9 @@ export function validateConcesionariaDataset(input: DatasetInput): string[] {
         errors.push(`${where}: fuente_url no es el listado de la marca`);
       }
       if ((row.lat == null) !== (row.lng == null)) errors.push(`${where}: lat y lng van juntos`);
+      if (row.lat === -34.603722 && row.lng === -58.381592) {
+        errors.push(`${where}: lat y lng son la coordenada por defecto y no se pueden usar`);
+      }
       for (const text of stringsOf(row)) {
         if (text.includes('@')) errors.push(`${where}: contiene @`);
         else if (PRIVADO.test(text)) errors.push(`${where}: contiene un contacto que no se publica`);

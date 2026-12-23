@@ -106,6 +106,14 @@ describe('concesionarias', () => {
     expect(errores([registro({ tipo: 'exclusivo' })])).toMatch(/tipo/);
   });
 
+  it('falla si la web tiene el protocolo repetido', () => {
+    expect(errores([registro({ web: 'http://http://www.fullmotos.com' })])).toMatch(/protocolo repetido/);
+  });
+
+  it('falla si lat y lng son la coordenada por defecto', () => {
+    expect(errores([registro({ lat: -34.603722, lng: -58.381592 })])).toMatch(/coordenada por defecto/);
+  });
+
   it('no guarda nombre para Corven ni Mondial', () => {
     const marcas = [
       { slug: 'corven', nombre: 'Corven', fuente_nombre: 'Corven Motos', fuente_url: 'https://corvenmotos.com.ar/concesionarios/', brand_id: 'corven' },
