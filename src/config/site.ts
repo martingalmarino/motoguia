@@ -182,6 +182,7 @@ export const footerGroups: { title: string; links: NavLink[] }[] = [
       { href: paths.catalog, label: 'Catálogo' },
       { href: paths.prices, label: 'Precios' },
       { href: paths.brands, label: 'Marcas' },
+      { href: '/concesionarias/', label: 'Concesionarias' },
       { href: paths.rankingLatest, label: `Más vendidas ${latestRankingYear}` },
       { href: '/motos/110cc/', label: 'Motos 110 cc' },
       { href: '/motos/150cc/', label: 'Motos 150 cc' },
