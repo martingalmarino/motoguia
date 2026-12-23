@@ -34,14 +34,22 @@ const crumbs = [
     <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
     {
       pagina.combos.length > 0 && (
-        <Directorio
-          id="concesionarias-por-marca"
-          titulo={`Concesionarias por marca en ${pagina.provincia.nombre}`}
-          items={pagina.combos}
-        />
+        <div class="cnc-combos">
+          <Directorio
+            id="concesionarias-por-marca"
+            titulo={`Concesionarias por marca en ${pagina.provincia.nombre}`}
+            items={pagina.combos}
+          />
+        </div>
       )
     }
     <FiltroProvincia grupos={pagina.grupos} marcas={pagina.marcas} localidades={pagina.localidades} />
     <FuenteNota fuentes={pagina.fuentes} />
   </div>
 </BaseLayout>
+
+<style>
+  .cnc-combos {
+    margin-bottom: 24px;
+  }
+</style>
