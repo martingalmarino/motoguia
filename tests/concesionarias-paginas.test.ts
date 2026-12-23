@@ -232,7 +232,7 @@ describe('páginas de concesionarias', () => {
     const cordoba = paginaProvincia('cordoba');
     expect(cordoba).not.toBeNull();
     const opcion = cordoba!.localidades.filter((item) => item.valor === 'cordoba');
-    expect(opcion).toEqual([{ valor: 'cordoba', nombre: 'Córdoba', cantidad: 13 }]);
+    expect(opcion).toEqual([{ valor: 'cordoba', nombre: 'Córdoba', cantidad: 21 }]);
     const caba = paginaProvincia('caba');
     expect(caba!.localidades.find((item) => item.valor === SIN_LOCALIDAD)?.nombre).toBe(ETIQUETA_SIN_LOCALIDAD);
     const sinDato = caba!.grupos.flatMap((grupo) => grupo.locales).find((local) => local.localidadClave === SIN_LOCALIDAD);
@@ -299,6 +299,55 @@ describe('páginas de concesionarias', () => {
         expect(grupo.enlace).toBeNull();
       }
     }
+  });
+
+  it('enlaza desde la provincia solo a combos publicados', () => {
+    const cordoba = paginaProvincia('cordoba');
+    expect(cordoba).not.toBeNull();
+    expect(cordoba!.combos.map((item) => item.href)).toEqual([
+      '/concesionarias/marca/honda/cordoba/',
+      '/concesionarias/marca/yamaha/cordoba/',
+      '/concesionarias/marca/gilera/cordoba/',
+      '/concesionarias/marca/hero/cordoba/',
+      '/concesionarias/marca/bajaj/cordoba/',
+      '/concesionarias/marca/sunra/cordoba/',
+      '/concesionarias/marca/kawasaki/cordoba/',
+    ]);
+    expect(cordoba!.combos.some((item) => item.href.includes('/corven/'))).toBe(false);
+    const santaCruz = paginaProvincia('santa-cruz');
+    expect(santaCruz?.combos).toEqual([]);
+    for (const slug of slugsProvincia()) {
+      const pagina = paginaProvincia(slug);
+      for (const combo of pagina!.combos) {
+        expect(slugsCombo().some((item) => `/concesionarias/marca/${item.marca}/${item.provincia}/` === combo.href)).toBe(
+          true,
+        );
+      }
+    }
+  });
+
+  it('enlaza el combo a la provincia, la marca y las otras marcas de esa provincia', () => {
+    const pagina = paginaCombo('honda', 'cordoba');
+    expect(pagina).not.toBeNull();
+    expect(pagina!.relacionadas.map((item) => item.href)).toEqual([
+      '/concesionarias/cordoba/',
+      '/concesionarias/marca/honda/',
+    ]);
+    expect(pagina!.otrasMarcas.map((item) => item.href)).toEqual([
+      '/concesionarias/marca/yamaha/cordoba/',
+      '/concesionarias/marca/gilera/cordoba/',
+      '/concesionarias/marca/hero/cordoba/',
+      '/concesionarias/marca/bajaj/cordoba/',
+      '/concesionarias/marca/sunra/cordoba/',
+      '/concesionarias/marca/kawasaki/cordoba/',
+    ]);
+    expect(pagina!.otrasMarcas.some((item) => item.href.includes('/honda/'))).toBe(false);
+    const catamarca = paginaCombo('yamaha', 'catamarca');
+    expect(catamarca?.otrasMarcas).toEqual([]);
+    expect(catamarca?.relacionadas.map((item) => item.href)).toEqual([
+      '/concesionarias/catamarca/',
+      '/concesionarias/marca/yamaha/',
+    ]);
   });
 
   it('suma al sitemap solo las páginas indexables, con lastmod', () => {

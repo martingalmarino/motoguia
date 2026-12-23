@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/editorial/PageHeader.astro';
+import Directorio from '../../components/concesionarias/Directorio.astro';
 import FiltroProvincia from '../../components/concesionarias/FiltroProvincia.astro';
 import FuenteNota from '../../components/concesionarias/FuenteNota.astro';
 import { paths } from '../../config/site';
@@ -31,7 +32,24 @@ const crumbs = [
 >
   <div class="wrap">
     <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    {
+      pagina.combos.length > 0 && (
+        <div class="cnc-combos">
+          <Directorio
+            id="concesionarias-por-marca"
+            titulo={`Concesionarias por marca en ${pagina.provincia.nombre}`}
+            items={pagina.combos}
+          />
+        </div>
+      )
+    }
     <FiltroProvincia grupos={pagina.grupos} marcas={pagina.marcas} localidades={pagina.localidades} />
     <FuenteNota fuentes={pagina.fuentes} />
   </div>
 </BaseLayout>
+
+<style>
+  .cnc-combos {
+    margin-bottom: 24px;
+  }
+</style>

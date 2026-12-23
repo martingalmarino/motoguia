@@ -27,6 +27,7 @@ import {
   parseSunra,
   parseYamaha,
 } from './parse.mjs';
+import { limpiarRegistros } from '../../src/lib/concesionarias/normalizar.ts';
 
 const root = process.cwd();
 const dataDir = join(root, 'src/data/concesionarias');
@@ -300,14 +301,22 @@ async function main() {
   const escritos = {};
   const textos = [];
   const descartados = [];
+  const pendientes = [];
   for (const marca of marcas) {
     const result = parsed[marca.slug];
     const { registros, excluidos } = assignIds(marca.slug, result.registros, fuente[marca.slug], fecha, bajas);
-    const text = `${JSON.stringify(registros, null, 2)}\n`;
-    assertPublico(text, `${marca.slug}.json`);
-    escritos[marca.slug] = registros;
-    textos.push([`${marca.slug}.json`, text]);
+    pendientes.push({ slug: marca.slug, registros });
     descartados.push(...result.descartados, ...excluidos);
+  }
+  const limpios = limpiarRegistros(pendientes.flatMap((item) => item.registros));
+  let cursor = 0;
+  for (const item of pendientes) {
+    const registros = limpios.slice(cursor, cursor + item.registros.length);
+    cursor += item.registros.length;
+    const text = `${JSON.stringify(registros, null, 2)}\n`;
+    assertPublico(text, `${item.slug}.json`);
+    escritos[item.slug] = registros;
+    textos.push([`${item.slug}.json`, text]);
   }
   for (const [name, text] of textos) writeFileSync(join(dataDir, name), text);
 

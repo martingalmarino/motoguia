@@ -19,6 +19,7 @@ import {
   varianteMasFrecuente,
   type ParteTelefono,
 } from './present';
+import { limpiarRegistros, normalizarWeb } from './normalizar';
 
 export type Registro = z.infer<(typeof import('./schema'))['registroSchema']>;
 
@@ -71,11 +72,18 @@ export type GrupoMarca = {
   locales: LocalVista[];
 };
 
+export type EnlaceDirectorio = {
+  href: string;
+  nombre: string;
+  cantidad: number;
+};
+
 export type PaginaProvincia = PaginaSeo & {
   provincia: ProvinciaRef;
   grupos: GrupoMarca[];
   marcas: OpcionFiltro[];
   localidades: OpcionFiltro[];
+  combos: EnlaceDirectorio[];
   fuentes: FuenteLinea[];
 };
 
@@ -96,6 +104,8 @@ export type PaginaCombo = PaginaSeo & {
   marca: MarcaRef;
   provincia: ProvinciaRef;
   locales: LocalVista[];
+  relacionadas: EnlaceDirectorio[];
+  otrasMarcas: EnlaceDirectorio[];
   fuentes: FuenteLinea[];
 };
 
@@ -133,11 +143,13 @@ function dataset(): Dataset {
   const provincias = readJson<ProvinciaRef[]>('provincias.json');
   const marcas = readJson<MarcaRef[]>('marcas.json');
   const bajas = readJson<BajaRef[]>('bajas.json');
-  const locales: LocalCargado[] = [];
+  const cargados: LocalCargado[] = [];
   for (const marca of marcas) {
     const filas = excluirBajas(readJson<Registro[]>(`${marca.slug}.json`), bajas);
-    for (const registro of filas) locales.push({ registro, marca });
+    for (const registro of filas) cargados.push({ registro, marca });
   }
+  const limpios = limpiarRegistros(cargados.map((fila) => fila.registro));
+  const locales = cargados.map((fila, index) => ({ marca: fila.marca, registro: limpios[index]! }));
   cache = { provincias, marcas, locales };
   return cache;
 }
@@ -170,7 +182,8 @@ export function esRutaConcesionarias(pathname: string): boolean {
 }
 
 function aVista(registro: Registro, marca: MarcaRef): LocalVista {
-  const web = registro.web && /^https?:\/\//i.test(registro.web) ? registro.web : null;
+  const webLimpia = normalizarWeb(registro.web);
+  const web = webLimpia && /^https?:\/\//i.test(webLimpia) ? webLimpia : null;
   return {
     id: registro.id,
     titulo: tituloLocal(registro.nombre, marca.nombre, registro.localidad),
@@ -395,6 +408,13 @@ export function paginaProvincia(slug: string): PaginaProvincia | null {
       if (b.valor === SIN_LOCALIDAD) return -1;
       return collator.compare(a.nombre, b.nombre);
     }),
+    combos: grupos
+      .filter((grupo) => comboSePublica(grupo.locales.length))
+      .map((grupo) => ({
+        href: pathCombo(grupo.slug, slug),
+        nombre: grupo.titulo,
+        cantidad: grupo.locales.length,
+      })),
     fuentes: fuentesDe(filas),
   };
 }
@@ -450,6 +470,28 @@ export function paginaCombo(marcaSlug: string, provinciaSlug: string): PaginaCom
   if (!marca || !provincia) return null;
   const filas = filasCombo(marcaSlug, provinciaSlug);
   if (!comboSePublica(filas.length)) return null;
+  const relacionadas: EnlaceDirectorio[] = [];
+  if (filasProvincia(provinciaSlug).length > 0) {
+    relacionadas.push({
+      href: pathProvincia(provinciaSlug),
+      nombre: `Concesionarias en ${provincia.nombre}`,
+      cantidad: filasProvincia(provinciaSlug).length,
+    });
+  }
+  if (filasMarca(marcaSlug).length > 0) {
+    relacionadas.push({
+      href: pathMarca(marcaSlug),
+      nombre: `Concesionarias ${marca.nombre} en Argentina`,
+      cantidad: filasMarca(marcaSlug).length,
+    });
+  }
+  const otrasMarcas = marcas
+    .filter((otra) => otra.slug !== marcaSlug && comboSePublica(contarCombo(otra.slug, provinciaSlug)))
+    .map((otra) => ({
+      href: pathCombo(otra.slug, provinciaSlug),
+      nombre: otra.nombre,
+      cantidad: contarCombo(otra.slug, provinciaSlug),
+    }));
   const title = `Concesionarias ${marca.nombre} en ${provincia.nombre}`;
   return {
     path: pathCombo(marcaSlug, provinciaSlug),
@@ -462,6 +504,8 @@ export function paginaCombo(marcaSlug: string, provinciaSlug: string): PaginaCom
     marca,
     provincia,
     locales: vistas(filas),
+    relacionadas,
+    otrasMarcas,
     fuentes: fuentesDe(filas),
   };
 }
