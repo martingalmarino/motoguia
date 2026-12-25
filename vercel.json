@@ -4,6 +4,18 @@
   "outputDirectory": "dist",
   "installCommand": "npm ci",
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/blog/benelli-bkx-300-precio-ficha-argentina-2026",
+      "destination": "/blog/benelli-bkx-300-ficha-precio-argentina-2026/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/benelli-bkx-300-precio-ficha-argentina-2026/",
+      "destination": "/blog/benelli-bkx-300-ficha-precio-argentina-2026/",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
