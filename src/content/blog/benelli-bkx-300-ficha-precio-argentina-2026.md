@@ -5,6 +5,7 @@ seoTitle: "Benelli BKX 300 en Argentina: ficha técnica, precio y peso (2026)"
 seoDescription: "Todo sobre la Benelli BKX 300 en Argentina: precio de lanzamiento ($9.890.000), motor de 292,4 cc, 28,6 hp, peso, suspensiones, ABS y licencia."
 category: Guías
 pubDate: 2026-12-20
+updatedDate: 2026-12-25
 author: Lautaro Diaz
 heroImage:
   path: /images/blog/benelli-bkx-300-ficha-precio-argentina-2026.jpg
@@ -20,6 +21,10 @@ sources:
     url: https://www.autoweb.com.ar/2026/12/11/benelli-lanza-la-bkx-y-suma-nuevas-versiones-de-la-trk/
   - name: MotosArgentinas - Benelli lanza cinco modelos Adventure en Argentina (gacetilla Grupo La Emilia, 10/12/2026)
     url: https://www.motosargentinas.com.ar/2026/12/benelli-lanza-cinco-modelos-adventure.html
+  - name: "Honda Motos Argentina - XR300L Tornado (precio sugerido vigencia 01/12 al 31/12/2026)"
+    url: https://motos.honda.com.ar/modelos/xr300l-tornado
+  - name: "Hero Motos Argentina - Xpulse 200 4V (consultado en diciembre de 2026)"
+    url: https://heromotos.com.ar/doble-proposito/xpulse-200-4v/
 tags:
   - benelli
   - bkx-300
@@ -29,6 +34,7 @@ tags:
 relatedMotorcycles:
   - benelli-bkx-300
   - honda-xr300l-tornado
+  - hero-xpulse-200-4v
 status: published
 indexable: true
 ---
@@ -41,9 +47,9 @@ Si venís siguiendo el modelo desde el [anuncio inicial de llegada de las Benell
 
 ## Precio en Argentina y qué incluye
 
-Según las coberturas de Motoblog y Autoweb sobre la presentación de Grupo La Emilia del 11 de diciembre de 2026, la BKX 300 llega al mercado argentino a **$9.890.000**. Motoblog señaló además que ese valor de lanzamiento incluye el **top case** trasero.
+Según las coberturas de Motoblog y Autoweb sobre la presentación de Grupo La Emilia del 11 de diciembre de 2026, la BKX 300 llega al mercado argentino a **$9.890.000**. Motoblog señaló además que ese valor de lanzamiento incluye el **top case** trasero. Las dos coberturas coinciden en que la garantía oficial es de **3 años o 36.000 kilómetros**, lo que ocurra primero.
 
-Al 20 de diciembre de 2026, el sitio web oficial de Benelli Argentina todavía no publica una lista de precios en pesos para el modelo, por lo que ese monto funciona como referencia del lanzamiento local y conviene confirmarlo en concesionarios oficiales al momento de la compra. Según la gacetilla difundida por Grupo La Emilia el 10 de diciembre, la marca cuenta con **64 concesionarios oficiales** en el país y ensambla sus modelos en la planta de San Nicolás, provincia de Buenos Aires.
+Al 23 de diciembre de 2026, el sitio oficial de Benelli Argentina todavía no publica la página de producto ni una lista de precios online para la BKX 300, por lo que ese monto funciona como referencia del lanzamiento local. Antes de cerrar la operación conviene confirmar disponibilidad, colores en stock y valor puesto en calle en un concesionario oficial. Según la gacetilla difundida por Grupo La Emilia el 10 de diciembre, la marca cuenta con **64 concesionarios oficiales** en el país y ensambla sus modelos en la planta de San Nicolás, provincia de Buenos Aires.
 
 ## Motor y prestaciones: qué declara Benelli y qué no
 
@@ -93,4 +99,18 @@ El rodado es mixto, con **19 pulgadas adelante (100/90 R19)** y **17 pulgadas at
 
 Por su cilindrada de **292,4 cc**, para manejar la BKX 300 en Argentina necesitás una licencia de conducir nacional **clase A 1.3** (que habilita motos de más de 150 cc y hasta 300 cc). No alcanza la categoría A 1.2 (hasta 150 cc), aunque no exige todavía el salto a la A 1.4 (más de 300 cc).
 
-Dentro de la propia marca, queda un escalón por debajo de las nuevas [Benelli TRK 552 y 552X](/blog/benelli-trk-552-552x-argentina-2026/), orientadas a viajes largos en ruta con motor bicilíndrico de 554 cc. Afuera de Benelli, compite por formato y cilindrada con alternativas on-off y trail de 300 cc que ya se venden en el país, como la [Honda XR300L Tornado](/motos/honda/honda-xr300l-tornado/) o la reciente [QJMotor SRT 300 DX](/blog/qjmotor-srt-300-dx-atr-300-argentina-2026/), donde la BKX 300 apuesta por la refrigeración líquida, las suspensiones regulables y el rodado 19/17 como argumentos principales.
+Dentro de la propia marca, queda un escalón por debajo de las nuevas [Benelli TRK 552 y 552X](/blog/benelli-trk-552-552x-argentina-2026/), orientadas a viajes largos en ruta con motor bicilíndrico de 554 cc.
+
+Afuera de Benelli, el precio de lanzamiento la pone a competir con trail que ya se venden en el país. Su rodado **19/17** la orienta a un uso mixto de ciudad, ruta secundaria y ripio parejo, distinto del enfoque más off-road de las motos con rueda 21" adelante y 18" atrás.
+
+| Modelo | Cilindrada | Enfoque y rodado | Frenos y ABS | Precio de referencia (dic 2026) |
+| --- | --- | --- | --- | --- |
+| [Benelli BKX 300](/motos/benelli/benelli-bkx-300/) | 292,4 cc | Adventure mixta, 19" / 17" | Doble disco (300 / 240 mm), ABS en ambas ruedas | $9.890.000 (lanzamiento, con top case) |
+| [Honda XR300L Tornado](/motos/honda/honda-xr300l-tornado/) | 294 cc | Trail on-off, 21" / 18" | Doble disco (256 / 220 mm), ABS doble canal | $10.954.000 (lista oficial Honda) |
+| [Hero Xpulse 200 4V](/motos/hero/hero-xpulse-200-4v/) | 199,6 cc | Trail de entrada, 21" / 18" | Doble disco (276 / 220 mm), ABS delantero | $5.900.000 (lista oficial Hero) |
+
+*Fuentes: lanzamiento de Benelli Argentina (diciembre de 2026), lista sugerida de Honda Motos Argentina (vigencia 01/12 al 31/12/2026) y sitio oficial de Hero Motos Argentina (diciembre de 2026).*
+
+Frente a la **Honda XR300L Tornado** ($10.954.000), la BKX 300 arranca **$1.064.000 más abajo**, suma refrigeración líquida, horquilla invertida regulable y top case de serie, aunque resigna el rodado 21"/18" y los **221 mm** de recorrido delantero de la Honda para un off-road más exigente. Si en cambio buscás una trail más económica para empezar en la tierra, la **Hero Xpulse 200 4V** ($5.900.000) cuesta casi $4 millones menos, pero con **18,9 hp**, caja de cinco marchas y ABS solo adelante: un escalón que repasamos en [motos trail de entrada de 125 a 200 cc](/blog/motos-trail-entrada-125-200-cc-argentina-2026/).
+
+En cilindrada también aparece la [QJMotor SRT 300 DX](/blog/qjmotor-srt-300-dx-atr-300-argentina-2026/), otra monocilíndrica de 292 cc con refrigeración líquida y ABS en ambas ruedas, más volcada al fuera de asfalto por sus llantas de 21 y 18 pulgadas. Frente a esas alternativas, la BKX 300 apuesta por las suspensiones regulables y el rodado 19/17 como argumentos principales.
