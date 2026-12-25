@@ -1462,7 +1462,7 @@
     "url": "https://www.yamaha-motor.com.ar/modelo/fz-v4-0-abs",
     "publisher": "Yamaha Motor Argentina",
     "publishedAt": null,
-    "accessedAt": "2026-11-07",
+    "accessedAt": "2026-12-25",
     "countryScope": "AR",
     "supports": ["fz-v4-abs", "precio-fz-v4-abs"]
   },
@@ -2048,7 +2048,7 @@
       "url": "https://www.keeway.com/ar-es/products/c-02-pro",
       "publisher": "Keeway Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-12-04",
+      "accessedAt": "2026-12-25",
       "countryScope": "AR",
       "supports": [
         "c-02pro"
@@ -2084,7 +2084,7 @@
       "url": "https://www.morbidelli.com/ar-es/products/morbidelli-nz250",
       "publisher": "Morbidelli Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-12-04",
+      "accessedAt": "2026-12-25",
       "countryScope": "AR",
       "supports": [
         "nz250"
@@ -2640,6 +2640,44 @@
         "sobrecarga-y-estabilidad",
         "alforjas-antes-que-mochila",
         "reparto-en-moto"
+      ]
+    },
+    {
+      "id": "autoweb-benelli-bkx-trk-2026-12",
+      "title": "Benelli lanza la BKX y suma nuevas versiones de la TRK",
+      "url": "https://www.autoweb.com.ar/2026/12/11/benelli-lanza-la-bkx-y-suma-nuevas-versiones-de-la-trk/",
+      "publisher": "Autoweb Argentina",
+      "publishedAt": "2026-12-11",
+      "accessedAt": "2026-12-25",
+      "countryScope": "AR",
+      "supports": [
+        "precio-benelli-bkx-300",
+        "precio-benelli-trk-902-x"
+      ]
+    },
+    {
+      "id": "motoblog-benelli-lanzamiento-2026-12",
+      "title": "Multiple lanzamiento de Benelli: BKX 300, TRK552 y TRK 902 Explorer y Stradale",
+      "url": "https://motoblog.com/multiple-lanzamiento-de-benelli-bkx-300-trk552-y-trk-902-explorer-y-stradale/",
+      "publisher": "Motoblog",
+      "publishedAt": "2026-12-11",
+      "accessedAt": "2026-12-25",
+      "countryScope": "AR",
+      "supports": [
+        "precio-benelli-bkx-300",
+        "precio-benelli-trk-902-x"
+      ]
+    },
+    {
+      "id": "iprofesional-benelli-2026-12",
+      "title": "Benelli sale a competir con cuatro nuevos modelos de motos para la ruta y la aventura",
+      "url": "https://www.iprofesional.com/autos/472747-benelli-sale-a-competir-con-4-nuevas-motos-desde-9-millones-de-pesos",
+      "publisher": "iProfesional",
+      "publishedAt": "2026-12-24",
+      "accessedAt": "2026-12-25",
+      "countryScope": "AR",
+      "supports": [
+        "precio-benelli-bkx-300"
       ]
     }
   ]

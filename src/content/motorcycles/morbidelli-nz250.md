@@ -23,7 +23,7 @@ price:
   maxARS: 5990000
   priceType: list
   includesRegistration: false
-  observedAt: 2026-12-04
+  observedAt: 2026-12-25
   sourceIds:
     - morbidelli-nz250
 engine:
@@ -105,7 +105,7 @@ dataNotes:
   - "La tabla publica potencia 22.4/7500 y par de 22,0 Nm a 6.000 rpm. La introducción de la misma página dice 22 HP a 7.500 rpm. El diámetro por carrera es 71×63 mm y la compresión, 9,6:1. No informa el sistema de alimentación."
   - "El recorrido de la suspensión trasera en la tabla es de 25 mm. El delantero es de 125 mm. La tabla no menciona ABS."
   - "El peso es en orden de marcha: 138 kg. La carga máxima publicada es de 150 kg. La batería de la tabla es de 12 V y 8 Ah."
-  - "Precio sugerido al público de $5.990.000, visto el 4 de diciembre de 2026. El texto lo da por válido del 1 al 30 de noviembre de 2026, sujeto a stock, y aclara que no incluye seguros, gastos administrativos, flete ni patentamiento. La página no publica garantía."
+  - "Precio sugerido al público de $5.990.000, visto el 25 de diciembre de 2026. El texto lo da por válido del 1 al 31 de diciembre de 2026, sujeto a stock, y aclara que no incluye seguros, gastos administrativos, flete ni patentamiento. La página no publica garantía."
 ---
 
 La Morbidelli NZ250 es una naked con motor monocilíndrico de 249,4 cc, 4 tiempos, 4 válvulas y DOHC. La tabla declara 22,4 hp a 7.500 rpm y 22 Nm a 6.000 rpm. La introducción de la misma página redondea la potencia a 22 HP. La compresión es 9,6:1, el diámetro por carrera es 71×63 mm y la refrigeración es por aire con radiador de aceite. El arranque es eléctrico. La caja tiene 6 velocidades, la transmisión final es por cadena y el embrague es multidisco en baño de aceite. La ficha no informa la alimentación.
@@ -114,4 +114,4 @@ El freno delantero es un disco de 276 mm con pinza de 2 pistones y el trasero, u
 
 Mide 2.065 mm de largo, 750 mm de ancho y 1.095 mm de alto. El asiento está a 790 mm y la distancia entre ejes es de 1.395 mm. La distancia al suelo publicada es de 165 mm. Pesa 138 kg en orden de marcha, el tanque es de 14 litros y la carga máxima publicada es de 150 kg. Trae tablero LCD, indicador de marcha y puertos USB A y C. La página no publica garantía.
 
-El precio sugerido es de $5.990.000. El texto lo da por válido hasta el 30 de noviembre de 2026 y aclara que no incluye patentamiento, seguro, flete ni gastos administrativos. El 4 de diciembre de 2026 ese importe seguía publicado.
+El precio sugerido es de $5.990.000. El texto lo da por válido del 1 al 31 de diciembre de 2026 y aclara que no incluye patentamiento, seguro, flete ni gastos administrativos.

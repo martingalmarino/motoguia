@@ -19,11 +19,11 @@ manufacturingCountry: null
 assemblyCountry: null
 importer: null
 price:
-  minARS: 1150000
-  maxARS: 1150000
+  minARS: 1184500
+  maxARS: 1184500
   priceType: list
   includesRegistration: false
-  observedAt: 2026-12-04
+  observedAt: 2026-12-25
   sourceIds:
     - keeway-c-02pro
 engine: null
@@ -60,7 +60,7 @@ electric:
   chargingConditions: null
   warranty: null
 editorial:
-  summary: "La Keeway C-02PRO es una bicimoto eléctrica con motor en la rueda de 500 W y batería de 48 V y 20 Ah. Keeway declara 25 km/h y un precio sugerido de $1.150.000."
+  summary: "La Keeway C-02PRO es una bicimoto eléctrica con motor en la rueda de 500 W y batería de 48 V y 20 Ah. Keeway declara 25 km/h y un precio sugerido de $1.184.500."
   suitableFor:
     - "Tramos muy cortos y lentos, si 25 km/h declarados te alcanzan y podés cargar en casa"
   strengths:
@@ -100,7 +100,7 @@ warranty: "12 meses."
 dataNotes:
   - "La página de Keeway Argentina declara motor en la rueda de 500 W, batería de 48 V y 20 Ah, 34,5 kg sin baterías y una velocidad máxima de 25 km/h, con pendientes de hasta 10 grados. No publica autonomía, tiempo de carga, química de la batería ni si la batería se extrae."
   - "Los 0,96 kWh salen de 48 V por 20 Ah. La página escribe la batería como 48V20Ah."
-  - "Precio sugerido al público de $1.150.000, visto el 4 de diciembre de 2026. El texto lo da por válido del 1 al 30 de noviembre de 2026, sujeto a stock, y aclara que no incluye seguros, gastos administrativos, flete ni patentamiento."
+  - "Precio sugerido al público de $1.184.500, visto el 25 de diciembre de 2026. El texto lo da por válido del 1 al 31 de diciembre de 2026, sujeto a stock, y aclara que no incluye seguros, gastos administrativos, flete ni patentamiento. El 4 de diciembre el mismo sitio publicaba $1.150.000."
   - "La introducción nombra tres modos de manejo, iluminación full LED, tablero digital, alarma, asiento biplaza, canasto delantero y parrilla. La garantía oficial publicada es de 12 meses. La página no dice si se maneja sin registro."
 ---
 
@@ -110,4 +110,4 @@ Los frenos son a tambor adelante y atrás. La suspensión delantera es de horqui
 
 La página no informa autonomía, tiempo de carga, química de la batería ni si se puede sacar para cargarla. Sí nombra tres modos de manejo, luces full LED, alarma, asiento biplaza, canasto delantero y parrilla. La garantía oficial publicada es de 12 meses.
 
-El precio sugerido es de $1.150.000. El texto de la página lo da por válido hasta el 30 de noviembre de 2026 y aclara que no incluye patentamiento, seguro, flete ni gastos administrativos. El 4 de diciembre de 2026 ese importe seguía publicado.
+El precio sugerido es de $1.184.500. El texto de la página lo da por válido del 1 al 31 de diciembre de 2026 y aclara que no incluye patentamiento, seguro, flete ni gastos administrativos.

@@ -23,7 +23,7 @@ price:
   maxARS: 6371900
   priceType: list
   includesRegistration: null
-  observedAt: 2026-11-07
+  observedAt: 2026-12-25
   sourceIds:
     - yamaha-fz-v4-abs
 engine:
@@ -100,7 +100,7 @@ licenceHint: "149 cc, clase A 1.2 según ANSV."
 warranty: "La ficha muestra la insignia de 5 años. No publica un tope de kilómetros."
 dataNotes:
   - "El título de la ficha en Yamaha Motor Argentina es FZ V4.0 ABS. La foto de catálogo muestra en el tanque la leyenda FZ-S."
-  - "Yamaha publica el monto como precio de lista y no informa un período de vigencia ni si incluye patentamiento. Observado el 7 de noviembre de 2026."
+  - "Yamaha publica $6.371.900 como precio de lista, con vigencia hasta el 31 de diciembre de 2026. Los términos dicen que incluyen IVA. El bloque de la lista no aclara si el precio incluye patentamiento. Observado el 25 de diciembre de 2026."
   - "Yamaha indica sistema de freno delantero ABS y control de tracción desconectable. La ficha técnica no publica potencia, torque ni consumo."
   - "La ficha muestra la insignia de 5 años y no publica kilómetros ni exclusiones. La página de lanzamiento de la Crypton Finn, que el 1 de diciembre de 2026 ya no está en línea, decía 5 años o 36.000 km, excluía ATV, side by side y vehículos fuera de ruta, y lo limitaba a unidades facturadas por un concesionario oficial desde el 1 de julio de 2018."
 ---

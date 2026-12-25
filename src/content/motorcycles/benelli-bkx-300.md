@@ -19,7 +19,16 @@ brandOriginCountry: IT
 manufacturingCountry: null
 assemblyCountry: null
 importer: null
-price: null
+price:
+  minARS: 9890000
+  maxARS: 9890000
+  priceType: quoted
+  includesRegistration: null
+  observedAt: 2026-12-11
+  sourceIds:
+    - autoweb-benelli-bkx-trk-2026-12
+    - motoblog-benelli-lanzamiento-2026-12
+    - iprofesional-benelli-2026-12
 engine:
   displacementCc: 292.4
   powerKw: 21
@@ -55,7 +64,7 @@ fuel:
     - benelli-bkx-300
 electric: null
 editorial:
-  summary: "La Benelli BKX 300 es una adventure monocilíndrica de 292,4 cc y 21 kW (28,6 hp), con ABS y 156 kg en seco. Benelli Argentina no publica precio en pesos."
+  summary: "La Benelli BKX 300 es una adventure monocilíndrica de 292,4 cc y 21 kW (28,6 hp), con ABS y 156 kg en seco. La cotización de lanzamiento de diciembre de 2026 es $9.890.000."
   suitableFor:
     - "Una adventure chica con rueda de 19, si 28,6 hp te alcanzan"
   strengths:
@@ -63,10 +72,10 @@ editorial:
     - "180 mm de recorrido en cada eje"
     - "156 kg en seco y asiento a 860 mm"
   limitations:
-    - "Benelli Argentina no publica ficha ni precio en pesos"
+    - "Benelli Argentina no publica un precio de lista en pesos; la cotización sale de notas de prensa"
     - "La tabla dice llantas de aleación y la foto de catálogo muestra rayos"
     - "La ficha no informa consumo ni distancia al suelo"
-  ownershipNotes: "Las cifras salen de la ficha del fabricante en español. El precio de esa página está en euros."
+  ownershipNotes: "Las cifras técnicas salen de la ficha del fabricante en español. El precio en pesos es la cotización de lanzamiento publicada por la prensa el 11 de diciembre de 2026."
 images:
   - path: /images/motos/benelli-bkx-300.png
     alt: Benelli BKX 300 arena, foto de catálogo de Benelli
@@ -78,6 +87,9 @@ sourceIds:
   - benelli-ar
   - benelli-about
   - ansv-clases
+  - autoweb-benelli-bkx-trk-2026-12
+  - motoblog-benelli-lanzamiento-2026-12
+  - iprofesional-benelli-2026-12
 relatedModelIds:
   - benelli-trk-902-x
   - honda-xr300l-tornado
@@ -92,12 +104,13 @@ rankingReportNames: []
 publishedAt: 2026-12-04
 reviewedAt: 2026-12-04
 seoTitle: "Benelli BKX 300: ficha técnica de 292,4 cc"
-seoDescription: "Benelli BKX 300: adventure de 292,4 cc y 21 kW, con ABS y 156 kg en seco. Ficha del fabricante. Benelli Argentina no publica precio en pesos."
+seoDescription: "Benelli BKX 300: adventure de 292,4 cc y 21 kW, con ABS y 156 kg en seco. Cotización de lanzamiento de $9.890.000 en diciembre de 2026."
 licenceHint: "292,4 cc, clase A 1.3 según ANSV (más de 150 y hasta 300 cc)."
 warranty: null
 dataNotes:
   - "El 4 de diciembre de 2026 la URL de producto de Benelli Argentina para la BKX 300 respondía 404. Las cifras salen de https://www.benelli.com/es-es/products/bkx-300."
-  - "Esa ficha publica 21,0 kW (28,6 hp) a 8.750 rpm y 24 Nm a 7.250 rpm. El precio de la página es de 4.390 euros. No hay precio en pesos."
+  - "Esa ficha publica 21,0 kW (28,6 hp) a 8.750 rpm y 24 Nm a 7.250 rpm. El precio de la página global es de 4.390 euros. El 25 de diciembre de 2026 la URL de producto de Benelli Argentina seguía en 404 y no había precio de lista en pesos."
+  - "Autoweb y Motoblog, el 11 de diciembre de 2026, e iProfesional, el 24 de diciembre de 2026, publican $9.890.000 para la BKX 300. Motoblog aclara que ese valor incluye el top case. Las notas no dicen si incluye patentamiento."
   - "La tabla dice rueda delantera y trasera de aleación de aluminio. La foto de catálogo de la misma ficha muestra ruedas de rayos. El peso es en seco: 156 kg. La ficha no publica distancia al suelo."
 ---
 
@@ -107,4 +120,4 @@ El freno delantero es un disco flotante de 300 mm con pinza de 4 pistones y ABS.
 
 Mide 2.090 mm de largo, 910 mm de ancho y 1.210 mm de alto. El asiento está a 860 mm y la distancia entre ejes es de 1.430 mm. Pesa 156 kg en seco y el tanque es de 12 litros. La ficha no informa consumo, garantía ni distancia al suelo.
 
-Benelli Argentina no publica esta ficha ni un precio en pesos. El precio de la página global es de 4.390 euros.
+Benelli Argentina no publica un precio de lista en pesos. Autoweb, Motoblog e iProfesional cotizan la BKX 300 en $9.890.000. Motoblog indica que ese valor incluye el top case. El precio de la página global es de 4.390 euros.
