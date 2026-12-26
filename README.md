@@ -40,4 +40,4 @@ Un cambio de precio o de mes de ranking es una edición de datos y un rebuild. E
 
 ## Despliegue
 
-Vercel, preset Astro, comando `npm run build`, salida `dist`. Sin adapter. Preview: `PUBLIC_INDEXING_ENABLED=false`. Ver `docs/DEPLOYMENT.md`.
+Vercel, preset Astro, comando `npm run build`, salida `dist`. Sin adapter. Preview: `PUBLIC_INDEXING_ENABLED=false`. Ver `docs/DEPLOYMENT.md`. Tras cada deploy de producción, IndexNow avisa las URLs nuevas o cambiadas: ver `docs/INDEXNOW.md`.

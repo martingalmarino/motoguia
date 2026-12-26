@@ -1,0 +1,46 @@
+name: IndexNow
+
+on:
+  deployment_status:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: URLs a enviar, una por línea o separadas por coma. Vacío detecta los cambios del último deploy de producción.
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  deployments: read
+
+concurrency:
+  group: indexnow-${{ github.event.deployment.sha || github.sha }}
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      (
+        github.event.deployment_status.state == 'success' &&
+        github.event.deployment.environment == 'Production'
+      )
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.deployment.sha || github.sha }}
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Enviar URLs a IndexNow
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          INDEXNOW_SHA: ${{ github.event.deployment.sha || github.sha }}
+          INDEXNOW_URLS: ${{ github.event.inputs.urls }}
+        run: node scripts/indexnow.mjs --sha "$INDEXNOW_SHA"

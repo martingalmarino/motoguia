@@ -23,6 +23,7 @@ Dominio canónico: `https://www.motoguia.com.ar`.
    - `DEPLOYMENT_STAGE=production`
 5. Verificar que las páginas no tengan `noindex`, que el canonical apunte a `www.motoguia.com.ar`, que `/sitemap-index.xml` responda 200 y que `/robots.txt` declare el sitemap.
 6. Dar de alta el dominio en Google Search Console y Bing Webmaster Tools y enviar el sitemap.
+7. IndexNow: la clave pública y el aviso automático después de cada deploy de producción están en `docs/INDEXNOW.md`.
 
 No activar la indexación antes de que el dominio cargue: los canonical apuntarían a un dominio sin respuesta.
 
