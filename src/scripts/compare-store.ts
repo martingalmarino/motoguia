@@ -2,15 +2,18 @@ const KEY = 'motoguia-compare';
 export const MAX_COMPARE = 3;
 export const COMPARE_EVENT = 'motoguia:compare';
 
+let fallback: string[] | undefined;
+
 export function readCompare(): string[] {
   try {
+    if (fallback) return fallback;
     const raw = localStorage.getItem(KEY);
     const parsed = raw ? JSON.parse(raw) : [];
     return Array.isArray(parsed)
       ? parsed.filter((id): id is string => typeof id === 'string').slice(0, MAX_COMPARE)
       : [];
   } catch {
-    return [];
+    return fallback ?? [];
   }
 }
 
@@ -18,7 +21,9 @@ export function writeCompare(ids: string[]) {
   const next = ids.filter((id, index) => ids.indexOf(id) === index).slice(0, MAX_COMPARE);
   try {
     localStorage.setItem(KEY, JSON.stringify(next));
+    fallback = undefined;
   } catch {
+    fallback = next;
     /* almacenamiento no disponible: el estado vive solo en esta página */
   }
   window.dispatchEvent(new CustomEvent(COMPARE_EVENT, { detail: next }));

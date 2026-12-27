@@ -23,7 +23,6 @@ const status = document.querySelector<HTMLElement>('[data-compare-status]');
 const empty = document.querySelector<HTMLElement>('[data-compare-empty]');
 const region = document.querySelector<HTMLElement>('[data-compare-region]');
 const table = document.querySelector<HTMLTableElement>('[data-compare-table]');
-const hint = document.querySelector<HTMLElement>('[data-compare-hint]');
 const diffToggle = document.querySelector<HTMLElement>('[data-diff-toggle]');
 const onlyDiff = document.querySelector<HTMLInputElement>('[data-only-diff]');
 const clearAll = document.querySelector<HTMLButtonElement>('[data-compare-clear]');
@@ -84,7 +83,8 @@ function render() {
 
   if (empty) empty.hidden = models.length > 0;
   if (region) region.hidden = models.length === 0;
-  if (hint) hint.hidden = models.length < 2;
+  if (models.length < 2 && onlyDiff) onlyDiff.checked = false;
+  table?.style.setProperty('--models', String(models.length));
   if (diffToggle) diffToggle.hidden = models.length < 2;
   if (clearAll) clearAll.hidden = models.length === 0;
   if (!table) return;
@@ -106,7 +106,7 @@ function render() {
         })
         .join('');
       const mark = differs ? '<span class="compare-diff">Difiere</span>' : '';
-      return `<tr${differs ? ' class="is-diff"' : ''}><th scope="row" class="sticky-col">${escapeHtml(label)}${mark}</th>${cells}</tr>`;
+      return `<tr class="${differs ? 'is-diff' : ''} ${key === 'price' ? 'price-row' : ''}"><th scope="row" class="sticky-col">${escapeHtml(label)}${mark}</th>${cells}</tr>`;
     })
     .join('');
 

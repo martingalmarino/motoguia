@@ -1,0 +1,46 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { paths } from '../../config/site';
+import { getPublishedMotorcycles } from '../../lib/content/catalog';
+import { stageImage } from '../../lib/content/present';
+import { formatDate, isoDate } from '../../lib/format';
+import Icon from '../ui/Icon.astro';
+
+type Reading = CollectionEntry<'guides'> | CollectionEntry<'accessoryGuides'> | CollectionEntry<'comparisons'>;
+interface Props { entries: Reading[] }
+const { entries } = Astro.props;
+const sections = {
+  guides: [paths.guides, 'Guía'],
+  accessoryGuides: [paths.accessories, 'Equipamiento'],
+  comparisons: [paths.comparisons, 'Comparativa'],
+};
+const models = new Map((await getPublishedMotorcycles()).map(m => [m.data.id, m]));
+const cards = entries.map(entry => {
+  const [base, label] = sections[entry.collection];
+  const ids = entry.collection === 'comparisons' ? entry.data.modelIds : [];
+  const photos = ids.flatMap(id => {
+    const moto = models.get(id);
+    return moto ? [stageImage(moto)] : [];
+  });
+  const cover = entry.collection === 'accessoryGuides' ? entry.data.cover : undefined;
+  const src = cover?.src ?? entry.body?.match(/<img\s+src="(\/images\/[^"]+)"/)?.[1];
+  return { entry, label, href: base + entry.id + '/', ids, photos, src, credit: cover?.credit };
+});
+---
+<div class="blog-cards reading-grid">
+  {cards.map(({entry, label, href, ids, photos, src, credit}, i) => (
+    <article>
+      <a class="blog-card" href={href}>
+        {photos.length === 2 ?
+          <span class="blog-card__media duel">
+            {photos.map(photo => <img src={photo.src} srcset={photo.srcset} sizes="(max-width: 640px) 45vw, 210px" alt="" loading={i ? 'lazy' : 'eager'} />)}
+          </span> :
+          src && <span class="blog-card__media"><img src={src} alt="" title={credit} loading={i ? 'lazy' : 'eager'} /></span>}
+        <div class="news-meta"><span>{label}</span><time datetime={isoDate(entry.data.reviewedAt)}>Actualizada el {formatDate(entry.data.reviewedAt)}</time></div>
+        <h3 class="blog-card__title">{entry.data.title}</h3>
+        <p>{entry.data.description}</p>
+      </a>
+      {photos.length === 2 && <a class="link-arrow" href={paths.comparator + '#ids=' + ids.join(',')}>Comparar fichas <Icon name="arrow" size={16} /></a>}
+    </article>
+  ))}
+</div>

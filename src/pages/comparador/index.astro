@@ -120,7 +120,7 @@ const crumbs = [
         <button class="btn btn-primary" type="submit"><Icon name="plus" size={18} /> Agregar</button>
       </div>
       <p class="comparator-error" data-compare-error role="alert" hidden></p>
-      <p class="field__hint" data-compare-status>Podés comparar hasta 3 motos.</p>
+      <p class="field__hint" role="status" data-compare-status>Podés comparar hasta 3 motos.</p>
     </form>
 
     <section class="section" aria-labelledby="comparacion-titulo">
@@ -140,16 +140,27 @@ const crumbs = [
       </div>
 
       <div class="comparator-empty" data-compare-empty>
-        <Icon name="compare" size={28} />
-        <p><strong>Todavía no elegiste motos para comparar.</strong></p>
-        <p class="muted">Agregalas desde el selector o con el botón “Comparar” de cada moto en el catálogo.</p>
-        <a class="btn btn-secondary btn-sm" href={paths.catalog}>Ir al catálogo</a>
+        <h3>Empezá con una comparación</h3>
+        <div class="quick-pairs">
+          {[
+            ['honda-wave-110s', 'gilera-smash'],
+            ['honda-glh-150', 'motomel-s2-150'],
+            ['honda-xr150l', 'corven-triax-150'],
+          ].map(ids => {
+            const pair = ids.flatMap(id => payload.filter(m => m.id === id));
+            return pair.length === 2 && (
+              <a href={'#ids=' + ids.join(',')} class="quick-pair">
+                {pair.map(m => <span><img src={m.image.src} alt="" width="160" height="120" />{m.name}</span>)}
+              </a>
+            );
+          })}
+        </div>
+        <a class="link-arrow" href={paths.catalog}>Ver todo el catálogo <Icon name="arrow" size={16} /></a>
       </div>
 
       <div class="table-region" data-compare-region role="region" aria-labelledby="comparacion-titulo" tabindex="0" hidden>
         <table class="data-table compare-table" data-compare-table></table>
       </div>
-      <p class="muted compare-hint" data-compare-hint hidden>En pantallas chicas, deslizá la tabla hacia los costados. La primera columna queda fija.</p>
     </section>
 
     <script type="application/json" id="compare-data" set:html={JSON.stringify({ rows: rowLabels, models: payload })} />
