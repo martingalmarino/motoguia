@@ -659,25 +659,9 @@ input[type='radio'] {
     border-radius: 999px 0 0 999px;
   }
 
-  .main-nav__link:hover,
-  .main-nav__link.is-current,
-  .main-nav__item.is-open > .main-nav__link,
-  .main-nav__item.has-sub:hover > .main-nav__link {
-    background: rgb(255 255 255 / 12%);
-    color: #fff;
-  }
-
-  .has-sub:hover > .main-nav__link,
-  .has-sub.is-open > .main-nav__link,
-  .has-sub:has(.is-current) > .main-nav__link {
+  .main-nav__item.has-sub:is(:hover, .is-open) > :is(.main-nav__link, .main-nav__toggle) {
+    color: var(--brand-primary);
     background: transparent;
-  }
-
-  .has-sub:hover,
-  .has-sub.is-open,
-  .has-sub:has(.is-current) {
-    background: rgb(255 255 255 / 12%);
-    border-radius: 999px;
   }
 
   .main-nav__toggle {
@@ -708,7 +692,8 @@ input[type='radio'] {
     display: none;
     position: absolute;
     z-index: 5;
-    top: calc(100% + 8px);
+    --subnav-gap: 8px;
+    top: calc(100% + var(--subnav-gap));
     left: 0;
     min-width: 240px;
     margin: 0;
@@ -719,13 +704,13 @@ input[type='radio'] {
     box-shadow: 0 18px 40px rgb(6 28 56 / 25%);
   }
 
+  /* El puente cubre el borde del panel y se solapa con el disparador incluso con zoom. */
   .main-nav__sub::before {
     content: '';
     position: absolute;
-    left: 0;
-    right: 0;
+    inset-inline: -1px;
     bottom: 100%;
-    height: 8px;
+    height: calc(var(--subnav-gap) + 3px);
   }
 
   .main-nav__item.is-open .main-nav__sub,
