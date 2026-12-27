@@ -1,0 +1,95 @@
+---
+import type { OpcionFiltro } from '../../lib/concesionarias/catalog';
+interface Props {
+  marcas?: OpcionFiltro[];
+  localidades?: OpcionFiltro[];
+  provincias?: {titulo: string; locales: unknown[]}[];
+}
+const { marcas, localidades, provincias } = Astro.props;
+---
+<div class="dealer-search" hidden>
+  <label>Buscar local
+    <input type="search" placeholder="Nombre, localidad o dirección" />
+  </label>
+  {marcas && <label>Marca
+    <select data-cnc-marca><option value="">Todas</option>
+      {marcas.map(m => <option value={m.valor}>{m.nombre} ({m.cantidad})</option>)}
+    </select>
+  </label>}
+  {localidades && <label>Localidad
+    <select data-cnc-localidad><option value="">Todas</option>
+      {localidades.map(l => <option value={l.valor}>{l.nombre} ({l.cantidad})</option>)}
+    </select>
+  </label>}
+  {provincias && <label>Provincia
+    <select data-region><option value="">Todas</option>
+      {provincias.map(p => <option value={p.titulo}>{p.titulo} ({p.locales.length})</option>)}
+    </select>
+  </label>}
+  <div><strong role="status"></strong><button type="button" class="btn btn-ghost btn-sm">Limpiar filtros</button></div>
+</div>
+<script>
+  const panel = document.querySelector<HTMLElement>('.dealer-search');
+  if (panel) {
+    const input = panel.querySelector('input')!;
+    const brand = panel.querySelector<HTMLSelectElement>('[data-cnc-marca]');
+    const city = panel.querySelector<HTMLSelectElement>('[data-cnc-localidad]');
+    const region = panel.querySelector<HTMLSelectElement>('[data-region]');
+    const reset = panel.querySelector('button')!;
+    const status = panel.querySelector('strong')!;
+    const normalize = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+    const groups = document.querySelectorAll<HTMLElement>('[data-cnc-grupo]');
+    const cards = Array.from(document.querySelectorAll<HTMLElement>('[data-cnc-card]'), el => {
+      const province = el.closest('[data-cnc-grupo]')?.querySelector('h2')?.textContent ?? '';
+      const terms = Array.from(el.querySelectorAll('h2,h3,.cnc-card__marca,dd'), n => n.textContent).join(' ');
+      return { el, province, text: normalize(terms + ' ' + province).replace(/\s+/g, '') };
+    });
+    function filter() {
+      const words = normalize(input.value).split(/\s+/);
+      let count = 0;
+      for (const { el, province, text } of cards) {
+        el.hidden = Boolean((brand?.value && brand.value !== el.dataset.marca) ||
+          (city?.value && city.value !== el.dataset.localidad) ||
+          (region?.value && region.value !== province) || !words.every(w => text.includes(w)));
+        if (!el.hidden) count++;
+      }
+      groups.forEach(group => group.hidden = !group.querySelector('[data-cnc-card]:not([hidden])'));
+      status.textContent = count ? (count === 1 ? '1 local' : count + ' locales') : 'Sin resultados. Probá con otra búsqueda.';
+      reset.hidden = !(input.value || brand?.value || city?.value || region?.value);
+    }
+    const initial = new URLSearchParams(location.hash.slice(1)).get('marca');
+    if (brand && initial && Array.from(brand.options).some(o => o.value === initial)) brand.value = initial;
+    input.addEventListener('input', filter);
+    panel.addEventListener('change', filter);
+    reset.addEventListener('click', () => {
+      input.value = '';
+      panel.querySelectorAll('select').forEach(s => s.value = '');
+      filter();
+      input.focus();
+    });
+    panel.hidden = false;
+    window.addEventListener('pageshow', filter);
+    filter();
+  }
+</script>
+<style>
+  .dealer-search {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr));
+    background: var(--surface-muted);
+    padding: clamp(16px,2vw,26px);
+    gap: 12px 20px;
+    margin-top: 26px;
+    border-radius: var(--radius);
+  }
+  .dealer-search[hidden] {display:none}
+  @media(min-width:920px) {
+    .dealer-search {grid-template-columns:repeat(2,minmax(0,1fr))}
+    .dealer-search:has([data-cnc-marca]) {grid-template-columns:1.3fr 1fr 1fr}
+    .dealer-search:not(:has(select)) {grid-template-columns:1fr}
+  }
+  label {display:grid; gap:6px; font-weight:650; min-width:0}
+  input,select {width:100%; min-width:0; font-weight:450; background:white; min-height:46px; padding:10px 12px}
+  .dealer-search > div {grid-column:1/-1; display:flex; align-items:center; flex-wrap:wrap; justify-content:space-between; min-height:38px; gap:8px}
+  strong {font-size:.95rem}
+</style>

@@ -1,4 +1,5 @@
 ---
+import InfoBody from '../components/navigation/InfoBody.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/editorial/PageHeader.astro';
 import { paths } from '../config/site';
@@ -17,7 +18,7 @@ const crumbs = [
       title="Metodología y fuentes"
       lede="Cómo armamos los rankings, las fichas técnicas y los precios de referencia."
     />
-    <div class="prose page-body">
+    <InfoBody>
       <h2>Rankings de patentamientos</h2>
       <p>
         Usamos el informe más reciente de ACARA/SIOMAA que podemos verificar. Agosto de 2026 es el último mes cerrado al 18 de septiembre de 2026. El acumulado del año y el mes se muestran por separado. El boletín de CADECOM se menciona solo como contraste, porque agrupa versiones.
@@ -41,6 +42,6 @@ const crumbs = [
         Todas las fichas están disponibles en formato JSON en <a href="/datos/motos.json">/datos/motos.json</a>, con las especificaciones, los precios con su tipo y fecha, la fecha de revisión y las fuentes de cada modelo. Los datos que la marca no publica figuran como <code>null</code>. También publicamos un resumen del sitio para asistentes de IA en <a href="/llms.txt">/llms.txt</a>. Si citás estos datos, enlazá la ficha del modelo.
       </p>
       <p>¿Encontraste un error? <a href={paths.contact}>Escribinos</a>.</p>
-    </div>
+    </InfoBody>
   </div>
 </BaseLayout>

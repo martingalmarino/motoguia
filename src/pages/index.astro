@@ -1,4 +1,5 @@
 ---
+import RankingLeaders from '../components/catalog/RankingLeaders.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandMark from '../components/catalog/BrandMark.astro';
 import BlogPostList from '../components/editorial/BlogPostList.astro';
@@ -13,7 +14,7 @@ import {
   getLatestSummaryRanking,
   motorcycleUrl,
 } from '../lib/content/catalog';
-import { displayName, priceReference, reportModelLabel, stageImage } from '../lib/content/present';
+import { displayName, priceReference, stageImage } from '../lib/content/present';
 import { periodShortLabel } from '../lib/content/ranking-period';
 import { formatDate, formatInteger } from '../lib/format';
 import { organizationLd, websiteLd } from '../lib/seo/jsonld';
@@ -78,15 +79,6 @@ const typeCards = [
   },
 ].filter((card) => card.count > 0);
 
-const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
-  const entry = row.modelIds.map((id) => byId.get(id)).find(Boolean);
-  return {
-    rank: row.rank,
-    units: row.units,
-    entry,
-    name: entry ? displayName(entry) : reportModelLabel(row.reportModelName),
-  };
-});
 
 ---
 
@@ -160,21 +152,7 @@ const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
               Patentamientos acumulados del {formatDate(ranking.data.periodStart)} al {formatDate(ranking.data.periodEnd)}, según ACARA/SIOMAA.
             </p>
           </div>
-          <ol class="rank-list">
-            {topFive.map((row) => (
-              <li class="rank-item">
-                <span class="rank-item__pos" aria-label={`Puesto ${row.rank}`}>{row.rank}</span>
-                {row.entry && <img class="rank-photo" loading="lazy" width="110" height="82" src={stageImage(row.entry).src} alt="" />}
-                <span class="rank-item__copy">
-                  <span class="rank-item__name">
-                    {row.entry ? <a href={motorcycleUrl(row.entry)}>{row.name}</a> : row.name}
-                    {!row.entry && <span class="rank-item__note">Sin ficha en MotoGuía</span>}
-                  </span>
-                  <small class="rank-item__units">{formatInteger(row.units)} patentamientos</small>
-                </span>
-              </li>
-            ))}
-          </ol>
+          <RankingLeaders ranking={ranking} byId={byId} />
           <p class="ranking-footer">
             Cuenta motos patentadas, no ventas de concesionario. <a href={paths.methodology}>Cómo armamos el ranking</a>
           </p>

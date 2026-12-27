@@ -1,4 +1,5 @@
 ---
+import InfoBody from '../components/navigation/InfoBody.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/editorial/PageHeader.astro';
 import { ads, analytics, paths } from '../config/site';
@@ -12,7 +13,7 @@ const crumbs = [
 <BaseLayout title="Política de cookies" description="Qué cookies usa MotoGuía AR según anuncios y medición activos." path={paths.cookies}>
   <div class="wrap">
     <PageHeader crumbs={crumbs} title="Política de cookies" />
-    <div class="prose page-body">
+    <InfoBody>
       <p>
         {
           ads.enabled || analytics.enabled
@@ -21,6 +22,6 @@ const crumbs = [
         }
       </p>
       <p>El comparador usa el almacenamiento local de tu navegador, no cookies de seguimiento.</p>
-    </div>
+    </InfoBody>
   </div>
 </BaseLayout>
