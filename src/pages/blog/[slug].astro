@@ -109,10 +109,11 @@ const authorUrl = authorPath(authorSlug);
 >
   <div class="wrap">
     <div class="article-layout">
-      <article class="article">
+      <article class="article" data-reading>
+        <div class="reading-meter" aria-hidden="true"></div>
         <header class="article-header">
           <Breadcrumbs items={crumbs} />
-          <p class="eyebrow">Blog</p>
+          <p class="eyebrow">{entry.data.category || 'Blog'}</p>
           <h1>{entry.data.title}</h1>
           <p class="lede">{entry.data.description}</p>
           <p class="article-meta">
@@ -187,7 +188,7 @@ const authorUrl = authorPath(authorSlug);
         <section class="section" aria-labelledby="posts-relacionados">
           <div class="section-heading">
             <div>
-              <h2 id="posts-relacionados">Posts relacionados</h2>
+              <h2 id="posts-relacionados">Seguí leyendo</h2>
             </div>
           </div>
           <BlogPostList posts={relatedPosts} />
@@ -197,6 +198,20 @@ const authorUrl = authorPath(authorSlug);
   </div>
 </BaseLayout>
 
+<script>
+  const article = document.querySelector<HTMLElement>('[data-reading]');
+  const meter = article?.querySelector<HTMLElement>('.reading-meter');
+  if (article && meter) {
+    const measure = () => {
+      const rect = article.getBoundingClientRect();
+      const ratio = -rect.top / Math.max(1, rect.height - innerHeight);
+      meter.style.transform = `scaleX(${Math.max(0, Math.min(1,ratio))})`;
+    };
+    measure();
+    window.addEventListener('scroll',measure,{passive:true});
+    window.addEventListener('resize',measure);
+  }
+</script>
 <style>
   .article-hero {
     margin: 2rem 0;

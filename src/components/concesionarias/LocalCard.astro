@@ -60,6 +60,7 @@ const Heading = heading;
       <dd>{local.servicios}</dd>
     </div>
   </dl>
+  <a class="link-arrow" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent([local.direccion, local.localidad, 'Argentina'].join(', '))}`} target="_blank" rel="noopener">Ver en Google Maps ↗</a>
 </article>
 
 <style>

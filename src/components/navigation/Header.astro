@@ -8,23 +8,24 @@ const current = Astro.url.pathname;
 const motoChildren = navItems.find((item) => item.href === paths.catalog)?.children ?? [];
 
 const menu: NavItem[] = [
-  { label: 'Motos', href: paths.catalog, children: motoChildren },
+  { label: 'Catálogo', href: paths.catalog, children: [
+    ...motoChildren, { href: '/motos/110cc/', label: 'Motos 110 cc' },
+    { href: '/motos/tipo/calle/', label: 'Calle' }, { href: '/motos/tipo/trail/', label: 'Trail' },
+    { href: '/concesionarias/', label: 'Concesionarias' },
+  ] },
   { label: 'Marcas', href: paths.brands },
-  { label: 'Comparar', href: paths.comparisons },
-  { label: 'Guías', href: paths.guides },
-  { label: 'Accesorios', href: paths.accessories },
+  { label: 'Precios', href: paths.prices },
   { label: 'Blog', href: paths.blog },
-];
-
-const quick = [
-  { href: paths.prices, label: 'Precios' },
-  { href: paths.ranking, label: 'Más vendidas' },
-  { href: '/motos/tipo/cub/', label: 'Cub' },
-  { href: '/motos/tipo/scooter/', label: 'Scooters' },
-  { href: '/motos/150cc/', label: '150 cc' },
-  { href: paths.electric, label: 'Eléctricas' },
-  { href: paths.tools, label: 'Herramientas' },
-  { href: paths.accessories, label: 'Accesorios' },
+  { label: 'Guías', href: paths.guides, children: [
+    { href: paths.guides, label: 'Guías de compra' },
+    { href: paths.comparisons, label: 'Comparativas' },
+    { href: paths.accessories, label: 'Accesorios' },
+  ] },
+  { label: 'Herramientas', href: paths.tools, children: [
+    { href: paths.monthlyCost, label: 'Costo mensual' },
+    { href: paths.fuel, label: 'Combustible' },
+    { href: paths.patente, label: 'Patente' },
+  ] },
 ];
 
 const inMotos =
@@ -33,8 +34,7 @@ const inMotos =
   current.startsWith('/motos-electricas') ||
   current.startsWith('/motos-chinas');
 
-const sectionOn = (href: string) => (href === paths.catalog ? inMotos : current === href || current.startsWith(href));
-const chipOn = (href: string) => current === href || current.startsWith(href);
+const sectionOn = (href: string) => (href === paths.catalog ? inMotos && current !== paths.prices : current === href || current.startsWith(href));
 const currentValue = (href: string, on: boolean) => (current === href ? 'page' : on ? 'true' : undefined);
 ---
 
@@ -47,7 +47,7 @@ const currentValue = (href: string, on: boolean) => (current === href ? 'page' :
     <nav class="main-nav" aria-label="Principal">
       <ul class="main-nav__list">
         {
-          menu.map((item) =>
+          menu.map((item, index) =>
             item.children ? (
               <li class="main-nav__item has-sub" data-subnav>
                 <a
@@ -62,12 +62,12 @@ const currentValue = (href: string, on: boolean) => (current === href ? 'page' :
                   type="button"
                   aria-expanded="false"
                   aria-haspopup="true"
-                  aria-controls="subnav-motos"
+                  aria-controls={`subnav-${index}`}
                   data-subnav-toggle
                 >
                   <span class="visually-hidden">Más opciones de {item.label}</span>
                 </button>
-                <ul class="main-nav__sub" id="subnav-motos">
+                <ul class="main-nav__sub" id={`subnav-${index}`}>
                   {item.children.map((child) => (
                     <li>
                       <a href={child.href} aria-current={current === child.href ? 'page' : undefined}>
@@ -94,17 +94,15 @@ const currentValue = (href: string, on: boolean) => (current === href ? 'page' :
     </nav>
 
     <div class="site-header__actions">
-      <a class="site-header__search" href={paths.search}>
-        <span aria-hidden="true">⌕</span> Buscar moto
-      </a>
+      <a class="mobile-blog" href={paths.blog}>Blog</a>
       <button class="icon-btn site-header__search-btn" type="button" data-search-open aria-haspopup="dialog" aria-controls="dialogo-busqueda">
         <Icon name="search" />
         <span class="visually-hidden">Buscar motos</span>
       </button>
-      <a class="header-compare" href={paths.comparator} data-compare-link hidden>
+      <a class="header-compare" href={paths.comparator} aria-label="Comparar motos">
         <Icon name="compare" />
-        <span class="header-compare__label">Comparador</span>
-        <span class="header-compare__count" data-compare-count aria-label="modelos elegidos">0</span>
+        <span class="header-compare__label">Comparar</span>
+        <span class="header-compare__count" data-compare-count hidden aria-label="modelos elegidos">0</span>
       </a>
       <button
         class="icon-btn site-header__menu"
@@ -121,24 +119,6 @@ const currentValue = (href: string, on: boolean) => (current === href ? 'page' :
   </div>
 </header>
 
-<nav class="cat-nav" aria-label="Accesos rápidos">
-  <ul class="cat-nav__list">
-    {
-      quick.map((item) => (
-        <li>
-          <a
-            class:list={['cat-nav__link', { 'is-current': chipOn(item.href) }]}
-            href={item.href}
-            aria-current={currentValue(item.href, chipOn(item.href))}
-          >
-            {item.label}
-          </a>
-        </li>
-      ))
-    }
-  </ul>
-</nav>
-
 <dialog class="search-dialog" id="dialogo-busqueda" aria-labelledby="dialogo-busqueda-titulo" data-search-dialog>
   <div class="search-dialog__panel">
     <div class="search-dialog__head">
@@ -150,7 +130,7 @@ const currentValue = (href: string, on: boolean) => (current === href ? 'page' :
     </div>
     <SearchForm id="busqueda-dialogo" variant="dialog" />
     <p class="search-dialog__more">
-      ¿Buscás una guía o una comparativa? <a href={paths.search}>Buscar en todo el sitio</a>
+      ¿Buscás una guía o una comparativa? <a href={paths.search}>Buscar en todo el sitio, incluido el blog</a>
     </p>
   </div>
 </dialog>
@@ -189,7 +169,7 @@ const currentValue = (href: string, on: boolean) => (current === href ? 'page' :
       }
       <div class="nav-drawer__group">
         <a class="nav-drawer__link" href={paths.search}>Buscar moto</a>
-        <a class="nav-drawer__link" href={paths.tools}>Herramientas</a>
+
         <a class="nav-drawer__link" href={paths.comparator}>
           Comparador <span class="nav-drawer__count" data-compare-count-drawer hidden></span>
         </a>

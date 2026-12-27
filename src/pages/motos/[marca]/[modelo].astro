@@ -1,4 +1,5 @@
 ---
+import { slugsMarca, pathMarca, pathIndice } from '../../../lib/concesionarias/catalog';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import '../../../styles/ficha.css';
 import Breadcrumbs from '../../../components/editorial/Breadcrumbs.astro';
@@ -198,6 +199,13 @@ const availability =
       <div class="model-summary model-summary--body">
         <p class="model-summary__lead">{d.editorial.summary}</p>
         <PriceReference entry={entry} size="large" />
+        {d.versions.length > 1 && (
+          <nav class="model-versions" aria-label="Ir al detalle de cada versión">
+            {d.versions.map((v) => (
+              <a href={`#${versionAnchor(v.name)}`}>{v.name}{v.priceARS !== null && d.price ? ` · ${formatArs(v.priceARS)}` : ''}</a>
+            ))}
+          </nav>
+        )}
         {
           facts.length > 0 && (
             <dl class="key-facts">
@@ -229,6 +237,7 @@ const availability =
           </button>
           <a class="btn btn-secondary" href={paths.monthlyCost}>Calcular costo mensual</a>
           <div class="model-actions__links">
+            <a class="link-arrow" href={slugsMarca().includes(brand.slug) ? pathMarca(brand.slug) : pathIndice()}>Ver concesionarias</a>
             <a class="link-arrow" href={paths.comparator}>Ir al comparador <Icon name="arrow" size={16} /></a>
             {
               brand.website && (

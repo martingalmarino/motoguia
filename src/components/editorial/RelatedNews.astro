@@ -1,0 +1,47 @@
+---
+import BlogPostList from './BlogPostList.astro';
+import { paths } from '../../config/site';
+import { getPublishedBlogPosts } from '../../lib/content/catalog';
+import { fold } from '../../lib/format';
+
+interface Props { path: string }
+const { path } = Astro.props;
+const [, area, brand, model] = path.split('/');
+const topics: Record<string,string[]> = {
+  motos: ['Guía de compra','Lanzamiento'],
+  'motos-mas-vendidas': ['Mercado'],
+  'motos-electricas': ['Mercado','Normativa'],
+  'motos-chinas': ['Lanzamiento'],
+  marcas: ['Mercado','Lanzamiento'],
+  herramientas: ['Costos','Financiación','Mantenimiento'],
+  comparador: ['Comparativa','Guía de compra'],
+  comparativas: ['Comparativa','Precios'],
+  accesorios: ['Seguridad vial','Guías'],
+  concesionarias: ['Trámites','Lanzamiento'],
+  guias: ['Guías','Seguridad vial'],
+};
+const categories = path === paths.prices ? ['Precios','Financiación'] : topics[area];
+const entries = categories ? await getPublishedBlogPosts() : [];
+const brandTerm = (area==='marcas' || area==='motos' && model && brand !== 'tipo') ? brand : '';
+const term = area==='motos' && brand==='tipo' ? model : area==='motos-electricas' ? 'electric' :
+  area==='motos-chinas' ? 'chinas' : area==='motos' && brand.endsWith('cc') ? brand.slice(0,-2) : '';
+function score(post: (typeof entries)[number]) {
+  const data = post.data;
+  const title = fold(data.title);
+  const exact = area==='motos' && model && data.relatedMotorcycles.includes(model);
+  return (exact ? 30 : 0) + (brandTerm && title.includes(brandTerm) ? 10 : 0) +
+    (term && title.includes(term) ? 10 : 0) + (categories?.includes(data.category ?? '') ? 3 : 0);
+}
+const selected = entries.map(post => ({post, weight: score(post)}))
+  .filter(item => item.weight > 0).sort((a,b) => b.weight-a.weight)
+  .slice(0,3).map(item => item.post);
+---
+{selected.length > 0 && (
+  <section class="wrap news-cover" aria-labelledby="news-related">
+    <div class="news-heading">
+      <h2 id="news-related">Lecturas recomendadas</h2>
+      <a href={paths.blog}>Ir al blog →</a>
+    </div>
+    <BlogPostList posts={selected} />
+  </section>
+)}

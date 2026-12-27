@@ -69,7 +69,8 @@ form?.addEventListener('submit', (event) => {
     out.innerHTML = `
       <p>Total por mes</p>
       <p class="tool-result__total">${formatArs(result.monthlyTotal)}</p>
-      <ul class="tool-result__rows">
+      ${result.monthlyTotal > 0 ? `<div class="cost-bar" aria-hidden="true">${rows.map(([, value]) => `<i style="flex:${value}"></i>`).join('')}</div>` : ''}
+      <ul class="tool-result__rows cost-rows">
         ${rows.map(([label, value]) => `<li><span>${label}</span><strong>${formatArs(value)}</strong></li>`).join('')}
         <li><span>Gasto anual (mismos valores)</span><strong>${formatArs(result.annualScenario)}</strong></li>
       </ul>`;

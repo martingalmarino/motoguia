@@ -95,10 +95,8 @@ document.addEventListener('click', (event) => {
 
 function renderCount(ids: string[]) {
   const count = ids.length;
-  document.querySelectorAll<HTMLElement>('[data-compare-link]').forEach((link) => {
-    link.hidden = count === 0;
-  });
   document.querySelectorAll<HTMLElement>('[data-compare-count]').forEach((node) => {
+    node.hidden = count === 0;
     node.textContent = String(count);
     node.setAttribute('aria-label', `${count} ${count === 1 ? 'modelo elegido' : 'modelos elegidos'}`);
   });

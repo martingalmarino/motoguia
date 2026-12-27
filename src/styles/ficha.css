@@ -3,17 +3,17 @@
    El hero (.model-hero), las migas y sus controles se dejan como están en la hoja global. */
 
 .model-page {
-  --fx-p: #0062b1;
-  --fx-ph: #004c8c;
-  --fx-acc: #ffb400;
-  --fx-tint: #e8f1fc;
+  --fx-p: var(--brand-primary);
+  --fx-ph: var(--brand-primary-hover);
+  --fx-acc: var(--brand-navy);
+  --fx-tint: var(--brand-tint);
   --fx-gray: #f4f6f9;
 }
 
 /* Pills solo en el cuerpo. :where deja la especificidad en (0,1,0):
    pisa .btn / .toggle-more y no el radio de .moto-card__actions .btn. */
 .model-page :where(.model-body .btn, .model-body .compare-toggle, .model-body .toggle-more) {
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
 }
 
 .model-page .anchor-nav {
@@ -27,7 +27,7 @@
 
 .model-page .anchor-nav a {
   border: 1px solid #c9d6e6;
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   padding: 6px 14px;
   color: var(--brand-navy);
   font-weight: 600;
