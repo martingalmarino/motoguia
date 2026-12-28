@@ -47,7 +47,7 @@ function idsFromHash(): string[] | null {
 
 function syncHash(ids: string[]) {
   const next = ids.length ? `#ids=${ids.join(',')}` : '';
-  if (location.hash !== next) history.replaceState(null, '', `${location.pathname}${next}`);
+  if (location.hash !== next) history.replaceState(history.state, '', `${location.pathname}${location.search}${next}`);
 }
 
 function showError(message: string | null) {
