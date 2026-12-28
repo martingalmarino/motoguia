@@ -94,12 +94,12 @@ const crumbs = [
   path={paths.comparator}
   noindex={true}
 >
-  <div class="wrap">
+  <div class="wrap comparator-page">
     <PageHeader
       crumbs={crumbs}
       eyebrow="Herramientas"
       title="Comparador de motos"
-      lede="Compará las características de hasta 3 motos. Marcamos las filas donde los datos son distintos."
+      lede="Elegí hasta 3 motos y compará sus diferencias."
     />
 
     <form class="comparator-picker" data-compare-form>
@@ -169,3 +169,11 @@ const crumbs = [
 <script>
   import '../../scripts/comparator';
 </script>
+
+<style>
+  @media (max-width: 480px) {
+    .comparator-page :global(.page-intro h1) {
+      font-size: clamp(1.5rem, 7.5vw, 2.15rem);
+    }
+  }
+</style>
