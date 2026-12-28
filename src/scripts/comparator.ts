@@ -23,7 +23,6 @@ const status = document.querySelector<HTMLElement>('[data-compare-status]');
 const empty = document.querySelector<HTMLElement>('[data-compare-empty]');
 const region = document.querySelector<HTMLElement>('[data-compare-region]');
 const table = document.querySelector<HTMLTableElement>('[data-compare-table]');
-const hint = document.querySelector<HTMLElement>('[data-compare-hint]');
 const diffToggle = document.querySelector<HTMLElement>('[data-diff-toggle]');
 const onlyDiff = document.querySelector<HTMLInputElement>('[data-only-diff]');
 const clearAll = document.querySelector<HTMLButtonElement>('[data-compare-clear]');
@@ -48,7 +47,7 @@ function idsFromHash(): string[] | null {
 
 function syncHash(ids: string[]) {
   const next = ids.length ? `#ids=${ids.join(',')}` : '';
-  if (location.hash !== next) history.replaceState(null, '', `${location.pathname}${next}`);
+  if (location.hash !== next) history.replaceState(history.state, '', `${location.pathname}${location.search}${next}`);
 }
 
 function showError(message: string | null) {
@@ -76,7 +75,11 @@ function render() {
         ? 'Ya elegiste 3 motos. Quitá una para sumar otra.'
         : `Elegiste ${models.length} de ${MAX_COMPARE} motos.`;
   }
+  const full = models.length >= MAX_COMPARE;
+  const submit = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
+  if (submit) submit.disabled = full;
   if (select) {
+    select.disabled = full;
     Array.from(select.options).forEach((option) => {
       if (option.value) option.disabled = ids.includes(option.value);
     });
@@ -84,7 +87,8 @@ function render() {
 
   if (empty) empty.hidden = models.length > 0;
   if (region) region.hidden = models.length === 0;
-  if (hint) hint.hidden = models.length < 2;
+  if (models.length < 2 && onlyDiff) onlyDiff.checked = false;
+  table?.style.setProperty('--models', String(models.length));
   if (diffToggle) diffToggle.hidden = models.length < 2;
   if (clearAll) clearAll.hidden = models.length === 0;
   if (!table) return;
@@ -106,13 +110,13 @@ function render() {
         })
         .join('');
       const mark = differs ? '<span class="compare-diff">Difiere</span>' : '';
-      return `<tr${differs ? ' class="is-diff"' : ''}><th scope="row" class="sticky-col">${escapeHtml(label)}${mark}</th>${cells}</tr>`;
+      return `<tr class="${differs ? 'is-diff' : ''} ${key === 'price' ? 'compare-price-row' : ''}"><th scope="row" class="sticky-col">${escapeHtml(label)}${mark}</th>${cells}</tr>`;
     })
     .join('');
 
   table.innerHTML = `<caption class="visually-hidden">Comparación de ${models.map((m) => escapeHtml(m.name)).join(', ')}</caption>
     <thead><tr><th scope="col" class="sticky-col">Característica</th>${models.map(headCell).join('')}</tr></thead>
-    <tbody>${body}</tbody>`;
+    <tbody>${body || `<tr><td colspan="${models.length + 1}" style="grid-column: 1 / -1">No hay diferencias en los datos publicados. Desmarcá «Mostrar solo diferencias» para ver la tabla completa.</td></tr>`}</tbody>`;
 }
 
 form?.addEventListener('submit', (event) => {

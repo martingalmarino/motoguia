@@ -1,4 +1,5 @@
 ---
+import InfoBody from '../components/navigation/InfoBody.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/editorial/PageHeader.astro';
 import { contactEmail, paths, site } from '../config/site';
@@ -17,7 +18,7 @@ const crumbs = [
       title="Contacto"
       lede="Recibimos correcciones de fichas, rankings y enlaces, y consultas sobre el sitio."
     />
-    <div class="prose page-body">
+    <InfoBody>
       {
         contactEmail ? (
           <p>
@@ -28,6 +29,6 @@ const crumbs = [
         )
       }
       <p>{site.editorLabel} no intermedia compras ni patentamientos: para comprar una moto, consultá con un concesionario oficial de la marca.</p>
-    </div>
+    </InfoBody>
   </div>
 </BaseLayout>

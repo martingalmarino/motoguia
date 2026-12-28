@@ -172,7 +172,7 @@ export function keyFacts(entry: Moto): KeyFact[] {
   return facts.slice(0, 4);
 }
 
-export type StageImage = { src: string; srcset: string | null; alt: string; credit: string; width: number; height: number };
+export type StageImage = { largeSrc?: string; src: string; srcset: string | null; alt: string; credit: string; width: number; height: number };
 
 const PUBLIC_DIR = join(process.cwd(), 'public');
 
@@ -191,7 +191,7 @@ export function stageImage(entry: Moto): StageImage {
   const small = `/images/motos/stage/${stem}-600.webp`;
   const large = `/images/motos/stage/${stem}-1200.webp`;
   if (!existsSync(join(PUBLIC_DIR, large))) return fallback;
-  return { ...fallback, src: small, srcset: `${small} 600w, ${large} 1200w` };
+  return { ...fallback, largeSrc: large, src: small, srcset: `${small} 600w, ${large} 1200w` };
 }
 
 export function brandModels(brand: Brand, entries: Moto[]) {

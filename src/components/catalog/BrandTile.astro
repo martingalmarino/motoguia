@@ -12,9 +12,10 @@ interface Props {
 const { brand, count, size = 'md' } = Astro.props;
 ---
 
-<a class="brand-tile" href={`${paths.brands}${brand.slug}/`}>
+<a data-brand={brand.name} data-count={count} class="brand-tile" href={`${paths.brands}${brand.slug}/`}>
   <span class="brand-tile__mark">
     <BrandMark brand={brand} size={size} />
   </span>
+  {size === 'lg' && 'logo' in brand && <strong aria-hidden="true">{brand.name}</strong>}
   <span class="brand-tile__count">{count} {count === 1 ? 'modelo' : 'modelos'}</span>
 </a>

@@ -45,6 +45,11 @@ const {
 
 <div class="wrap">
   <PageHeader crumbs={crumbs} eyebrow={eyebrow} title={title} lede={lede} />
+  <form class="news-search" role="search" action="/buscar/">
+    <input type="hidden" name="seccion" value="blog"/>
+    <input type="search" name="q" required aria-label="Buscar en el blog" placeholder="Tema, marca o modelo"/>
+    <button class="btn btn-primary">Buscar notas</button>
+  </form>
   <BlogCategoryBar categories={categories} total={totalPosts} currentSlug={currentSlug} />
   <section class="section" aria-labelledby="blog-lista">
     <h2 id="blog-lista" class="visually-hidden">{listHeading}</h2>
@@ -54,7 +59,10 @@ const {
           <p>Próximamente: artículos sobre el mercado de motos en Argentina.</p>
         </div>
       ) : (
-        <BlogPostList posts={posts} eagerFirst />
+        <>
+          <BlogPostList posts={posts.slice(0,4)} eagerFirst featured={posts.length >= 4} />
+          {posts.length > 4 && <><h2 class="news-rest">Más noticias</h2><BlogPostList posts={posts.slice(4)} /></>}
+        </>
       )
     }
     {

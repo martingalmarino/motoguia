@@ -4,10 +4,14 @@ import PageHeader from '../../components/editorial/PageHeader.astro';
 import Directorio from '../../components/concesionarias/Directorio.astro';
 import FuenteNota from '../../components/concesionarias/FuenteNota.astro';
 import { paths } from '../../config/site';
-import { paginaIndice } from '../../lib/concesionarias/catalog';
+import { paginaIndice, paginaProvincia } from '../../lib/concesionarias/catalog';
 import { breadcrumbLd } from '../../lib/seo/jsonld';
 
 const pagina = paginaIndice();
+const locations = pagina.provincias.map(p => {
+  const province = paginaProvincia(p.slug)!;
+  return { ...p, brands: province.marcas, links: province.combos };
+});
 const crumbs = [
   { href: paths.home, label: 'Inicio' },
   { href: pagina.path, label: 'Concesionarias' },
@@ -23,8 +27,59 @@ const crumbs = [
 >
   <div class="wrap">
     <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <form class="dealer-picker" hidden data-locations={JSON.stringify(locations)}>
+      <label>Provincia
+        <select name="province" required>
+          <option value="">Elegí una provincia</option>
+          {locations.map(p => <option value={p.slug}>{p.nombre} ({p.cantidad})</option>)}
+        </select>
+      </label>
+      <label>Marca
+        <select name="brand" disabled><option value="">Todas las marcas</option></select>
+      </label>
+      <button class="btn btn-primary">Ver locales</button>
+    </form>
     <Directorio id="concesionarias-provincias" titulo="Por provincia" items={pagina.provincias} />
     <Directorio id="concesionarias-marcas" titulo="Por marca" items={pagina.marcas} />
     <FuenteNota fuentes={pagina.fuentes} />
   </div>
 </BaseLayout>
+
+<script>
+  const picker = document.querySelector<HTMLFormElement>('.dealer-picker')!;
+  const locations = JSON.parse(picker.dataset.locations!) as {
+    slug: string; href: string; brands: {valor:string; nombre:string; cantidad:number}[];
+    links: {href:string; nombre:string}[];
+  }[];
+  const province = picker.querySelector<HTMLSelectElement>('[name=province]')!;
+  const brand = picker.querySelector<HTMLSelectElement>('[name=brand]')!;
+  const selected = () => locations.find(p => p.slug === province.value);
+  function populate() {
+    const current = selected();
+    brand.replaceChildren(new Option('Todas las marcas', ''));
+    brand.disabled = !current;
+    current?.brands.forEach(b => brand.add(new Option(b.nombre + ' (' + b.cantidad + ')', b.valor)));
+  }
+  province.addEventListener('change', populate);
+  picker.addEventListener('submit', event => {
+    event.preventDefault();
+    const current = selected();
+    if (!current) return;
+    const choice = current.brands.find(b => b.valor === brand.value);
+    const link = current.links.find(l => l.nombre === choice?.nombre);
+    location.assign(link?.href ?? current.href + (choice ? '#marca=' + encodeURIComponent(choice.valor) : ''));
+  });
+  populate();
+  picker.hidden = false;
+</script>
+<style>
+  .dealer-picker:not([hidden]) {
+    display:grid; align-items:end; gap:16px; background:var(--surface-muted);
+    margin-top:28px; padding:clamp(16px,2vw,28px); border-radius:var(--radius);
+  }
+  label {display:grid; min-width:0; font-weight:650; gap:8px}
+  select {width:100%; min-width:0; font-weight:450; background:white; min-height:48px}
+  @media(min-width:800px) {
+    .dealer-picker:not([hidden]) { grid-template-columns:1fr 1fr auto; }
+  }
+</style>

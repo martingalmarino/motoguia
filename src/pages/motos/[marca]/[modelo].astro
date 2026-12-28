@@ -1,4 +1,5 @@
 ---
+import { slugsMarca, pathMarca, pathIndice } from '../../../lib/concesionarias/catalog';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import '../../../styles/ficha.css';
 import Breadcrumbs from '../../../components/editorial/Breadcrumbs.astro';
@@ -191,13 +192,34 @@ const availability =
             height="900"
             fetchpriority="high"
           />
+          {image.src !== '/images/silhouette.svg' && (
+            <a class="photo-open" href={image.largeSrc ?? image.src} aria-label={`Ampliar foto de ${name}`} aria-haspopup="dialog">
+              <span><Icon name="plus" size={17} /> Ampliar</span>
+            </a>
+          )}
         </div>
         {image.credit && <figcaption>{image.credit}</figcaption>}
       </figure>
+      <dialog class="model-photo" aria-label={`Foto de ${name}`}>
+        <header><strong>{name}</strong><form method="dialog"><button class="btn btn-secondary btn-sm"><Icon name="close" size={16} /> Cerrar</button></form></header>
+        <div class="photo-viewport">
+          <button type="button" aria-pressed="false" aria-label="Zoom de la foto">
+            <img alt={image.alt} width="1200" height="900" data-src={image.largeSrc ?? image.src} />
+          </button>
+        </div>
+        {image.credit && <p>{image.credit}</p>}
+      </dialog>
 
       <div class="model-summary model-summary--body">
         <p class="model-summary__lead">{d.editorial.summary}</p>
         <PriceReference entry={entry} size="large" />
+        {d.versions.length > 1 && (
+          <nav class="model-versions" aria-label="Ir al detalle de cada versión">
+            {d.versions.map((v) => (
+              <a href={`#${versionAnchor(v.name)}`}>{v.name}{v.priceARS !== null && d.price ? ` · ${formatArs(v.priceARS)}` : ''}</a>
+            ))}
+          </nav>
+        )}
         {
           facts.length > 0 && (
             <dl class="key-facts">
@@ -229,6 +251,7 @@ const availability =
           </button>
           <a class="btn btn-secondary" href={paths.monthlyCost}>Calcular costo mensual</a>
           <div class="model-actions__links">
+            <a class="link-arrow" href={slugsMarca().includes(brand.slug) ? pathMarca(brand.slug) : pathIndice()}>Ver concesionarias</a>
             <a class="link-arrow" href={paths.comparator}>Ir al comparador <Icon name="arrow" size={16} /></a>
             {
               brand.website && (
@@ -499,3 +522,60 @@ const availability =
     </div>
   </article>
 </BaseLayout>
+
+<script>
+  const dialog = document.querySelector<HTMLDialogElement>('.model-photo')!;
+  document.querySelector('.photo-open')?.addEventListener('click', event => {
+    if (!(event instanceof MouseEvent) || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    const img = dialog.querySelector('img')!;
+    img.src = img.dataset.src!;
+    dialog.showModal();
+  });
+  const viewport = dialog.querySelector<HTMLElement>('.photo-viewport')!;
+  const zoom = viewport.querySelector('button')!;
+  zoom.addEventListener('click', event => {
+    const expanded = zoom.getAttribute('aria-pressed') !== 'true';
+    const rect = zoom.getBoundingClientRect();
+    const x = event.detail ? (event.clientX - rect.left) / rect.width : 0.5;
+    const y = event.detail ? (event.clientY - rect.top) / rect.height : 0.5;
+    zoom.setAttribute('aria-pressed', String(expanded));
+    viewport.scrollTo(zoom.offsetWidth * x - viewport.clientWidth / 2, zoom.offsetHeight * y - viewport.clientHeight / 2);
+  });
+  dialog.addEventListener('close', () => zoom.setAttribute('aria-pressed', 'false'));
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  const nav = document.querySelector<HTMLElement>('.model-page .anchor-nav')!;
+  const links = Array.from(nav.querySelectorAll('a'));
+  const targets = links.map(a => document.getElementById(a.hash.slice(1)));
+  let current = -1;
+  let scheduled = false;
+  function updateSection() {
+    scheduled = false;
+    const line = nav.getBoundingClientRect().bottom + Math.min(160, window.innerHeight * .2);
+    let index = -1;
+    targets.forEach((section, i) => {
+      if (section && section.getBoundingClientRect().top <= line) index = i;
+    });
+    if (index === current) return;
+    links[current]?.removeAttribute('aria-current');
+    current = index;
+    const active = links[index];
+    if (!active) return;
+    active.setAttribute('aria-current', 'location');
+    const list = nav.querySelector('ul')!;
+    list.scrollLeft = active.getBoundingClientRect().left - list.getBoundingClientRect().left +
+      list.scrollLeft - (list.clientWidth - active.offsetWidth) / 2;
+  }
+  function scheduleUpdate() {
+    if (scheduled) return;
+    scheduled = true;
+    requestAnimationFrame(updateSection);
+  }
+  window.addEventListener('scroll', scheduleUpdate, { passive: true });
+  window.addEventListener('resize', scheduleUpdate);
+  window.addEventListener('pageshow', scheduleUpdate);
+  updateSection();
+</script>

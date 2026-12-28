@@ -8,7 +8,8 @@ import { getAllBrands, getPublishedMotorcycles } from '../../lib/content/catalog
 const motos = await getPublishedMotorcycles();
 const brands = getAllBrands()
   .map((brand) => ({ brand, count: motos.filter((moto) => moto.data.brandId === brand.id).length }))
-  .filter((item) => item.count > 0);
+  .filter((item) => item.count > 0)
+  .sort((a, b) => a.brand.name.localeCompare(b.brand.name, 'es'));
 const crumbs = [
   { href: paths.home, label: 'Inicio' },
   { href: paths.brands, label: 'Marcas' },
@@ -26,8 +27,50 @@ const crumbs = [
       title="Marcas de motos"
       lede="Elegí una marca para ver sus modelos, compararlos y conocer sus características principales."
     />
+    <div class="directory-controls">
+      <input type="search" id="brand-query" aria-label="Buscar marca" placeholder="Buscar marca" />
+      <label>Ordenar por
+        <select id="brand-order">
+          <option value="name">Nombre (A–Z)</option>
+          <option value="count">Más modelos</option>
+        </select>
+      </label>
+      <strong role="status" id="brand-total">{brands.length} marcas · {motos.length} modelos</strong>
+    </div>
     <div class="brand-directory">
       {brands.map(({ brand, count }) => <BrandTile brand={brand} count={count} size="lg" />)}
     </div>
   </div>
 </BaseLayout>
+
+<script>
+  const query = document.querySelector<HTMLInputElement>('#brand-query')!;
+  const order = document.querySelector<HTMLSelectElement>('#brand-order')!;
+  const grid = document.querySelector<HTMLElement>('.brand-directory')!;
+  const total = document.querySelector<HTMLElement>('#brand-total')!;
+  const tiles = Array.from(grid.querySelectorAll<HTMLElement>('[data-brand]'));
+  const normalize = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
+  function updateDirectory() {
+    const term = normalize(query.value);
+    let count = 0, models = 0;
+    for (const tile of tiles) {
+      tile.hidden = !normalize(tile.dataset.brand!).includes(term);
+      if (!tile.hidden) {
+        count++;
+        models += Number(tile.dataset.count);
+      }
+    }
+    total.textContent = count
+      ? `${count} ${count === 1 ? 'marca' : 'marcas'} · ${models} ${models === 1 ? 'modelo' : 'modelos'}`
+      : 'No encontramos esa marca. Probá con otro nombre.';
+  }
+  query.addEventListener('input', updateDirectory);
+  function sortBrands() {
+    const sorted = order.value === 'count'
+      ? [...tiles].sort((a,b) => Number(b.dataset.count) - Number(a.dataset.count)) : tiles;
+    grid.append(...sorted);
+    updateDirectory();
+  }
+  order.addEventListener('change', sortBrands);
+  window.addEventListener('pageshow', sortBrands);
+</script>

@@ -1,8 +1,9 @@
 ---
+import Buscador from '../../components/concesionarias/Buscador.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeader from '../../components/editorial/PageHeader.astro';
 import Directorio from '../../components/concesionarias/Directorio.astro';
-import FiltroProvincia from '../../components/concesionarias/FiltroProvincia.astro';
+import GrupoLocales from '../../components/concesionarias/GrupoLocales.astro';
 import FuenteNota from '../../components/concesionarias/FuenteNota.astro';
 import { paths } from '../../config/site';
 import { paginaProvincia, pathIndice, slugsProvincia } from '../../lib/concesionarias/catalog';
@@ -32,6 +33,8 @@ const crumbs = [
 >
   <div class="wrap">
     <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <Buscador marcas={pagina.marcas} localidades={pagina.localidades} />
+    {pagina.grupos.map(grupo => <GrupoLocales titulo={grupo.titulo} locales={grupo.locales} />)}
     {
       pagina.combos.length > 0 && (
         <div class="cnc-combos">
@@ -43,13 +46,12 @@ const crumbs = [
         </div>
       )
     }
-    <FiltroProvincia grupos={pagina.grupos} marcas={pagina.marcas} localidades={pagina.localidades} />
     <FuenteNota fuentes={pagina.fuentes} />
   </div>
 </BaseLayout>
 
 <style>
   .cnc-combos {
-    margin-bottom: 24px;
+    margin-block: 32px;
   }
 </style>

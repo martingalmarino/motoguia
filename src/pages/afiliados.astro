@@ -1,4 +1,5 @@
 ---
+import InfoBody from '../components/navigation/InfoBody.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/editorial/PageHeader.astro';
 import { paths } from '../config/site';
@@ -12,9 +13,9 @@ const crumbs = [
 <BaseLayout title="Afiliados" description="Cómo indicamos los enlaces de afiliado en MotoGuía AR." path={paths.affiliates}>
   <div class="wrap">
     <PageHeader crumbs={crumbs} title="Enlaces de afiliado" />
-    <div class="prose page-body">
+    <InfoBody>
       <p>Algunos enlaces pueden ser de afiliado: si comprás a través de ellos, podemos recibir una comisión. El pago se hace en Mercado Libre u otro comercio, no en este sitio.</p>
       <p>Cuando un enlace es de afiliado, lo indicamos en la página. Hoy las guías de accesorios no incluyen enlaces con comisión.</p>
-    </div>
+    </InfoBody>
   </div>
 </BaseLayout>

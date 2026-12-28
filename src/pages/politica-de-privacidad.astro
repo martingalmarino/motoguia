@@ -1,4 +1,5 @@
 ---
+import InfoBody from '../components/navigation/InfoBody.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/editorial/PageHeader.astro';
 import { analytics, ads, paths, site } from '../config/site';
@@ -12,7 +13,7 @@ const crumbs = [
 <BaseLayout title="Política de privacidad" description="Qué datos trata MotoGuía AR y qué servicios de medición o anuncios pueden estar activos." path={paths.privacy}>
   <div class="wrap">
     <PageHeader crumbs={crumbs} title="Política de privacidad" />
-    <div class="prose page-body">
+    <InfoBody>
       <p>No pedimos cuentas ni datos personales. No hay formulario de registro.</p>
       <p>El comparador guarda en tu navegador los modelos que elegiste. Esa información no se envía a nuestros servidores.</p>
       <p>Anuncios: {ads.enabled ? 'hay anuncios de Google configurados.' : 'no hay anuncios activos.'}</p>
@@ -27,6 +28,6 @@ const crumbs = [
       <p>
         Contacto del responsable: {site.contactEmail ? <a href={paths.contact}>{site.contactEmail}</a> : <a href={paths.contact}>página de contacto</a>}.
       </p>
-    </div>
+    </InfoBody>
   </div>
 </BaseLayout>

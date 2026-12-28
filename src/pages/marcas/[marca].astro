@@ -1,4 +1,5 @@
 ---
+import { slugsMarca, pathMarca, pathIndice } from '../../lib/concesionarias/catalog';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import BrandMark from '../../components/catalog/BrandMark.astro';
 import Breadcrumbs from '../../components/editorial/Breadcrumbs.astro';
@@ -81,6 +82,7 @@ const faqs = [
           <h1>Motos {brand.name} en Argentina</h1>
           <p class="lede">Explorá los modelos {brand.name} del catálogo y compará sus características.</p>
           <div class="brand-masthead__meta">
+            <a class="link-arrow" href={slugsMarca().includes(brand.slug) ? pathMarca(brand.slug) : pathIndice()}>Ver concesionarias</a>
             <span class="brand-masthead__count">{count} {count === 1 ? 'modelo' : 'modelos'} en MotoGuía</span>
             {
               brand.website && (

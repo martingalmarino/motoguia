@@ -1,4 +1,5 @@
 ---
+import InfoBody from '../components/navigation/InfoBody.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/editorial/PageHeader.astro';
 import { paths, site } from '../config/site';
@@ -12,9 +13,9 @@ const crumbs = [
 <BaseLayout title="Aviso legal" description="MotoGuía AR no vende motos ni garantiza disponibilidad, precios o homologaciones." path={paths.legal}>
   <div class="wrap">
     <PageHeader crumbs={crumbs} title="Aviso legal" />
-    <div class="prose page-body">
+    <InfoBody>
       <p>{site.name} es un sitio informativo. Las fichas resumen datos publicados por terceros, principalmente fabricantes e importadores. Un patentamiento no es una oferta de venta.</p>
       <p>Los precios son referencias con fecha y pueden cambiar. Las clases de licencia dependen del organismo que emite el documento. Las imágenes de cada modelo indican su origen.</p>
-    </div>
+    </InfoBody>
   </div>
 </BaseLayout>

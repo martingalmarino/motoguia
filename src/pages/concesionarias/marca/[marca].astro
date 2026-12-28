@@ -1,4 +1,5 @@
 ---
+import Buscador from '../../../components/concesionarias/Buscador.astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../components/editorial/PageHeader.astro';
 import GrupoLocales from '../../../components/concesionarias/GrupoLocales.astro';
@@ -31,6 +32,7 @@ const crumbs = [
 >
   <div class="wrap">
     <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <Buscador provincias={pagina.grupos} />
     {pagina.grupos.map((grupo) => <GrupoLocales titulo={grupo.titulo} locales={grupo.locales} enlace={grupo.enlace} />)}
     <FuenteNota fuentes={pagina.fuentes} />
   </div>

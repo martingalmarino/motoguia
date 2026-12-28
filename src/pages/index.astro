@@ -1,6 +1,7 @@
 ---
+import RankingLeaders from '../components/catalog/RankingLeaders.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import BrandTile from '../components/catalog/BrandTile.astro';
+import BrandMark from '../components/catalog/BrandMark.astro';
 import BlogPostList from '../components/editorial/BlogPostList.astro';
 import MotorcycleCard from '../components/catalog/MotorcycleCard.astro';
 import SearchForm from '../components/search/SearchForm.astro';
@@ -13,7 +14,7 @@ import {
   getLatestSummaryRanking,
   motorcycleUrl,
 } from '../lib/content/catalog';
-import { displayName, priceReference, reportModelLabel, stageImage } from '../lib/content/present';
+import { displayName, priceReference, stageImage } from '../lib/content/present';
 import { periodShortLabel } from '../lib/content/ranking-period';
 import { formatDate, formatInteger } from '../lib/format';
 import { organizationLd, websiteLd } from '../lib/seo/jsonld';
@@ -21,7 +22,7 @@ import { organizationLd, websiteLd } from '../lib/seo/jsonld';
 const motos = await getPublishedMotorcycles();
 const byId = new Map(motos.map((entry) => [entry.data.id, entry]));
 const ranking = await getLatestSummaryRanking();
-const latestPosts = (await getPublishedBlogPosts()).slice(0, 3);
+const latestPosts = (await getPublishedBlogPosts()).slice(0, 4);
 
 const pick = (ids: string[]) =>
   ids.map((id) => byId.get(id)).filter((entry): entry is (typeof motos)[number] => Boolean(entry));
@@ -38,7 +39,7 @@ const brandTiles = getAllBrands()
   .map((brand) => ({ brand, count: motos.filter((moto) => moto.data.brandId === brand.id).length }))
   .filter((item) => item.count > 0)
   .sort((a, b) => b.count - a.count || a.brand.name.localeCompare(b.brand.name, 'es'))
-  .slice(0, 8);
+  .filter(({ brand }) => ['Honda','Yamaha','Suzuki','Zanella','Gilera','Motomel'].includes(brand.name));
 
 const featured = pick([
   'honda-wave-110s',
@@ -78,15 +79,6 @@ const typeCards = [
   },
 ].filter((card) => card.count > 0);
 
-const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
-  const entry = row.modelIds.map((id) => byId.get(id)).find(Boolean);
-  return {
-    rank: row.rank,
-    units: row.units,
-    entry,
-    name: entry ? displayName(entry) : reportModelLabel(row.reportModelName),
-  };
-});
 
 ---
 
@@ -99,14 +91,12 @@ const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
   <section class="home-hero">
     <div class="wrap home-hero__inner">
       <div class="home-hero__copy">
-        <p class="eyebrow">Motos en Argentina</p>
-        <h1>Encontrá la moto que va con vos.</h1>
-        <p class="home-hero__support">Explorá modelos, compará características y calculá cuánto cuesta tener tu próxima moto.</p>
+        <h1>Encontrá tu<br />próxima moto<span>.</span></h1>
         <SearchForm
           id="busqueda-inicio"
           label="¿Qué moto estás buscando?"
           hideLabel
-          placeholder="¿Qué moto estás buscando?"
+          placeholder="Marca o modelo"
         />
         <div class="home-hero__links">
           <a class="home-hero__cta" href={paths.catalog}>Ver todas las motos</a>
@@ -116,7 +106,7 @@ const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
       <a class="home-hero__feat" href={motorcycleUrl(hero)}>
         {
           heroRank && ranking && (
-            <span class="home-hero__badge">N.º {heroRank.rank} en patentamientos {periodShortLabel(ranking.data)}</span>
+            <span class="visually-hidden">N.º {heroRank.rank} en patentamientos {periodShortLabel(ranking.data)}</span>
           )
         }
         <img
@@ -128,24 +118,48 @@ const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
           height="900"
           fetchpriority="high"
         />
-        <strong>{displayName(hero)}</strong>
-        <span class="home-hero__price">{heroPrice}</span>
+        <strong>{displayName(hero)} ↗</strong>
+        <span class="visually-hidden">{heroPrice}</span>
       </a>
     </div>
   </section>
 
-  <section class="home-block" aria-labelledby="marcas-titulo">
+  <nav class="maker-strip" aria-label="Marcas destacadas">
     <div class="wrap">
-      <div class="home-head">
-        <h2 id="marcas-titulo">Elegí tu marca</h2>
-        <a class="home-more" href={paths.brands}>Ver todas las marcas</a>
-        <p>Explorá los modelos y encontrá sus características principales.</p>
-      </div>
-      <div class="brand-tiles home-brands">
-        {brandTiles.map(({ brand, count }) => <BrandTile brand={brand} count={count} />)}
-      </div>
+      {brandTiles.map(({brand}) => <a href={`${paths.brands}${brand.slug}/`}><BrandMark brand={brand}/></a>)}
+      <a class="home-more" href={paths.brands}>Ver marcas →</a>
     </div>
-  </section>
+  </nav>
+
+  {latestPosts.length > 0 && (
+    <section class="wrap news-cover" aria-labelledby="blog-titulo">
+      <div class="news-heading">
+        <h2 id="blog-titulo">Actualidad en dos ruedas</h2>
+        <a href={paths.blog}>Ir al blog →</a>
+      </div>
+      <BlogPostList posts={latestPosts} featured />
+    </section>
+  )}
+
+  {
+    ranking && (
+      <section class="home-block home-block--alt" aria-labelledby="ranking-titulo">
+        <div class="wrap">
+          <div class="home-head">
+            <h2 id="ranking-titulo">Las motos más vendidas de Argentina</h2>
+            <a class="home-more" href={rankingYearPath(ranking.data.year)}>Ver ranking completo</a>
+            <p>
+              Patentamientos acumulados del {formatDate(ranking.data.periodStart)} al {formatDate(ranking.data.periodEnd)}, según ACARA/SIOMAA.
+            </p>
+          </div>
+          <RankingLeaders ranking={ranking} byId={byId} />
+          <p class="ranking-footer">
+            Cuenta motos patentadas, no ventas de concesionario. <a href={paths.methodology}>Cómo armamos el ranking</a>
+          </p>
+        </div>
+      </section>
+    )
+  }
 
   <section class="home-block home-block--alt" aria-labelledby="modelos-titulo">
     <div class="wrap">
@@ -181,39 +195,6 @@ const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
     </div>
   </section>
 
-  {
-    ranking && (
-      <section class="home-block home-block--alt" aria-labelledby="ranking-titulo">
-        <div class="wrap">
-          <div class="home-head">
-            <h2 id="ranking-titulo">Las motos más vendidas de Argentina</h2>
-            <a class="home-more" href={rankingYearPath(ranking.data.year)}>Ver ranking completo</a>
-            <p>
-              Patentamientos acumulados del {formatDate(ranking.data.periodStart)} al {formatDate(ranking.data.periodEnd)}, según ACARA/SIOMAA.
-            </p>
-          </div>
-          <ol class="rank-list">
-            {topFive.map((row) => (
-              <li class="rank-item">
-                <span class="rank-item__pos" aria-label={`Puesto ${row.rank}`}>{row.rank}</span>
-                <span class="rank-item__copy">
-                  <span class="rank-item__name">
-                    {row.entry ? <a href={motorcycleUrl(row.entry)}>{row.name}</a> : row.name}
-                    {!row.entry && <span class="rank-item__note">Sin ficha en MotoGuía</span>}
-                  </span>
-                  <small class="rank-item__units">{formatInteger(row.units)} patentamientos</small>
-                </span>
-              </li>
-            ))}
-          </ol>
-          <p class="ranking-footer">
-            Cuenta motos patentadas, no ventas de concesionario. <a href={paths.methodology}>Cómo armamos el ranking</a>
-          </p>
-        </div>
-      </section>
-    )
-  }
-
   <section class="home-block" aria-labelledby="herramientas-titulo">
     <div class="wrap">
       <div class="home-head">
@@ -243,23 +224,10 @@ const topFive = (ranking?.data.rows ?? []).slice(0, 5).map((row) => {
     </div>
   </section>
 
-  <section class="home-block home-block--alt" aria-labelledby={latestPosts.length > 0 ? 'blog-titulo' : undefined}>
-    <div class="wrap">
-      {
-        latestPosts.length > 0 && (
-          <>
-            <div class="home-head">
-              <h2 id="blog-titulo">Últimos artículos del blog</h2>
-              <a class="home-more" href={paths.blog}>Ver el blog</a>
-            </div>
-            <BlogPostList posts={latestPosts} />
-          </>
-        )
-      }
+  <div class="wrap">
       <p class="home-note">
         MotoGuía reúne fichas técnicas, precios de referencia con fecha y datos de patentamientos de fuentes públicas para que compares
         motos en Argentina con información clara. <a href={paths.methodology}>Cómo trabajamos</a>.
       </p>
-    </div>
-  </section>
+  </div>
 </BaseLayout>

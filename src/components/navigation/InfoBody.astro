@@ -1,0 +1,31 @@
+---
+import { footerGroups, footerLegalLinks, paths } from '../../config/site';
+const editorial = footerGroups.find(g => g.links.some(l => l.href === paths.about))!.links;
+const links = [...editorial, ...footerLegalLinks];
+---
+<div class="information">
+  <div class="prose page-body"><slot /></div>
+  <nav aria-label="Información de MotoGuía">
+    <h2>MotoGuía</h2>
+    {links.map(link => <a href={link.href} aria-current={Astro.url.pathname === link.href ? 'page' : undefined}>{link.label}</a>)}
+  </nav>
+</div>
+<style>
+  .information {
+    display:grid;
+    gap:32px;
+    align-items:start;
+    margin-top:32px;
+    border-top:3px solid var(--text);
+    padding-top:30px;
+  }
+  .page-body {margin:0; min-width:0; overflow-wrap:anywhere; font-size:clamp(1.05rem,1.4vw,1.2rem); line-height:1.72}
+  nav {display:grid; background:var(--surface-muted); padding:20px; border-radius:var(--radius)}
+  h2 {font-size:1.35rem; margin:0 12px 12px}
+  a {color:var(--text); font-weight:600; text-decoration:none; padding:10px 12px; border-radius:6px}
+  a:hover, a[aria-current] {color:var(--brand-primary-hover); background:#fff}
+  @media(min-width:900px) {
+    .information {grid-template-columns:minmax(0, 820px) minmax(260px, 320px); justify-content:space-between}
+    nav {position:sticky; top:calc(var(--header-h) + 24px)}
+  }
+</style>

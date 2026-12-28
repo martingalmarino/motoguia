@@ -3,17 +3,17 @@
    El hero (.model-hero), las migas y sus controles se dejan como están en la hoja global. */
 
 .model-page {
-  --fx-p: #0062b1;
-  --fx-ph: #004c8c;
-  --fx-acc: #ffb400;
-  --fx-tint: #e8f1fc;
+  --fx-p: var(--brand-primary);
+  --fx-ph: var(--brand-primary-hover);
+  --fx-acc: var(--brand-navy);
+  --fx-tint: var(--brand-tint);
   --fx-gray: #f4f6f9;
 }
 
 /* Pills solo en el cuerpo. :where deja la especificidad en (0,1,0):
    pisa .btn / .toggle-more y no el radio de .moto-card__actions .btn. */
 .model-page :where(.model-body .btn, .model-body .compare-toggle, .model-body .toggle-more) {
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
 }
 
 .model-page .anchor-nav {
@@ -27,7 +27,7 @@
 
 .model-page .anchor-nav a {
   border: 1px solid #c9d6e6;
-  border-radius: 999px;
+  border-radius: var(--radius-sm);
   padding: 6px 14px;
   color: var(--brand-navy);
   font-weight: 600;
@@ -138,4 +138,63 @@
 .model-page :where(.anchor-nav, .model-body) :focus-visible {
   outline: 3px solid var(--fx-p);
   outline-offset: 2px;
+}
+
+.model-gallery__stage { position:relative; }
+.photo-open { position:absolute; inset:0; cursor:zoom-in; }
+.photo-open span {
+  position:absolute;
+  bottom:12px;
+  right:12px;
+  display:flex;
+  align-items:center;
+  gap:5px;
+  padding:7px 12px;
+  font-size:.875rem;
+  font-weight:650;
+  color:var(--text);
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+}
+.photo-open:hover span {color:var(--brand-primary); border-color:currentColor}
+.photo-open:focus-visible {outline-offset:-4px}
+html:has(.model-photo[open]) { overflow:hidden; }
+.model-photo {
+  margin:auto;
+  width:min(96vw,1200px);
+  max-height:95dvh;
+  border:0;
+  padding:0;
+  border-radius:var(--radius);
+  color:var(--text);
+}
+.model-photo::backdrop {background:#081020d9}
+.model-photo header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  padding:12px 16px;
+}
+.photo-viewport {overflow:auto; max-height:70dvh; overscroll-behavior:contain}
+.photo-viewport button {display:block; width:100%; border:0; background:white; padding:0; cursor:zoom-in}
+.photo-viewport button:focus-visible {outline-offset:-4px}
+.photo-viewport img {display:block; width:100%; height:auto; max-height:70dvh; object-fit:contain}
+.photo-viewport button[aria-pressed="true"] {width:200%; cursor:zoom-out}
+.photo-viewport button[aria-pressed="true"] img {max-height:none}
+.model-photo p {padding:10px 16px; color:var(--text-secondary); font-size:.84rem}
+.model-page .key-facts {background:var(--surface-muted); border-radius:var(--radius); padding:16px 20px}
+.model-page .key-facts dd {font-size:1.125rem; font-weight:750}
+.model-page .anchor-nav a[aria-current] {color:white; background:var(--brand-primary); border-color:var(--brand-primary)}
+.model-page .anchor-nav ul {mask-image:none}
+.model-page .model-section, .model-page .version-card {scroll-margin-top:74px}
+.model-page .model-body {margin-top:0}
+@media (min-width:1024px) and (min-height:680px) {
+  .model-gallery {position:sticky; top:calc(var(--header-h) + 18px)}
+}
+@media (max-width:767px) {
+  .model-page .anchor-nav a {min-height:42px; padding:6px 12px}
+  .model-page .anchor-nav ul {padding-block:6px}
+  .photo-open span {bottom:6px; right:6px; padding:5px 8px}
 }

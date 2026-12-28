@@ -95,10 +95,8 @@ document.addEventListener('click', (event) => {
 
 function renderCount(ids: string[]) {
   const count = ids.length;
-  document.querySelectorAll<HTMLElement>('[data-compare-link]').forEach((link) => {
-    link.hidden = count === 0;
-  });
   document.querySelectorAll<HTMLElement>('[data-compare-count]').forEach((node) => {
+    node.hidden = count === 0;
     node.textContent = String(count);
     node.setAttribute('aria-label', `${count} ${count === 1 ? 'modelo elegido' : 'modelos elegidos'}`);
   });
@@ -118,7 +116,7 @@ document.querySelectorAll<HTMLFormElement>('[data-model-search]').forEach((form)
     searchDialog?.open && searchDialog.close();
     if (location.pathname === '/motos/') {
       if (q) location.hash = `q=${encodeURIComponent(q)}`;
-      else history.replaceState(null, '', '/motos/');
+      else history.replaceState(history.state, '', location.pathname + location.search);
       window.dispatchEvent(new HashChangeEvent('hashchange'));
       document.getElementById('resultados')?.scrollIntoView({ block: 'start' });
       return;

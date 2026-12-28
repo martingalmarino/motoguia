@@ -102,9 +102,9 @@ Si el valor móvil no cambiara durante los 60 meses (un escenario hipotético po
 
 Las tres primeras motos del plan ya están entre las más vendidas de Argentina según el ranking ACARA/SIOMAA de septiembre 2026 (la Biz 110 se sumó recién en septiembre y no tiene datos públicos en ese informe):
 
-- **[Honda Wave 110S](/motos/honda-wave-110s/)**: puesto 1 con **8.718 unidades** patentadas en septiembre, la moto más vendida del mes
-- **[Honda GLH 150](/motos/honda-glh-150/)**: puesto 9 con **1.530 unidades**
-- **[Honda XR150L](/motos/honda-xr150l/)**: puesto 15 con **1.198 unidades**
+- **[Honda Wave 110S](/motos/honda/honda-wave-110s/)**: puesto 1 con **8.718 unidades** patentadas en septiembre, la moto más vendida del mes
+- **[Honda GLH 150](/motos/honda/honda-glh-150/)**: puesto 9 con **1.530 unidades**
+- **[Honda XR150L](/motos/honda/honda-xr150l/)**: puesto 15 con **1.198 unidades**
 
 Podés consultar el ranking completo en nuestra [página de motos más vendidas](/motos-mas-vendidas/).
 

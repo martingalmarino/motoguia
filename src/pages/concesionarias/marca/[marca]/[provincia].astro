@@ -1,4 +1,5 @@
 ---
+import Buscador from '../../../../components/concesionarias/Buscador.astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import PageHeader from '../../../../components/editorial/PageHeader.astro';
 import Directorio from '../../../../components/concesionarias/Directorio.astro';
@@ -34,6 +35,11 @@ const crumbs = [
 >
   <div class="wrap">
     <PageHeader crumbs={crumbs} title={pagina.h1} lede={pagina.lede} />
+    <Buscador />
+    <div class="cnc-lista">
+      <h2 class="visually-hidden">Locales</h2>
+      <ListaLocales locales={pagina.locales} heading="h3" />
+    </div>
     {
       pagina.relacionadas.length > 0 && (
         <Directorio id="concesionarias-relacionadas" titulo="También podés ver" items={pagina.relacionadas} />
@@ -48,10 +54,6 @@ const crumbs = [
         />
       )
     }
-    <div class="cnc-lista">
-      <h2 class="visually-hidden">Locales</h2>
-      <ListaLocales locales={pagina.locales} heading="h3" />
-    </div>
     <FuenteNota fuentes={pagina.fuentes} />
   </div>
 </BaseLayout>
