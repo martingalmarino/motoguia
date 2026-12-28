@@ -75,7 +75,11 @@ function render() {
         ? 'Ya elegiste 3 motos. Quitá una para sumar otra.'
         : `Elegiste ${models.length} de ${MAX_COMPARE} motos.`;
   }
+  const full = models.length >= MAX_COMPARE;
+  const submit = form?.querySelector<HTMLButtonElement>('button[type="submit"]');
+  if (submit) submit.disabled = full;
   if (select) {
+    select.disabled = full;
     Array.from(select.options).forEach((option) => {
       if (option.value) option.disabled = ids.includes(option.value);
     });
@@ -112,7 +116,7 @@ function render() {
 
   table.innerHTML = `<caption class="visually-hidden">Comparación de ${models.map((m) => escapeHtml(m.name)).join(', ')}</caption>
     <thead><tr><th scope="col" class="sticky-col">Característica</th>${models.map(headCell).join('')}</tr></thead>
-    <tbody>${body}</tbody>`;
+    <tbody>${body || `<tr><td colspan="${models.length + 1}" style="grid-column: 1 / -1">No hay diferencias en los datos publicados. Desmarcá «Mostrar solo diferencias» para ver la tabla completa.</td></tr>`}</tbody>`;
 }
 
 form?.addEventListener('submit', (event) => {

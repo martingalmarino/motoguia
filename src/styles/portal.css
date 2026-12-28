@@ -818,6 +818,7 @@ h3,
 .tool-tiles .tool-tile { box-shadow: none; grid-template-rows: auto auto 1fr auto; }
 .comparator-picker__row, .comparator-picker select { min-width: 0; }
 .comparator-picker { grid-template-columns: minmax(0,1fr); }
+.comparator-picker :is(select,button):disabled { opacity: .62; cursor: not-allowed; }
 .compare-table thead th { background: var(--studio); }
 .compare-head { text-align: center; justify-items: center; }
 .compare-head img { height: auto; mix-blend-mode: multiply; border: none; }

@@ -261,7 +261,7 @@ function updatePreview(state: State) {
 
 function commit(state: State) {
   const hash = hashFromState(state);
-  history.replaceState(null, '', hash ? `#${hash}` : location.pathname);
+  history.replaceState(history.state, '', `${location.pathname}${location.search}${hash ? `#${hash}` : ''}`);
   writeForm(state);
   render(state);
 }
@@ -281,6 +281,8 @@ function focusables(): HTMLElement[] {
 
 function openDrawer() {
   if (!panel || !dialog) return;
+  window.clearTimeout(debounce);
+  commit(readForm());
   lastTrigger = document.activeElement as HTMLElement | null;
   panel.classList.add('is-open');
   dialog.setAttribute('role', 'dialog');
@@ -293,6 +295,7 @@ function openDrawer() {
 
 function closeDrawer(discard: boolean) {
   if (!panel || !dialog || !isOpen()) return;
+  window.clearTimeout(debounce);
   panel.classList.remove('is-open');
   dialog.removeAttribute('role');
   dialog.removeAttribute('aria-modal');
@@ -308,16 +311,25 @@ function closeDrawer(discard: boolean) {
 
 openButton?.addEventListener('click', openDrawer);
 document.querySelector('[data-filters-close]')?.addEventListener('click', () => closeDrawer(true));
-document.querySelector('[data-filters-apply]')?.addEventListener('click', () => {
+function applyDrawer() {
+  window.clearTimeout(debounce);
+  const price = form?.querySelector<HTMLInputElement>('[name=precio]');
+  if (price && !price.reportValidity()) return;
   commit(readForm());
   closeDrawer(false);
   document.getElementById('resultados')?.scrollIntoView({ block: 'start' });
-});
+}
+document.querySelector('[data-filters-apply]')?.addEventListener('click', applyDrawer);
 panel?.addEventListener('click', (event) => {
   if (event.target === panel) closeDrawer(true);
 });
 document.addEventListener('keydown', (event) => {
   if (!isOpen()) return;
+  if (event.key === 'Enter' && !event.isComposing && event.target instanceof HTMLInputElement && event.target.name === 'precio') {
+    event.preventDefault();
+    applyDrawer();
+    return;
+  }
   if (event.key === 'Escape') {
     event.preventDefault();
     closeDrawer(true);
@@ -450,12 +462,15 @@ window.addEventListener('hashchange', () => {
 
 /* ---------- Init ---------- */
 
-const searchQ = new URLSearchParams(location.search).get('q');
+const params = new URLSearchParams(location.search);
+const searchQ = params.get('q');
 if (searchQ !== null) {
   const state = stateFromHash();
   if (!state.q) state.q = searchQ;
   const hash = hashFromState(state);
-  history.replaceState(null, '', `${location.pathname}${hash ? `#${hash}` : ''}`);
+  params.delete('q');
+  const query = params.toString();
+  history.replaceState(history.state, '', `${location.pathname}${query ? `?${query}` : ''}${hash ? `#${hash}` : ''}`);
 }
 
 const initial = stateFromHash();

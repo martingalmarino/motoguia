@@ -116,7 +116,7 @@ document.querySelectorAll<HTMLFormElement>('[data-model-search]').forEach((form)
     searchDialog?.open && searchDialog.close();
     if (location.pathname === '/motos/') {
       if (q) location.hash = `q=${encodeURIComponent(q)}`;
-      else history.replaceState(null, '', '/motos/');
+      else history.replaceState(history.state, '', location.pathname + location.search);
       window.dispatchEvent(new HashChangeEvent('hashchange'));
       document.getElementById('resultados')?.scrollIntoView({ block: 'start' });
       return;
