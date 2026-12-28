@@ -826,7 +826,7 @@ h3,
 .compare-head a:hover { color: var(--brand-primary); }
 .compare-head .compare-remove { justify-self: center; }
 .compare-table td { overflow-wrap: anywhere; font-variant-numeric: tabular-nums; }
-.compare-table tbody tr.price-row td { font-weight: 750; font-size: 1.15rem; color: var(--brand-primary-hover); }
+.compare-table tbody tr.compare-price-row td { font-weight: 750; font-size: 1.15rem; color: var(--brand-primary-hover); }
 .compare-table .note { font-weight: 450; }
 @media (max-width: 760px) {
   .compare-table { border-spacing: 0; }
@@ -844,7 +844,7 @@ h3,
   .compare-table .compare-diff { display: inline-block; margin: 0 0 0 8px; }
   .compare-table :is(td,th) { padding: 10px 6px; font-size: .86rem; }
   .compare-table td + td { border-left: 1px solid var(--border); }
-  .compare-table tbody tr.price-row td { font-size: clamp(.78rem, 3.7vw, .94rem); padding-inline: 3px; font-variant-numeric: normal; }
+  .compare-table tbody tr.compare-price-row td { font-size: clamp(.78rem, 3.7vw, .94rem); padding-inline: 3px; font-variant-numeric: normal; }
   .compare-head { height: 100%; grid-template-rows: auto 1fr auto; }
   .compare-head a { font-size: .94rem; overflow-wrap: anywhere; }
   .compare-head .compare-remove { font-size: .8rem; padding-inline: 4px; gap: 2px; }

@@ -110,7 +110,7 @@ function render() {
         })
         .join('');
       const mark = differs ? '<span class="compare-diff">Difiere</span>' : '';
-      return `<tr class="${differs ? 'is-diff' : ''} ${key === 'price' ? 'price-row' : ''}"><th scope="row" class="sticky-col">${escapeHtml(label)}${mark}</th>${cells}</tr>`;
+      return `<tr class="${differs ? 'is-diff' : ''} ${key === 'price' ? 'compare-price-row' : ''}"><th scope="row" class="sticky-col">${escapeHtml(label)}${mark}</th>${cells}</tr>`;
     })
     .join('');
 
