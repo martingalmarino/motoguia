@@ -49,7 +49,7 @@ indexable: true
 El Cuadro 11 del informe oficial ordena los siniestros de robo total por marca y modelo, sin distinguir versiones. Este es el listado completo de las motos:
 
 | Posición | Marca | Modelo |
-|---:|---|---|
+|---|---|---|
 | 1 | Honda | Wave |
 | 2 | Bajaj | Rouser |
 | 3 | Honda | XR |
@@ -83,7 +83,7 @@ Las [motos Honda](/marcas/honda/) ocupan seis de los 20 puestos y cinco de los d
 
 En 2025, los robos totales de motos bajaron un **23,9%** respecto de 2024, cuando se habían informado 44.946. Aun así, la cantidad fue un **54,9% mayor** que en 2021. Las motos representaron el **42,0%** de los 81.496 robos totales de vehículos registrados por las aseguradoras en 2025, detrás de los autos (43.031).
 
-| Año | Robos totales de motos | Frecuencia de robo total |
+| Año | Motos robadas | Frecuencia |
 |---|---:|---:|
 | 2021 | 22.075 | 2,84% |
 | 2022 | 33.803 | 3,65% |
@@ -91,7 +91,7 @@ En 2025, los robos totales de motos bajaron un **23,9%** respecto de 2024, cuand
 | 2024 | 44.946 | 4,56% |
 | 2025 | 34.196 | 3,78% |
 
-*Fuente: Superintendencia de Seguros de la Nación, Siniestros de Casco del Ramo Automotores – Año 2025, Cuadros 7 y 8.*
+*Fuente: Superintendencia de Seguros de la Nación, Siniestros de Casco del Ramo Automotores – Año 2025, Cuadros 7 y 8. La columna de motos robadas indica robos totales.*
 
 La frecuencia siniestral de robo total relaciona la cantidad de siniestros con los vehículos asegurados durante el período. En 2025, la de las motos (3,78%) fue muy superior a la de los autos (0,57%) y al promedio de todos los vehículos (0,82%).
 
