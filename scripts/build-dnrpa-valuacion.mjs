@@ -1,18 +1,22 @@
 /**
- * Regenera el JSON de valuaciones de motovehículos a partir de un CSV
- * con columnas: marca, modelo/versión, tipo, año, valuación.
+ * Regenera el JSON de valuaciones de motovehículos a partir de la tabla
+ * oficial DNRPA (PDF) o de un CSV con columnas:
+ * marca, modelo/versión, tipo, año, valuación.
  *
  * Uso:
- *   node scripts/build-dnrpa-valuacion.mjs <archivo.csv> [directorio-salida]
+ *   node scripts/build-dnrpa-valuacion.mjs <archivo.pdf|archivo.csv> [directorio-salida]
  *
- * El directorio de salida por defecto es public/data/valuacion-dnrpa.
+ * El PDF se lee con `pdftotext -tsv` (poppler-utils). El directorio de
+ * salida por defecto es public/data/valuacion-dnrpa.
  * Solo se conservan motovehículos. Los duplicados tipográficos
  * (por ejemplo WAVE 110S y WAVE 110 S) se unifican si no contradicen
  * la valuación. Un año ausente se completa con +8% sobre el año
  * inmediato anterior únicamente cuando el hueco es de un solo año
  * entre dos años publicados; si no, ese año no se muestra.
  */
-import { mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -32,6 +36,32 @@ const TIPO_LABEL = {
   Q: 'cuatriciclo',
   T: 'triciclo',
   X: 'sin especificación',
+};
+
+const TIPOS_PDF = [
+  'MOTOCICLETA',
+  'SCOOTER',
+  'CICLOMOTOR',
+  'CUATRICICLO',
+  'TRICICLO',
+  'MOTOVEHICULO',
+  'SIN ESPECIFICACION',
+  'CUATRIC.C/DISP.ENG.',
+  'MOTOCROSS',
+];
+
+const TIPO_CSV = {
+  MOTOCICLETA: 'MOTOCICLETA',
+  SCOOTER: 'SCOOTER',
+  CICLOMOTOR: 'CICLOMOTOR',
+  CUATRICICLO: 'CUATRICICLO',
+  TRICICLO: 'TRICICLO',
+  MOTOVEHICULO: 'MOTOCICLETA',
+  'SIN ESPECIFICACION': 'SIN ESPECIFICACION',
+  'CUATRIC.C/DISP.ENG.': 'CUATRICICLO',
+  'MOTONETA / SCOOTER': 'SCOOTER',
+  'TRICICLO DE CARGA': 'TRICICLO',
+  MOTOCROSS: 'MOTOCICLETA',
 };
 
 export function parseCsv(text) {
@@ -289,15 +319,259 @@ export function writeValuacion(built, outDir) {
   }
 }
 
+function csvEscape(value) {
+  const text = String(value);
+  return /[",\n]/.test(text) ? `"${text.replace(/"/g, '""')}"` : text;
+}
+
+function parseTsv(text) {
+  const lines = text.split(/\r?\n/).filter((line) => line.length > 0);
+  const header = lines[0]?.split('\t') ?? [];
+  const index = Object.fromEntries(header.map((name, i) => [name, i]));
+  return lines.slice(1).map((line) => {
+    const cells = line.split('\t');
+    return {
+      level: cells[index.level],
+      page: Number(cells[index.page_num]),
+      left: Number(cells[index.left]),
+      top: Number(cells[index.top]),
+      width: Number(cells[index.width]),
+      text: cells[index.text] ?? '',
+    };
+  }).filter((word) => word.level === '5' && word.text);
+}
+
+function groupLines(words, tolerance = 1.2) {
+  const ordered = [...words].sort((a, b) => a.top - b.top || a.left - b.left);
+  const lines = [];
+  for (const word of ordered) {
+    const current = lines[lines.length - 1];
+    if (!current || Math.abs(word.top - current.top) > tolerance) {
+      lines.push({ top: word.top, words: [word] });
+    } else {
+      current.words.push(word);
+    }
+  }
+  for (const line of lines) line.words.sort((a, b) => a.left - b.left);
+  return lines;
+}
+
+function headerColumns(line) {
+  const words = line.words;
+  const texts = words.map((word) => word.text);
+  if (!texts.includes('I/N') || !texts.includes('0Km')) return null;
+  const desc = words.filter((word) => word.text === 'Desc.');
+  if (desc.length < 3) throw new Error('El encabezado del PDF no tiene las columnas Desc. marca/modelo/tipo.');
+  const years = words
+    .filter((word) => word.text === '0Km' || /^\d{4}$/.test(word.text))
+    .map((word) => ({
+      key: word.text === '0Km' ? '0km' : word.text,
+      left: word.left,
+      center: word.left + word.width / 2,
+    }));
+  if (years.length < 2) throw new Error('El encabezado del PDF no tiene columnas de año.');
+  return {
+    marcaLeft: desc[0].left,
+    modeloLeft: desc[1].left,
+    tipoLeft: desc[2].left,
+    years,
+  };
+}
+
+function splitTipoToken(token) {
+  const upper = token.toUpperCase();
+  for (const tipo of TIPOS_PDF) {
+    if (tipo === 'SIN ESPECIFICACION') continue;
+    if (upper === tipo) return { model: '', tipo };
+    if (upper.endsWith(tipo) && upper.length > tipo.length) {
+      return { model: token.slice(0, token.length - tipo.length), tipo };
+    }
+  }
+  return null;
+}
+
+function readTipo(words, start) {
+  if (start >= words.length) return null;
+  const a = words[start].text.toUpperCase();
+  const b = words[start + 1]?.text.toUpperCase();
+  const c = words[start + 2]?.text.toUpperCase();
+  if (a === 'MOTONETA' && b === '/' && c === 'SCOOTER') {
+    return { tipo: 'MOTONETA / SCOOTER', next: start + 3, modelTail: '' };
+  }
+  if (a === 'TRICICLO' && b === 'DE' && c === 'CARGA') {
+    return { tipo: 'TRICICLO DE CARGA', next: start + 3, modelTail: '' };
+  }
+  if (a === 'SIN' && b === 'ESPECIFICACION') {
+    return { tipo: 'SIN ESPECIFICACION', next: start + 2, modelTail: '' };
+  }
+  const split = splitTipoToken(words[start].text);
+  if (!split) return null;
+  return { tipo: split.tipo, next: start + 1, modelTail: split.model };
+}
+
+function findTipo(words) {
+  let found = null;
+  for (let i = 0; i < words.length; i += 1) {
+    const tipoInfo = readTipo(words, i);
+    if (!tipoInfo) continue;
+    if (
+      tipoInfo.tipo === 'SCOOTER'
+      && i >= 2
+      && words[i - 2].text.toUpperCase() === 'MOTONETA'
+      && words[i - 1].text === '/'
+    ) {
+      found = { tipo: 'MOTONETA / SCOOTER', next: i + 1, modelTail: '', at: i - 2 };
+      continue;
+    }
+    found = { ...tipoInfo, at: i };
+  }
+  return found;
+}
+
+function assignYear(valueWord, years) {
+  const center = valueWord.left + valueWord.width / 2;
+  let best = null;
+  let bestDist = Infinity;
+  for (const year of years) {
+    const dist = Math.abs(center - year.center);
+    if (dist < bestDist) {
+      best = year;
+      bestDist = dist;
+    }
+  }
+  if (!best || bestDist > 14) return null;
+  return best.key;
+}
+
+/**
+ * @param {string} tsvText
+ * @returns {{ csv: string, stats: Record<string, number>, issues: string[] }}
+ */
+export function pdfTsvToCsv(tsvText) {
+  const words = parseTsv(tsvText);
+  const pages = new Map();
+  for (const word of words) {
+    if (!pages.has(word.page)) pages.set(word.page, []);
+    pages.get(word.page).push(word);
+  }
+  const stats = {
+    paginas: pages.size,
+    filas: 0,
+    motos: 0,
+    omitidasTipo: 0,
+    sinValores: 0,
+    sinTipo: 0,
+    valorSinColumna: 0,
+  };
+  const issues = [];
+  const csvRows = ['marca,modelo/versión,tipo,año,valuación'];
+
+  for (const page of [...pages.keys()].sort((a, b) => a - b)) {
+    const lines = groupLines(pages.get(page));
+    let columns = null;
+    for (const line of lines) {
+      const header = headerColumns(line);
+      if (header) {
+        columns = header;
+        continue;
+      }
+      const texts = line.words.map((word) => word.text);
+      if (!columns || (texts[0] !== 'I' && texts[0] !== 'N')) continue;
+      stats.filas += 1;
+      const payload = line.words.filter((word) => word.left >= columns.marcaLeft - 2);
+      const brandWords = payload.filter((word) => word.left < columns.modeloLeft - 2);
+      const rest = payload.filter((word) => word.left >= columns.modeloLeft - 2);
+      const marca = brandWords.map((word) => word.text).join(' ').trim();
+      const tipoInfo = findTipo(rest);
+      const vehicle = line.words.find((word) => word.left >= 46 && word.left <= 54)?.text ?? '';
+      if (!tipoInfo) {
+        stats.sinTipo += 1;
+        if (vehicle === 'M') issues.push(`p${page}: fila M sin tipo (${marca} ${rest.map((word) => word.text).join(' ')})`);
+        continue;
+      }
+      const tipoCsv = TIPO_CSV[tipoInfo.tipo];
+      const keep = tipoInfo.tipo !== 'SIN ESPECIFICACION' || vehicle === 'M';
+      if (!tipoCsv || !keep) {
+        stats.omitidasTipo += 1;
+        continue;
+      }
+      const modelWords = rest.slice(0, tipoInfo.at).map((word) => word.text);
+      if (tipoInfo.modelTail) modelWords.push(tipoInfo.modelTail);
+      const yearFloor = columns.years[0].left - 20;
+      const values = [];
+      for (const word of rest.slice(tipoInfo.next)) {
+        const inYearBand = word.left >= yearFloor;
+        if (/^\d+$/.test(word.text) && inYearBand) {
+          const year = assignYear(word, columns.years);
+          if (!year) {
+            stats.valorSinColumna += 1;
+            issues.push(`p${page}: valor ${word.text} sin columna (${marca} ${modelWords.join(' ')})`);
+            continue;
+          }
+          values.push([year, word.text]);
+          continue;
+        }
+        if (values.length === 0) modelWords.push(word.text);
+      }
+      const modelo = modelWords.join(' ').trim();
+      if (!marca || !modelo) {
+        stats.sinTipo += 1;
+        issues.push(`p${page}: marca o modelo vacío (${texts.join(' ')})`);
+        continue;
+      }
+      if (values.length === 0) {
+        stats.sinValores += 1;
+        continue;
+      }
+      stats.motos += 1;
+      for (const [year, amount] of values) {
+        csvRows.push([marca, modelo, tipoCsv, year, amount].map(csvEscape).join(','));
+      }
+    }
+    if (!columns) issues.push(`p${page}: sin encabezado`);
+  }
+
+  return { csv: `${csvRows.join('\n')}\n`, stats, issues };
+}
+
+export function pdfToCsv(pdfPath) {
+  const dir = mkdtempSync(join(tmpdir(), 'dnrpa-valuacion-'));
+  const tsvPath = join(dir, 'tabla.tsv');
+  try {
+    execFileSync('pdftotext', ['-tsv', pdfPath, tsvPath], { stdio: ['ignore', 'pipe', 'pipe'] });
+    return pdfTsvToCsv(readFileSync(tsvPath, 'utf8'));
+  } catch (error) {
+    const detail = error instanceof Error ? error.message : String(error);
+    throw new Error(`No se pudo leer el PDF con pdftotext. Instalá poppler-utils. ${detail}`);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
 function main() {
-  const csvPath = process.argv[2];
-  if (!csvPath) {
-    console.error('Uso: node scripts/build-dnrpa-valuacion.mjs <archivo.csv> [directorio-salida]');
+  const inputPath = process.argv[2];
+  if (!inputPath) {
+    console.error('Uso: node scripts/build-dnrpa-valuacion.mjs <archivo.pdf|archivo.csv> [directorio-salida]');
     process.exit(1);
   }
   const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
   const outDir = resolve(process.argv[3] ?? join(root, 'public/data/valuacion-dnrpa'));
-  const built = buildValuacion(readFileSync(resolve(csvPath), 'utf8'));
+  const resolved = resolve(inputPath);
+  let csvText;
+  if (resolved.toLowerCase().endsWith('.pdf')) {
+    const parsed = pdfToCsv(resolved);
+    csvText = parsed.csv;
+    console.log(
+      `PDF: ${parsed.stats.paginas} páginas. Filas: ${parsed.stats.filas}. Motovehículos con valuación: ${parsed.stats.motos}. Sin valores: ${parsed.stats.sinValores}. Sin tipo: ${parsed.stats.sinTipo}. Valores sin columna: ${parsed.stats.valorSinColumna}.`,
+    );
+    if (parsed.issues.length > 0) {
+      console.log(`Avisos de parseo: ${parsed.issues.length}`);
+      for (const issue of parsed.issues.slice(0, 30)) console.log(`- ${issue}`);
+    }
+  } else {
+    csvText = readFileSync(resolved, 'utf8');
+  }
+  const built = buildValuacion(csvText);
   writeValuacion(built, outDir);
   console.log(
     `Marcas: ${built.index.marcas.length}. Modelos: ${built.stats.modelos}. Años estimados (+8%): ${built.stats.aniosInferidos}. Años en conflicto omitidos: ${built.stats.conflictos}. Filas de otro tipo omitidas: ${built.stats.omitidasTipo}.`,
