@@ -18,7 +18,14 @@ brandOriginCountry: IN
 manufacturingCountry: null
 assemblyCountry: null
 importer: Gilera Motors
-price: null
+price:
+  minARS: 4100000
+  maxARS: 4100000
+  priceType: promotional
+  includesRegistration: false
+  observedAt: 2027-01-01
+  sourceIds:
+    - hero-xpulse-200-advance
 engine:
   displacementCc: 199.6
   powerKw: 13.312527
@@ -62,10 +69,10 @@ editorial:
     - "ABS en la rueda delantera"
     - "Rueda delantera 90/90-21 y tanque de 13 litros"
   limitations:
-    - "La página publica un precio promocional sin fecha, y no figura como precio de lista"
+    - "El precio es promocional, sin fecha de vigencia, y no incluye patentamiento ni seguro"
     - "La tabla no informa alimentación ni altura del asiento"
     - "El informe no distingue esta versión de la Xpulse 200 4V"
-  ownershipNotes: "La garantía publicada es de 4 años o 40.000 km. Pedí el precio por escrito: la página lo llama promocional y no indica la vigencia."
+  ownershipNotes: "La garantía publicada es de 4 años o 40.000 km. El precio promocional no incluye patentamiento ni seguro, y la página no indica hasta cuándo vale."
 images:
   - path: /images/motos/hero-xpulse-200-advance.webp
     alt: Hero Xpulse 200 Advance negra y azul, foto de catálogo de Hero Argentina
@@ -88,15 +95,15 @@ accessoryCategoryIds:
   - security
 rankingReportNames: []
 publishedAt: 2026-11-07
-reviewedAt: 2026-11-07
+reviewedAt: 2027-01-01
 seoTitle: "Hero Xpulse 200 Advance: ficha técnica"
-seoDescription: "Hero Xpulse 200 Advance: doble propósito de 199,6 cc y 18,1 hp, motor OHC y ABS delantero. Ficha oficial de Hero Argentina, sin precio con fecha."
+seoDescription: "Hero Xpulse 200 Advance: doble propósito de 199,6 cc y 18,1 hp, motor OHC y ABS delantero. Precio promocional oficial, sin patentamiento ni seguro."
 licenceHint: "199,6 cc, clase A 1.3 según ANSV."
 warranty: "4 años o 40.000 km."
 dataNotes:
   - "La tabla indica motor 4 tiempos OHC y no dice la cantidad de válvulas. La sección de características habla de un motor de 2 válvulas refrigerado por aceite."
   - "El ABS está descripto para la rueda delantera. La tabla de frenos no lo repite."
-  - "La página muestra “Precio PROMOCIONAL: $3.900.000” sin fecha y aclara que no incluye patentamiento ni seguro. Ese monto no figura como precio de lista."
+  - "El 1 de enero de 2027 la página muestra “Precio PROMOCIONAL: $4.100.000” y aclara que no incluye patentamiento ni seguro. No publica una fecha de vigencia. El 25 de noviembre de 2026 el mismo rótulo decía $3.900.000."
   - "El comunicado de ensamble local nombra la XPulse 200 4V FI, no la Advance. El informe dice HERO XPULSE 200 y ese nombre no corresponde a este modelo."
 ---
 
@@ -106,4 +113,4 @@ Frena con discos hidráulicos de 276 mm adelante y 220 mm atrás. La página ind
 
 Mide 2.222 mm de largo, 850 mm de ancho y 1.410 mm entre ejes. Pesa 156 kg sin carga y el tanque es de 13 litros. La tabla no publica la altura del asiento. La garantía publicada es de 4 años o 40.000 km.
 
-La página muestra un precio promocional de $3.900.000 sin fecha de vigencia. No figura acá como precio de lista. La versión con precio 2026 es la [Xpulse 200 4V](/motos/hero/hero-xpulse-200-4v/).
+El precio promocional publicado es de $4.100.000. No incluye patentamiento ni seguro, y la página no indica hasta cuándo vale. La versión con precio 2026 es la [Xpulse 200 4V](/motos/hero/hero-xpulse-200-4v/).

@@ -40,9 +40,9 @@ chassis:
   tireFront: null
   tireRear: null
 dimensions:
-  lengthMm: null
-  widthMm: null
-  heightMm: null
+  lengthMm: 1900
+  widthMm: 660
+  heightMm: 1068
   wheelbaseMm: null
   seatHeightMm: null
   weightKg: 99
@@ -87,17 +87,19 @@ accessoryCategoryIds:
 rankingReportNames:
   - CORVEN MIRAGE 110
 publishedAt: 2026-09-18
-reviewedAt: 2026-10-14
+reviewedAt: 2027-01-01
 seoTitle: "Corven Mirage 110: ficha técnica y características"
 seoDescription: "Corven Mirage 110 AD: cub semiautomática de 110 cc con caja de 4, disco hidráulico delantero y unos 7,5 hp declarados. Ficha técnica."
 licenceHint: 110 cc, clase A 1.2 según ANSV.
-warranty: null
+warranty: "12 meses o 12.000 km"
 dataNotes:
   - "La ficha de Corven escribe el peso como “en seco/orden de marcha”, sin precisar la base."
+  - "La página de la Mirage 110 AD, leída el 1 de enero de 2027, publica dimensiones aproximadas de 1.900 × 660 × 1.068 mm. Los neumáticos no se cargan: la página dice 2.50-17 y 2.75-17, y el PDF dice 3.00/13 adelante y atrás."
+  - "El PDF de la AD publica garantía de 12 meses o 12.000 km."
 ---
 
 La Corven Mirage 110 es una cub de 110 cc con caja semiautomática de 4 velocidades: los cambios se pasan con el pie, sin embrague a mano. Los datos de esta ficha corresponden a la versión AD.
 
-Adelante lleva un disco de accionamiento hidráulico y atrás un tambor. Corven publica la potencia como aproximada, unos 7,5 hp a 7.000 rpm, y un peso de 99 kg.
+Adelante lleva un disco de accionamiento hidráulico y atrás un tambor. Corven publica la potencia como aproximada, unos 7,5 hp a 7.000 rpm, y un peso de 99 kg. La página da medidas aproximadas de 1.900 mm de largo, 660 mm de ancho y 1.068 mm de alto. La garantía publicada es de 12 meses o 12.000 km.
 
 Dentro de la marca se ubica junto a la Energy 110. La Mirage declara embrague semiautomático y algo más de potencia (7,5 hp aproximados contra 6,7 hp); la Energy, en cambio, publica un tanque de 4 litros, un dato que en la Mirage no figura.

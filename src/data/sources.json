@@ -1789,10 +1789,11 @@
       "url": "https://heromotos.com.ar/urbanas/hunk-150-dd/",
       "publisher": "Hero Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-11-07",
+      "accessedAt": "2027-01-01",
       "countryScope": "AR",
       "supports": [
-        "hunk-150-dd"
+        "hunk-150-dd",
+        "precio-hunk-150-dd"
       ]
     },
     {
@@ -1827,10 +1828,11 @@
       "url": "https://heromotos.com.ar/doble-proposito/xpulse-200-advance/",
       "publisher": "Hero Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-11-07",
+      "accessedAt": "2027-01-01",
       "countryScope": "AR",
       "supports": [
-        "xpulse-200-advance"
+        "xpulse-200-advance",
+        "precio-xpulse-200-advance"
       ]
     },
     {
@@ -1985,11 +1987,11 @@
     {
       "id": "benelli-trk-902-xplorer",
       "title": "Benelli TRK 902 Xplorer",
-      "url": "https://www.benelli.com/es-es/products/trk-902-xplorer",
-      "publisher": "Benelli",
+      "url": "https://www.benellimoto.com/ar-es/products/trk-902-xplorer",
+      "publisher": "Benelli Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-12-04",
-      "countryScope": "ES",
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
       "supports": [
         "trk-902-x"
       ]
@@ -1997,11 +1999,11 @@
     {
       "id": "benelli-trk-902-stradale",
       "title": "Benelli TRK 902 Stradale",
-      "url": "https://www.benelli.com/es-es/products/trk-902-stradale",
-      "publisher": "Benelli",
+      "url": "https://www.benellimoto.com/ar-es/products/trk-902-stradale",
+      "publisher": "Benelli Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-12-04",
-      "countryScope": "ES",
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
       "supports": [
         "trk-902-stradale"
       ]
@@ -2048,7 +2050,7 @@
       "url": "https://www.keeway.com/ar-es/products/c-02-pro",
       "publisher": "Keeway Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-12-25",
+      "accessedAt": "2027-01-01",
       "countryScope": "AR",
       "supports": [
         "c-02pro"
@@ -2084,7 +2086,7 @@
       "url": "https://www.morbidelli.com/ar-es/products/morbidelli-nz250",
       "publisher": "Morbidelli Argentina",
       "publishedAt": null,
-      "accessedAt": "2026-12-25",
+      "accessedAt": "2027-01-01",
       "countryScope": "AR",
       "supports": [
         "nz250"
@@ -2679,5 +2681,125 @@
       "supports": [
         "precio-benelli-bkx-300"
       ]
+    },
+    {
+      "id": "varela-ordenanza-10880-25",
+      "title": "Ordenanza fiscal e impositiva 10.880/25",
+      "url": "https://www.varela.gob.ar/autogestiondetasas/archivos/10880.pdf",
+      "publisher": "Municipalidad de Florencio Varela",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["patente-varela-2026"]
+    },
+    {
+      "id": "varela-decreto-2857-25",
+      "title": "Decreto 2857/25, calendario impositivo 2026",
+      "url": "https://www.varela.gob.ar/autogestiondetasas/archivos/decreto2857-25.pdf",
+      "publisher": "Municipalidad de Florencio Varela",
+      "publishedAt": "2025-12-29",
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["calendario-patente-varela-2026"]
+    },
+    {
+      "id": "caba-ley-7020",
+      "title": "Ley impositiva CABA 2027 (Ley 7020), anexo",
+      "url": "https://www.agip.gob.ar/filemanager/source/PL-LEY-LCABA-LCBA-7020-26-ANX.pdf",
+      "publisher": "AGIP / Gobierno de la Ciudad de Buenos Aires",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["patente-caba-2027"]
+    },
+    {
+      "id": "energia-precios-surtidor",
+      "title": "Precios en surtidor",
+      "url": "https://datos.gob.ar/dataset/precios-en-surtidor",
+      "publisher": "Secretaría de Energía / Datos Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["precios-nafta-surtidor"]
+    },
+    {
+      "id": "dnrpa-runa-ciudadano",
+      "title": "RUNA Ciudadano",
+      "url": "https://www.dnrpa.gov.ar/portal_dnrpa/runa/RUNA_Ciudadano.php",
+      "publisher": "DNRPA",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["transferencia-runa-ciudadano"]
+    },
+    {
+      "id": "dnrpa-resolucion-586-anexo2",
+      "title": "Resolución 586/2026, anexo de aranceles de motovehículos",
+      "url": "https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/RESOL-2026-586-anexo2_7866588.pdf",
+      "publisher": "DNRPA",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["aranceles-motovehiculos"]
+    },
+    {
+      "id": "ansv-cenat-202-2026",
+      "title": "Disposición ANSV 202/2026, valor del CENAT",
+      "url": "https://www.boletinoficial.gob.ar/detalleAviso/primera/344130/20260707",
+      "publisher": "Agencia Nacional de Seguridad Vial / Boletín Oficial",
+      "publishedAt": "2026-07-07",
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["cenat-10150"]
+    },
+    {
+      "id": "caba-otorgamiento-licencia",
+      "title": "Otorgamiento de licencia de conducir",
+      "url": "https://buenosaires.gob.ar/tramites/otorgamiento-de-licencia-de-conducir",
+      "publisher": "Gobierno de la Ciudad de Buenos Aires",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["licencia-caba-bui"]
+    },
+    {
+      "id": "caba-ley-tarifaria-6928",
+      "title": "Ley tarifaria CABA 6928, anexo",
+      "url": "https://documentosboletinoficial.buenosaires.gob.ar/publico/PL-LEY-LCABA-LCBA-6928-25-ANX.pdf",
+      "publisher": "Gobierno de la Ciudad de Buenos Aires",
+      "publishedAt": "2025-12-19",
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["licencia-caba-36-uf"]
+    },
+    {
+      "id": "rosario-nueva-licencia",
+      "title": "Nueva licencia de conducir",
+      "url": "https://www.rosario.gob.ar/inicio/nueva-licencia-de-conducir",
+      "publisher": "Municipalidad de Rosario",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["licencia-rosario"]
+    },
+    {
+      "id": "laplata-tarifario-licencias",
+      "title": "Tarifario de licencias de conducir",
+      "url": "https://tramites.laplata.gob.ar/licencias/tarifario.html",
+      "publisher": "Municipalidad de La Plata",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["licencia-la-plata"]
+    },
+    {
+      "id": "mendoza-emision-licencia",
+      "title": "Emisión de licencias de conducir nacional particular",
+      "url": "https://ciudaddemendoza.gob.ar/tramites/emision-de-licencias-de-conducir-nacional-particular/",
+      "publisher": "Municipalidad de la Ciudad de Mendoza",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["licencia-mendoza"]
     }
   ]

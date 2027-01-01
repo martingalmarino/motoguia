@@ -42,7 +42,7 @@ chassis:
 dimensions:
   lengthMm: 2100
   widthMm: 770
-  heightMm: null
+  heightMm: 900
   wheelbaseMm: null
   seatHeightMm: null
   weightKg: 122.5
@@ -91,7 +91,7 @@ accessoryCategoryIds:
 rankingReportNames:
   - MOTOMEL CX 150
 publishedAt: 2026-10-15
-reviewedAt: 2026-10-15
+reviewedAt: 2027-01-01
 seoTitle: "Motomel Skua 150 V6 (CX150): ficha técnica"
 seoDescription: "Motomel Skua 150 V6: on/off de 150 cc y 11,4 hp, con caja de 5, rueda de 21 pulgadas y 122,5 kg vacío. Ficha técnica y garantía en Argentina."
 licenceHint: "150 cc, clase A 1.2 según ANSV."
@@ -99,7 +99,7 @@ warranty: "12 meses o 12.000 km para unidades vendidas desde el 1 de enero de 20
 specVersion: "V6"
 dataNotes:
   - "En el informe de patentamientos figura como MOTOMEL CX 150. Motomel no usa ese código en su web; el vínculo con la Skua 150 surge de concesionarios y de la prensa especializada."
-  - "La web y el PDF de Motomel indican un alto de 90 cm, una medida que no es coherente con una on/off de rueda 21. Queda sin informar hasta que Motomel lo aclare."
+  - "La página de la Skua 150 V6, leída el 1 de enero de 2027, publica alto de 90 cm. Esa cifra queda cargada como 900 mm, tal como la publica Motomel."
   - "Motomel describe el motor como OHV en el texto de la página, pero no informa el sistema de alimentación."
 ---
 
@@ -107,6 +107,6 @@ La Motomel Skua 150 V6 es la versión actual de la on/off de 150 cc de Motomel. 
 
 Declara 11,4 hp a 8.350 rpm, embrague manual y caja de 5 velocidades. Usa rueda delantera de 21 pulgadas y trasera de 18, con horquilla hidráulica y monoamortiguador atrás.
 
-Frena con disco adelante y tambor atrás, sin ABS informado. El peso declarado es de 122,5 kg vacío, es decir, sin combustible ni fluidos, y el tanque es de 11,5 litros.
+Frena con disco adelante y tambor atrás, sin ABS informado. El peso declarado es de 122,5 kg vacío, es decir, sin combustible ni fluidos, y el tanque es de 11,5 litros. Motomel publica 90 cm de alto.
 
 Motomel declara un consumo de 2,1 litros cada 100 km, sin indicar cómo lo midió. Tampoco publica la altura del asiento, así que conviene probarla en el concesionario.

@@ -18,7 +18,14 @@ brandOriginCountry: IN
 manufacturingCountry: null
 assemblyCountry: null
 importer: Gilera Motors
-price: null
+price:
+  minARS: 3500000
+  maxARS: 3500000
+  priceType: promotional
+  includesRegistration: false
+  observedAt: 2027-01-01
+  sourceIds:
+    - hero-hunk-150-dd
 engine:
   displacementCc: 149.2
   powerKw: 11.179581
@@ -62,10 +69,10 @@ editorial:
     - "Discos de 240 mm y 220 mm"
     - "Garantía de 4 años o 40.000 km"
   limitations:
-    - "La página publica un precio promocional sin fecha, y no figura como precio de lista"
+    - "El precio es promocional, sin fecha de vigencia, y no incluye patentamiento ni seguro"
     - "La tabla no menciona ABS ni el tipo de alimentación"
     - "El informe de patentamientos no distingue esta versión de la XTEC"
-  ownershipNotes: "La garantía publicada es de 4 años o 40.000 km. Pedí el precio final por escrito: la página lo llama promocional y no indica la vigencia."
+  ownershipNotes: "La garantía publicada es de 4 años o 40.000 km. El precio promocional no incluye patentamiento ni seguro, y la página no indica hasta cuándo vale."
 images:
   - path: /images/motos/hero-hunk-150-dd.webp
     alt: Hero Hunk 150 DD negra y roja, foto de catálogo de Hero Argentina
@@ -89,14 +96,14 @@ accessoryCategoryIds:
   - security
 rankingReportNames: []
 publishedAt: 2026-11-07
-reviewedAt: 2026-11-07
+reviewedAt: 2027-01-01
 seoTitle: "Hero Hunk 150 DD: ficha técnica de 149,2 cc"
-seoDescription: "Hero Hunk 150 DD: calle de 149,2 cc y 15,2 hp, caja de 5 y discos de 240 y 220 mm. Ficha técnica oficial, sin precio de lista con fecha."
+seoDescription: "Hero Hunk 150 DD: calle de 149,2 cc y 15,2 hp, caja de 5 y discos de 240 y 220 mm. Precio promocional oficial, sin patentamiento ni seguro."
 licenceHint: "149,2 cc, clase A 1.2 según ANSV."
 warranty: "4 años o 40.000 km."
 dataNotes:
   - "La tabla no informa alimentación ni ABS. La luz delantera es halógena."
-  - "La página muestra “Precio PROMOCIONAL: $3.500.000” sin fecha. La página de urbanas dice “Precio desde $3.500.000” y tampoco lo llama Precio 2026. Ese monto no figura como precio de lista."
+  - "El 1 de enero de 2027 la página muestra “Precio PROMOCIONAL: $3.500.000” y aclara que no incluye patentamiento ni seguro. No publica una fecha de vigencia."
   - "El informe nombra HERO HUNK 150. Hero vende al mismo tiempo la Hunk 150 DD y la Hunk 150 XTEC, así que ese nombre del informe no corresponde a una sola de las dos."
   - "La compresión publicada es 10:1, con combustible corriente. El peso es sin carga, 145 kg."
 ---
@@ -107,4 +114,4 @@ Frena con un disco de 240 mm adelante y uno de 220 mm atrás. La ficha no mencio
 
 Mide 2.080 mm de largo y 1.325 mm entre ejes. Pesa 145 kg sin carga y el tanque es de 12,4 litros. La garantía publicada es de 4 años o 40.000 km.
 
-La página muestra un precio promocional de $3.500.000 sin fecha de vigencia. No figura acá como precio de lista.
+El precio promocional publicado es de $3.500.000. No incluye patentamiento ni seguro, y la página no indica hasta cuándo vale.

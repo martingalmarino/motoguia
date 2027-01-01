@@ -24,7 +24,7 @@ engine:
   powerKw: 7.354988
   declaredPowerOriginalUnit: hp
   declaredPowerOriginalValue: 10
-  torqueNm: null
+  torqueNm: 9.51
   cooling: Aire
   fuelSystem: Carburador
   transmission: 4 velocidades, embrague de disco múltiple húmedo, lubricación Suzuki CCI
@@ -66,7 +66,7 @@ editorial:
     - "Suzuki Argentina no publica precio de lista"
     - "No tiene ABS: los dos frenos son a tambor"
     - "El arranque es solo a patada"
-  ownershipNotes: "El torque está publicado en kg-m, no en Nm. Suzuki Argentina no publica precio: pedí la cotización por escrito."
+  ownershipNotes: "Suzuki publica el torque como 0,97 kg-m a 6.500 rpm. Suzuki Argentina no publica precio: pedí la cotización por escrito."
 images:
   - path: /images/motos/suzuki-ax100.webp
     alt: Suzuki AX100 roja, foto de catálogo de Suzuki Argentina
@@ -91,13 +91,13 @@ accessoryCategoryIds:
 rankingReportNames:
   - SUZUKI AX 100
 publishedAt: 2026-11-07
-reviewedAt: 2026-11-07
+reviewedAt: 2027-01-01
 seoTitle: "Suzuki AX100: ficha técnica del motor 2T"
 seoDescription: "Suzuki AX100: calle de 98 cc y 10 hp, motor 2 tiempos, caja de 4 y frenos a tambor. Ficha técnica oficial de Suzuki Argentina, sin precio de lista."
 licenceHint: "98 cc, clase A 1.2 según ANSV."
 warranty: null
 dataNotes:
-  - "La página y el PDF coinciden en cilindrada, potencia, frenos y medidas. Suzuki publica el torque como 0,97 kg-m a 6.500 rpm, y así figura acá."
+  - "La página y el PDF coinciden en cilindrada, potencia, frenos y medidas. Suzuki publica el torque como 0,97 kg-m a 6.500 rpm. En la ficha figura como 9,51 Nm, que es esa cifra pasada a newton metro."
   - "La página dice que el amortiguador trasero es regulable en 5 posiciones. El PDF dice “doble amortiguador regulable” y no aclara las posiciones."
   - "El peso de 86 kg no aclara la base. El tanque es de 12 litros, con 2 litros de reserva."
   - "En el informe de patentamientos figura como SUZUKI AX 100."
