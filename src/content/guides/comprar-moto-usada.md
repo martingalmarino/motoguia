@@ -6,12 +6,14 @@ editor: Redacción MotoGuía AR
 status: published
 indexable: true
 publishedAt: 2026-09-18
-reviewedAt: 2026-11-08
+reviewedAt: 2027-01-01
 sourceIds:
   - dnrpa-transferencia
   - dnrpa-informe-dominio
   - dnrpa-guia-informe-dominio
   - dnrpa-guia-verificacion
+  - dnrpa-runa-ciudadano
+  - dnrpa-resolucion-586-anexo2
   - ley-24449
   - decreto-196-2025
   - ley-24240
@@ -52,7 +54,7 @@ Pedilo cerca de la fecha en que vas a pagar: describe la situación registral de
 
 Las deudas de patente y las multas no salen todas de ese informe. Al presentar la transferencia, el Registro liquida impuestos y multas con el Formulario 13. El impuesto a la radicación lo cobra la provincia, la Ciudad o el municipio, según dónde esté radicada la moto. Un monto único para todo el país: No informado.
 
-En el [anexo de aranceles de motovehículos](https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/anexo_aranceles20260901_motovehiculos.pdf) que enlaza la [página de aranceles de la DNRPA](https://www.dnrpa.gov.ar/portal_dnrpa/aranceles2.php), consultada el 8 de noviembre de 2026, el informe de dominio de una moto —simple, histórico o urgente— está en 3 MRPA. El peso de ese módulo, en las páginas consultadas ese día: No informado.
+En el [anexo de motovehículos de la Resolución 586/2026](https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/RESOL-2026-586-anexo2_7866588.pdf), el informe de dominio de una moto —simple, histórico o urgente— está en 3 MRPA. El anexo no publica el peso de ese módulo.
 
 ## Numeración y verificación física
 
@@ -114,13 +116,16 @@ Si podés manejarla, elegí una calle con poco tránsito, andá despacio y no fr
 
 El precio que te piden por la moto es una línea. El resto también se paga.
 
-El mismo anexo de motovehículos fija la transferencia en el 1% del mayor valor entre la tabla de valuación de la DNRPA y lo declarado en el formulario 08, con un mínimo de 15 MRPA. Ese porcentaje incluye dos certificaciones de firma, el envío del legajo, la cédula, el título y el alta y la baja impositiva si cambia la radicación. Si quien vende es un comerciante habitualista que inscribió la moto a su nombre, y la transferencia se pide dentro de los 90 días, el anexo baja ese arancel un 10%.
+El [anexo de motovehículos de la Resolución 586/2026](https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/RESOL-2026-586-anexo2_7866588.pdf) fija la transferencia en el Registro en el 1% del mayor valor entre la tabla de valuación de la DNRPA y lo declarado en el formulario 08, con un mínimo de 15 MRPA. Ese porcentaje incluye dos certificaciones de firma, el envío del legajo, la cédula, el título y el alta y la baja impositiva si cambia la radicación. Si quien vende es un comerciante habitualista que inscribió la moto a su nombre, y la transferencia se pide dentro de los 90 días, el anexo baja ese arancel un 10%.
+
+A partir del 4 de enero de 2027, una moto usada sin prenda se puede transferir en línea por [RUNA Ciudadano](https://www.dnrpa.gov.ar/portal_dnrpa/runa/RUNA_Ciudadano.php). En ese trámite el arancel es del 0,8% del valor, con un mínimo de 12 MRPA. Hace falta firma digital de quien vende y de quien compra. El trámite en el Registro sigue disponible, con el 1% y el mínimo de 15 MRPA.
 
 La ficha de argentina.gob.ar, consultada el mismo 8 de noviembre de 2026, todavía describe otro esquema: 1,5% si el vehículo es nacional y 2% si es importado, más certificación de firma, título, cédula, formularios y sellos provinciales, y remite al [estimador de costos](https://www2.jus.gov.ar/site/#!/estimador). Los dos textos oficiales no coinciden. El importe que pagás es el que liquida el Registro.
 
-| Concepto | Qué dice la fuente consultada el 8 de noviembre de 2026 | Pesos |
+| Concepto | Qué dice la fuente | Pesos |
 | --- | --- | --- |
-| Transferencia de una moto | 1% del mayor valor (tabla DNRPA o formulario 08), mínimo 15 MRPA, según el anexo de motovehículos | No informado |
+| Transferencia de una moto en el Registro | 1% del mayor valor (tabla DNRPA o formulario 08), mínimo 15 MRPA, según el anexo de motovehículos | El anexo no publica el peso del MRPA |
+| Transferencia en línea por RUNA Ciudadano | Desde el 4 de enero de 2027, 0,8% y mínimo 12 MRPA, si la moto usada no tiene prenda | El anexo no publica el peso del MRPA |
 | La misma ficha en argentina.gob.ar | 1,5% nacional o 2% importado, más ítems por separado | No informado |
 | Informe de dominio | 3 MRPA en ese anexo | No informado |
 | Verificación en planta | La guía no publica un monto | No informado |
@@ -162,7 +167,7 @@ Para motovehículos nacionales o importados inscriptos inicialmente desde el 1 d
 
 ### ¿Cuánto sale transferir una moto usada?
 
-El anexo de motovehículos, consultado el 8 de noviembre de 2026, publica el 1% del mayor valor entre la tabla de la DNRPA y lo declarado en el 08, con un piso de 15 MRPA. La ficha de argentina.gob.ar, el mismo día, sigue con 1,5% o 2% más ítems sueltos. El peso de un caso concreto: No informado. Usá el estimador y quedate con lo que liquide el Registro. Los sellos de la provincia tampoco tienen un número nacional: No informado.
+El anexo de motovehículos de la Resolución 586/2026 publica el 1% del mayor valor entre la tabla de la DNRPA y lo declarado en el 08, con un piso de 15 MRPA, para la transferencia en el Registro. Desde el 4 de enero de 2027, RUNA Ciudadano permite transferir en línea una usada sin prenda al 0,8%, con un mínimo de 12 MRPA. La ficha de argentina.gob.ar, consultada el 8 de noviembre de 2026, seguía con 1,5% o 2% más ítems sueltos. El peso de un caso concreto lo liquida el Registro. Los sellos de la provincia no tienen un número nacional publicado.
 
 ### ¿Los 3 meses de la Ley 24.240 cubren una venta entre particulares?
 
@@ -182,4 +187,4 @@ La ficha de transferencia, consultada el 8 de noviembre de 2026, dice que si el 
 
 ## Actualización
 
-Texto revisado el 8 de noviembre de 2026. Se contrastaron la ficha de transferencia, la de informe de dominio, las guías de informe y de verificación de la DNRPA, el anexo de aranceles de motovehículos, la Resolución 308/2026, la Ley 24.449, el Decreto 196/2025, la Ley 24.240 y el manual de la Honda Wave 110S publicado por Honda Motor de Argentina. Si una página oficial no publica un importe, acá figura como no informado. El número que se paga es el de la boleta del Registro.
+Texto revisado el 1 de enero de 2027. Se contrastaron la ficha de transferencia, la de informe de dominio, las guías de informe y de verificación de la DNRPA, RUNA Ciudadano, el anexo de motovehículos de la Resolución 586/2026, la Resolución 308/2026, la Ley 24.449, el Decreto 196/2025, la Ley 24.240 y el manual de la Honda Wave 110S publicado por Honda Motor de Argentina. El número que se paga es el de la boleta del Registro.

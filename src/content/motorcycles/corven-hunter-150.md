@@ -22,9 +22,9 @@ importer: Corven Motos
 price: null
 engine:
   displacementCc: 150
-  powerKw: null
-  declaredPowerOriginalUnit: null
-  declaredPowerOriginalValue: null
+  powerKw: 8.090486
+  declaredPowerOriginalUnit: hp
+  declaredPowerOriginalValue: 11
   torqueNm: null
   cooling: Aire
   fuelSystem: null
@@ -45,15 +45,14 @@ dimensions:
   heightMm: null
   wheelbaseMm: null
   seatHeightMm: null
-  weightKg: null
-  weightBasis: null
+  weightKg: 125
+  weightBasis: base no informada
 fuel:
   tankLiters: 12
-  consumptionL100km: null
-  measurementBasis: null
+  consumptionL100km: 2.86
+  measurementBasis: "La página de la AD publica ~35 km/l, sin método. Equivale a unos 2,86 litros cada 100 km."
   sourceIds:
-    - corven-hunter-ad-pdf
-    - corven-hunter-rt-pdf
+    - corven-hunter-ad
 electric: null
 editorial:
   summary: "La Corven Hunter 150 es una calle de 150 cc con caja de 5 velocidades y CBS. La AD trae disco adelante y llantas de aleación. La RT trae tambores y llantas de rayos."
@@ -65,8 +64,8 @@ editorial:
     - "Arranque eléctrico y a pedal"
   limitations:
     - "Corven no publica precio de lista"
-    - "Las fichas PDF no informan potencia, peso ni medidas"
-    - "La página de la AD y la de la RT no coinciden en la potencia"
+    - "Los PDF no informan potencia, peso ni consumo; esos datos salen de las páginas de cada versión"
+    - "La AD publica unos 11 hp y la RT, 11,5 hp"
   ownershipNotes: "La garantía de las fichas PDF es de 12 meses o 12.000 km. Pedí por escrito qué versión cotizan, AD o RT."
 images:
   - path: /images/motos/corven-hunter-150.webp
@@ -95,7 +94,7 @@ accessoryCategoryIds:
   - security
 rankingReportNames: []
 publishedAt: 2026-11-07
-reviewedAt: 2026-11-07
+reviewedAt: 2027-01-01
 seoTitle: "Corven Hunter 150: ficha técnica AD y RT"
 seoDescription: "Corven Hunter 150 en versiones AD y RT: 150 cc, caja de 5 y CBS. La AD trae disco adelante y la RT, tambores. Sin precio de lista."
 licenceHint: "150 cc, clase A 1.2 según ANSV."
@@ -103,22 +102,22 @@ warranty: "12 meses o 12.000 km, según las fichas PDF de la AD y la RT."
 versions:
   - name: AD
     priceARS: null
-    note: "Disco manual adelante y tambor a pedal atrás, ambos con CBS. Llantas de aleación. Es la versión de esta ficha."
+    note: "Disco adelante y tambor atrás, con CBS. Llantas de aleación. La página publica unos 11 hp, 125 kg y unos 35 km/l. Es la versión de esta ficha."
   - name: RT
     priceARS: null
-    note: "Tambor adelante y atrás, ambos con CBS. Llantas de rayos. Mismos neumáticos, motor, caja, suspensión y tanque que la AD."
-versionNote: "Motor, caja, suspensión, neumáticos y tanque coinciden en los PDF de la AD y la RT. Cambian el freno delantero y las llantas."
+    note: "Tambor adelante y atrás, con CBS. Llantas de rayos. La página publica 11,5 hp y un consumo aproximado de 35 a 40 km/l. No publica el peso."
+versionNote: "La ficha técnica de arriba es la de la AD. La RT declara otra potencia y otro consumo, y no publica el peso."
 specVersion: AD
 dataNotes:
-  - "Los números de esta página son los de los PDF de ficha técnica. La página de la AD publica ~11 HP, freno delantero hidráulico, suspensión trasera regulable, 125 kg y ~35 km/l. El PDF de la AD no trae potencia ni peso, y describe el disco como manual."
-  - "La página de la RT publica 11,5 HP y un consumo aproximado de 35 a 40 km/l. Su PDF tampoco trae potencia ni consumo. Por eso la potencia figura como no informada."
+  - "El 1 de enero de 2027 la página de la AD publica ~11 HP, 125 kg y ~35 km/l. El peso no aclara la base. El PDF de la AD no trae potencia, peso ni consumo."
+  - "La página de la RT publica 11,5 HP y un consumo aproximado de 35 a 40 km/l, y no publica el peso. Esos valores quedan en la nota de la versión RT. El consumo de la ficha, 2,86 l/100 km, sale de los ~35 km/l de la AD."
   - "La Hunter 150 R2 no está en esta página. Su página describe una moto con CVT, neumáticos 90/90-12 y 100/90-10 y tanque de 5,5 litros. El PDF enlazado desde esa página repite los datos de la AD, con caja de 5 velocidades, disco y CBS. No hay una fuente única y coherente para la R2."
 ---
 
-La Corven Hunter 150 es una moto de calle con motor monocilíndrico de 4 tiempos y 150 cc, refrigerado por aire, con encendido CDI de avance electrónico. El arranque es eléctrico y a pedal. La caja tiene 5 velocidades. Corven no publica potencia ni torque en los PDF de la AD y la RT.
+La Corven Hunter 150 es una moto de calle con motor monocilíndrico de 4 tiempos y 150 cc, refrigerado por aire, con encendido CDI de avance electrónico. El arranque es eléctrico y a pedal. La caja tiene 5 velocidades. La página de la AD publica unos 11 hp. La de la RT, 11,5 hp. Los PDF no publican potencia ni torque.
 
 Las dos versiones llevan CBS. En la AD el freno delantero es un disco de accionamiento manual y el trasero es un tambor a pedal, con llantas de aleación. En la RT los dos frenos son a tambor y las llantas son de rayos. Los neumáticos, 2.75-18 y 3.00-18, son los mismos. Adelante hay horquilla hidráulica y atrás un doble amortiguador.
 
-El tanque es de 12 litros. Los PDF no publican peso, largo, distancia entre ejes ni altura de asiento. La garantía de las dos fichas es de 12 meses o 12.000 km.
+El tanque es de 12 litros. La página de la AD publica 125 kg, sin aclarar la base, y un consumo aproximado de 35 km/l. La de la RT publica un consumo aproximado de 35 a 40 km/l y no publica el peso. Los PDF no publican largo, distancia entre ejes ni altura de asiento. La garantía de las dos fichas es de 12 meses o 12.000 km.
 
 Corven no publica precio de lista. Confirmá por escrito si la unidad es AD o RT.

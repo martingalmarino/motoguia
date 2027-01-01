@@ -6,15 +6,14 @@ editor: Redacción MotoGuía AR
 status: published
 indexable: true
 publishedAt: 2026-09-18
-reviewedAt: 2026-11-09
+reviewedAt: 2027-01-01
 sourceIds:
   - ley-24449
   - dnrpa-guia-transferencia
   - bahia-blanca-motovehiculos
   - varela-ordenanza-10880-25
   - varela-decreto-2857-25
-  - caba-ley-6927
-  - caba-ley-6942
+  - caba-ley-7020
   - energia-precios-surtidor
   - zanella-zb-full
   - zanella-zb-full-pdf
@@ -92,7 +91,7 @@ Para reservar parejo, dividí el anual por 12. En la franja de 101 a 150 cc, $59
 
 El [Decreto 2857/25](https://www.varela.gob.ar/autogestiondetasas/archivos/decreto2857-25.pdf), del 29 de diciembre de 2025, parte la patente de rodados en dos cuotas. La primera vence el 12 de junio de 2026, con segundo vencimiento el 30 de junio. La segunda vence el 8 de octubre, con segundo vencimiento el 30 de octubre. El pago anual tiene primer vencimiento el 13 de abril de 2026 y segundo el 30 de abril. Quien pague el año en esas fechas tiene un 20% de descuento. Hay otro 10% si estás al día en tasas y patente: es el descuento de buen contribuyente. Si un vencimiento cae en un día no hábil, pasa al día hábil siguiente. El importe que pagás es el de la boleta, con el descuento que te corresponda.
 
-En la Ciudad de Buenos Aires la patente la cobra AGIP y no es un monto fijo por cilindrada. El artículo 50 de la [Ley 6927](https://documentosboletinoficial.buenosaires.gob.ar/publico/PL-LEY-LCABA-LCBA-6927-25-ANX.pdf) incluye motocicletas y motonetas en la misma escala que los autos. Hasta $7.460.000 de valuación fiscal, la alícuota es 1,60%. La ley suma un 10% con destino al Fondo de Subterráneos, pone un tope del 6% de la valuación y un mínimo anual de $13.300. La [Ley 6942](https://boletinoficial.buenosaires.gob.ar/normativaba/norma/850088) agrega una bonificación para que el aumento de 2026 no supere la inflación de la Ciudad durante 2025, medida contra lo que se liquidó, o hubiera correspondido liquidar, en 2025. Sin la valuación de tu dominio, esa escala no se convierte en un peso. La boleta de AGIP es el dato.
+En la Ciudad de Buenos Aires la patente la cobra AGIP y no es un monto fijo por cilindrada. El artículo 51 de la [Ley impositiva 2027 (Ley 7020)](https://www.agip.gob.ar/filemanager/source/PL-LEY-LCABA-LCBA-7020-26-ANX.pdf) incluye motocicletas y motonetas en la misma escala que los autos. Hasta $7.460.000 de valuación fiscal, la alícuota es 1,50%. De ahí hasta $14.100.000, se pagan $111.900 más el 2% de lo que exceda $7.460.000. Hasta $18.700.000, $244.700 más el 2,50% del excedente. Hasta $26.100.000, $359.700 más el 3%. Hasta $32.500.000, $581.700 más el 3,50%. Hasta $40.000.000, $805.700 más el 4%. Hasta $46.000.000, $1.105.700 más el 4,50%. Por encima de $46.000.000, $1.375.700 más el 5% de lo que pase de esa valuación. Encima de ese impuesto se suma un 10% para el Fondo de Subterráneos. La cuenta no puede pasar del 6% de la valuación, y ningún vehículo paga menos de $11.600 al año. Sin la valuación de tu dominio, esa escala no se convierte en un peso. La boleta de AGIP es el dato. La misma escala está en la [calculadora de patente](/herramientas/patente-moto/).
 
 ## Seguro y service
 
@@ -122,7 +121,7 @@ No. La patente la fija el municipio o la provincia donde está radicada la moto.
 
 ### ¿Cuánto es la patente de una 110 o de una 150?
 
-En Florencio Varela, una modelo 2026 de 101 a 150 cc paga $59.100 al año. Una Wave de 109,10 cm³ y una ZB de 107 cm³ entran en esa fila, y también una 150 que no supere los 150 cc. En la Ciudad de Buenos Aires el cálculo es un porcentaje de la valuación fiscal, con un mínimo anual de $13.300, más el 10% del Fondo de Subterráneos y la bonificación de la Ley 6942. Otro municipio puede publicar otro número.
+En Florencio Varela, una modelo 2026 de 101 a 150 cc paga $59.100 al año. Una Wave de 109,10 cm³ y una ZB de 107 cm³ entran en esa fila, y también una 150 que no supere los 150 cc. En la Ciudad de Buenos Aires el cálculo sale de la valuación fiscal: 1,50% hasta $7.460.000, después tramos con cuota fija, más el 10% del Fondo de Subterráneos, con tope del 6% y un mínimo anual de $11.600. Otro municipio puede publicar otro número.
 
 ### ¿Cuántos litros gasta una 110?
 
@@ -138,4 +137,4 @@ No. Se hace por kilómetros o por tiempo. En la Blitz 110, después del service 
 
 ## Actualización
 
-Texto revisado el 9 de noviembre de 2026. La patente de Florencio Varela sale de la Ordenanza 10.880/25 y el calendario, del Decreto 2857/25. La escala de la Ciudad sale de las leyes 6927 y 6942. El consumo de 1,8 litros cada 100 km es el que declara Zanella para la ZB 110 FULL. El precio de la nafta se toma de la estación, en el listado de la Secretaría de Energía o en el surtidor.
+Texto revisado el 1 de enero de 2027. La patente de Florencio Varela sale de la Ordenanza 10.880/25 y el calendario, del Decreto 2857/25. La escala de la Ciudad sale del artículo 51 de la Ley 7020. El consumo de 1,8 litros cada 100 km es el que declara Zanella para la ZB 110 FULL. El precio de la nafta se toma de la estación, en el listado de la Secretaría de Energía o en el surtidor.
