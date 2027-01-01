@@ -1,8 +1,8 @@
 import { formatArs } from '../format';
 
-/** Reglas de patente de motos vigentes para 2026. Los importes salen de la normativa citada; no se completan datos que la fuente no publica. */
+/** Reglas de patente de motos vigentes para 2027. Los importes salen de la normativa citada; no se completan datos que la fuente no publica. */
 
-export const FISCAL_YEAR = 2026;
+export const FISCAL_YEAR = 2027;
 
 export const DNRPA_VALUATION_URL = 'https://www.dnrpa.gov.ar/portal_dnrpa/valuaciones2';
 export const DNRPA_VALUATION_CITE = 'Valuación: tabla DNRPA vigente desde 01/01/2027 (DI-2026-332)';
@@ -39,49 +39,49 @@ export type PatentInput = {
 const CABA: JurisdictionMeta = {
   name: 'CABA',
   collector: 'Ciudad (AGIP)',
-  sourceLabel: 'Ley Impositiva CABA 2026 Art. 50; AGIP — Tabla de valuaciones 2026',
-  sourceUrl: 'https://buenosaires.gob.ar/sites/default/files/2026-10/PL-LEY-LCABA-LCBA-6927-25-ANX.pdf',
+  sourceLabel: 'Ley Impositiva CABA 2027 (Ley 7020) Art. 51; Código Fiscal Art. 430',
+  sourceUrl: 'https://www.agip.gob.ar/filemanager/source/PL-LEY-LCABA-LCBA-7020-26-ANX.pdf',
 };
 
 const BUENOS_AIRES: JurisdictionMeta = {
   name: 'Buenos Aires (Provincia)',
   collector: 'Municipal',
-  sourceLabel: 'Ley Impositiva PBA 2026 Art. 33; Ley Orgánica de Municipalidades Art. 226 inc. 10',
-  sourceUrl: 'https://leyes-ar.com/ley_impositiva_para_el_ejercicio_fiscal_2026_buenos_aires/33.htm',
+  sourceLabel: 'Ley Impositiva PBA 2027 (Ley 15762) Art. 33; Ley Orgánica de Municipalidades Art. 226 inc. 10',
+  sourceUrl: 'https://normas.gba.gob.ar/documentos/Vww3nnUW.html',
 };
 
 const CORDOBA: JurisdictionMeta = {
   name: 'Córdoba',
   collector: 'Provincial (Rentas Córdoba)',
-  sourceLabel: 'Ley 11090/2025 Arts. 55–56 (Rentas Córdoba)',
-  sourceUrl: 'https://www.rentascordoba.gob.ar/cms/wp-content/uploads/2026/02/ley_n_11090_–_ley_impositiva_anual_2026.pdf',
+  sourceLabel: 'Ley 11208 Arts. 55–58 (Ley Impositiva 2027)',
+  sourceUrl: 'https://gld.legislaturacba.gob.ar/Publics/LeyesResoluciones.aspx?id=lGP5cm3WFJI=',
 };
 
 const SANTA_FE: JurisdictionMeta = {
   name: 'Santa Fe',
   collector: 'Provincial (API)',
-  sourceLabel: 'API — alícuotas MT 2026; Código Fiscal Art. 314',
-  sourceUrl: 'https://www.santafe.gov.ar/e-pt-cons-valua/ALICUOTAS-MT.pdf',
+  sourceLabel: 'Ley 14504 Arts. 67 y 69; Ley Impositiva Anual Art. 55; Código Fiscal Art. 327 inc. h',
+  sourceUrl: 'https://www.santafe.gov.ar/normativa/getFile.php?id=1772911&item=386359&cod=71a85533b0aae9458d008563f38f23bd',
 };
 
 const MENDOZA: JurisdictionMeta = {
   name: 'Mendoza',
   collector: 'Provincial (ATM)',
-  sourceLabel: 'Ley Impositiva Mendoza 2026 — Grupo VI Motovehículos',
-  sourceUrl: 'https://atm.mendoza.gov.ar/wp-content/uploads/2025/12/Ley-Impositiva-2026.pdf',
+  sourceLabel: 'Ley Impositiva Mendoza 2027 Art. 9 — Grupo VI Motovehículos',
+  sourceUrl: 'https://atm.mendoza.gov.ar/wp-content/uploads/2026/12/Ley-Impositiva-2027.pdf',
 };
 
 const CATAMARCA: JurisdictionMeta = {
   name: 'Catamarca',
   collector: 'Provincial (ARCAT / DGR)',
-  sourceLabel: 'Ley 5927 Catamarca 2026 — Categoría C',
-  sourceUrl: 'https://dgrentas.arcat.gob.ar/leyes_Decretos/2026/legislacion_leyes%20y%20decretos_2026_ley5927.pdf',
+  sourceLabel: 'Ley 5995 Catamarca 2027 Arts. 8, 11 y 12',
+  sourceUrl: 'https://arcat.gob.ar/archivos/leyes/03f015a7fc10d0b167ec75253a19a9b49096df974941fbd79c09bf876e1ae1e0.pdf',
 };
 
 const TUCUMAN: JurisdictionMeta = {
   name: 'Tucumán',
   collector: 'Provincial (DGR Rentas Tucumán)',
-  sourceLabel: 'Ley Impositiva Tucumán Art. 17; CTP Arts. 304 y 307',
+  sourceLabel: 'Ley Impositiva 8467 (texto consolidado Ley 9999) Art. 17; Código Tributario Arts. 304 y 307',
   sourceUrl: 'https://www.rentastucuman.gob.ar/nomina/rentastuc2/nwx1ut2pa3lo/leyimpositiva.pdf',
 };
 
@@ -108,14 +108,23 @@ export const SOON_JURISDICTIONS: { id: string; name: string }[] = [
 const SOON = new Map(SOON_JURISDICTIONS.map((item) => [item.id, item.name]));
 
 const CABA_BRACKETS: { until: number; rate: number; fixed?: number; from?: number }[] = [
-  { until: 7_460_000, rate: 0.016 },
-  { until: 17_155_000, rate: 0.04, fixed: 119_350, from: 7_460_000 },
-  { until: 26_850_000, rate: 0.045, fixed: 507_150, from: 17_155_000 },
-  { until: 36_550_000, rate: 0.055, fixed: 943_500, from: 26_850_000 },
-  { until: 50_350_000, rate: 0.065, fixed: 1_477_000, from: 36_550_000 },
-  { until: 73_100_000, rate: 0.07, fixed: 2_374_000, from: 50_350_000 },
-  { until: Number.POSITIVE_INFINITY, rate: 0.08, fixed: 3_965_000, from: 73_100_000 },
+  { until: 7_460_000, rate: 0.015 },
+  { until: 14_100_000, rate: 0.02, fixed: 111_900, from: 7_460_000 },
+  { until: 18_700_000, rate: 0.025, fixed: 244_700, from: 14_100_000 },
+  { until: 26_100_000, rate: 0.03, fixed: 359_700, from: 18_700_000 },
+  { until: 32_500_000, rate: 0.035, fixed: 581_700, from: 26_100_000 },
+  { until: 40_000_000, rate: 0.04, fixed: 805_700, from: 32_500_000 },
+  { until: 46_000_000, rate: 0.045, fixed: 1_105_700, from: 40_000_000 },
+  { until: Number.POSITIVE_INFINITY, rate: 0.05, fixed: 1_375_700, from: 46_000_000 },
 ];
+
+const CABA_MINIMUM = 11_600;
+const CABA_CAP_WARNING =
+  'En 2027, si el titular es una persona, la patente no puede ser mayor que la de 2026. Si el titular no es una persona, se paga lo mismo que en 2026. Esta cuenta no tiene ese dato de 2026, así que muestra la escala de 2027.';
+
+const SANTA_FE_MT = 17;
+const SANTA_FE_WARNING =
+  'Si el modelo es anterior a 2023, la patente de 2027 no puede subir más de un 20% respecto de 2026. Esta cuenta no tiene el monto de 2026. Las cuotas 4 y 5 de 2027 pueden tener un ajuste extra.';
 
 function metaResult(meta: JurisdictionMeta, extra: Omit<PatentResult, 'jurisdictionName' | 'sourceLabel' | 'sourceUrl'>): PatentResult {
   return {
@@ -148,7 +157,26 @@ function percentLabel(rate: number): string {
   return `${(rate * 100).toFixed(2).replace('.', ',')}%`;
 }
 
-function calculateCaba(valuation: number): { annual: number; lines: PatentLine[] } {
+function calculateCaba(input: PatentInput): PatentResult {
+  if (input.displacementCc === 0) {
+    return metaResult(CABA, {
+      kind: 'exempt',
+      annual: 0,
+      installments: null,
+      lines: [],
+      message: 'En CABA están exentas las motos exclusivamente eléctricas (Código Fiscal Art. 430 inc. 10). AGIP y Ambiente fijan los requisitos del modelo.',
+    });
+  }
+  if (modelAge(input.year) > 20) {
+    return metaResult(CABA, {
+      kind: 'exempt',
+      annual: 0,
+      installments: null,
+      lines: [],
+      message: 'En CABA están exentos los vehículos con más de 20 años de antigüedad (Código Fiscal Art. 430 inc. 5). En 2027 eso alcanza a los modelos 2006 y anteriores.',
+    });
+  }
+  const valuation = input.valuation;
   const bracket = CABA_BRACKETS.find((item) => valuation <= item.until) ?? CABA_BRACKETS[CABA_BRACKETS.length - 1];
   const base = bracket.fixed === undefined || bracket.from === undefined
     ? valuation * bracket.rate
@@ -159,7 +187,7 @@ function calculateCaba(valuation: number): { annual: number; lines: PatentLine[]
   const subte = base * 0.1;
   let total = base + subte;
   const lines: PatentLine[] = [
-    { label: 'Impuesto (escala Art. 50)', amount: base },
+    { label: 'Impuesto (escala Art. 51)', amount: base },
     { label: 'Fondo Subte (+10%)', amount: subte },
   ];
   const cap = valuation * 0.06;
@@ -167,28 +195,33 @@ function calculateCaba(valuation: number): { annual: number; lines: PatentLine[]
     lines.push({ label: 'Tope efectivo 6% de la valuación', amount: cap });
     total = cap;
   }
-  const minimum = 13_300;
-  if (total < minimum) {
-    lines.push({ label: 'Se aplica el mínimo anual', amount: minimum });
-    total = minimum;
+  if (total < CABA_MINIMUM) {
+    lines.push({ label: 'Se aplica el mínimo anual', amount: CABA_MINIMUM });
+    total = CABA_MINIMUM;
   }
   lines.push({ label: 'Detalle de tramo', text: detail });
-  return { annual: total, lines };
+  return metaResult(CABA, {
+    kind: 'amount',
+    annual: total,
+    installments: null,
+    lines,
+    warning: CABA_CAP_WARNING,
+  });
 }
 
-/** Tope del Art. 305 inc. 4 del CTP, fijado por el Art. 58 de la Ley 11.090. */
-const CORDOBA_VALUATION_EXEMPT_MAX = 2_500_000;
+/** Tope del Art. 305 inc. 4 del CTP, fijado por el Art. 58 de la Ley 11.208. */
+const CORDOBA_VALUATION_EXEMPT_MAX = 3_330_000;
 
 function calculateCordoba(input: PatentInput): PatentResult {
   const { valuation, year } = input;
   const numericYear = year === '0km' ? FISCAL_YEAR : year;
-  if (numericYear <= 2021 && !(numericYear >= 2014 && valuation >= 19_400_000)) {
+  if (numericYear <= 2022 && !(numericYear >= 2014 && valuation >= 21_340_000)) {
     return metaResult(CORDOBA, {
       kind: 'exempt',
       annual: 0,
       installments: null,
       lines: [],
-      message: `Según Art. 57, los motovehículos modelo ${numericYear} no están alcanzados por el impuesto provincial (salvo valuación ≥ $19.400.000 en modelos 2014–2021).`,
+      message: `Según Art. 57, los motovehículos modelo ${numericYear} no están alcanzados por el impuesto provincial (salvo valuación ≥ $21.340.000 en modelos 2014–2022).`,
     });
   }
   if (valuation <= CORDOBA_VALUATION_EXEMPT_MAX) {
@@ -197,7 +230,7 @@ function calculateCordoba(input: PatentInput): PatentResult {
       annual: 0,
       installments: null,
       lines: [],
-      message: 'Según el Art. 305 inc. 4 del Código Tributario Provincial y el Art. 58 de la Ley 11.090, están exentos los motovehículos cuya valuación no supera $2.500.000.',
+      message: 'Según el Art. 305 inc. 4 del Código Tributario Provincial y el Art. 58 de la Ley 11.208, están exentos los motovehículos cuya valuación no supera $3.330.000.',
     });
   }
   if (input.displacementCc === 0) {
@@ -264,9 +297,21 @@ function calculateSantaFe(input: PatentInput): PatentResult {
       message: 'En Santa Fe, las motos de más de 150 cc con más de 20 años están exentas.',
     });
   }
+  if (age > 15) {
+    const fixed = (cc <= 150 ? 300 : 500) * SANTA_FE_MT;
+    return metaResult(SANTA_FE, {
+      kind: 'amount',
+      annual: fixed,
+      installments: null,
+      lines: [
+        { label: 'Importe fijo por más de 15 años', amount: fixed },
+        { label: 'Módulos tributarios', text: `${cc <= 150 ? 300 : 500} MT × $17` },
+      ],
+      warning: SANTA_FE_WARNING,
+    });
+  }
   const base = valuation * 0.02;
-  let minimum = cc <= 150 ? 7_800 : 13_000;
-  if (age > 15) minimum = cc <= 150 ? 3_900 : 6_500;
+  const minimum = (cc <= 150 ? 600 : 1_000) * SANTA_FE_MT;
   const lines: PatentLine[] = [
     { label: 'Alícuota 2% sobre valuación', amount: base },
     { label: 'Mínimo aplicable', amount: minimum },
@@ -275,7 +320,13 @@ function calculateSantaFe(input: PatentInput): PatentResult {
   if (total === minimum && base < minimum) {
     lines.push({ label: 'Se aplica el mínimo (no la alícuota)', amount: minimum });
   }
-  return metaResult(SANTA_FE, { kind: 'amount', annual: total, installments: null, lines });
+  return metaResult(SANTA_FE, {
+    kind: 'amount',
+    annual: total,
+    installments: null,
+    lines,
+    warning: SANTA_FE_WARNING,
+  });
 }
 
 function calculateMendoza(input: PatentInput): PatentResult {
@@ -285,46 +336,49 @@ function calculateMendoza(input: PatentInput): PatentResult {
       annual: null,
       installments: null,
       lines: [],
-      message: 'La escala disponible cubre modelos 2000–2026. Para este año, dato a confirmar en ATM.',
+      message: 'La escala disponible cubre modelos 2000–2027. Para este año, dato a confirmar en ATM.',
     });
   }
   const brackets: [number, number][] = [
-    [7_100_000, 0.015],
-    [14_200_000, 0.016],
-    [23_700_000, 0.017],
-    [35_500_000, 0.018],
-    [47_300_000, 0.02],
-    [59_100_000, 0.0225],
-    [87_500_000, 0.025],
+    [7_739_000, 0.015],
+    [15_478_000, 0.016],
+    [25_833_000, 0.017],
+    [38_695_000, 0.018],
+    [51_557_000, 0.02],
+    [64_419_000, 0.0225],
+    [95_375_000, 0.025],
     [Number.POSITIVE_INFINITY, 0.03],
   ];
   const rate = brackets.find(([until]) => input.valuation <= until)?.[1] ?? 0.03;
   let base = input.valuation * rate;
   const lines: PatentLine[] = [{ label: `Alícuota ${percentLabel(rate)} (tramo por valuación)`, amount: base }];
+  let warning: string | undefined;
   if (input.displacementCc === 0) {
     base *= 0.5;
     lines.push({ label: 'Reducción 50% híbridos/eléctricos', amount: base });
+    warning = 'El 50% para eléctricas rige si no hay deuda vencida al 31/12/2026. Esta cuenta no revisa esa deuda.';
   }
-  if (input.valuation <= 10_000_000) {
-    lines.push({ label: 'Pago Único Liberatorio (PUL)', text: 'Disponible para valuación ≤ $10.000.000 (consultar ATM)' });
+  const modelYear = input.year === '0km' ? FISCAL_YEAR : input.year;
+  if (modelYear >= 2006 && modelYear <= 2027 && input.valuation <= 10_000_000) {
+    lines.push({ label: 'Pago Único Liberatorio (PUL)', text: 'Disponible para modelos 2006–2027 y valuación ≤ $10.000.000 (consultar ATM)' });
   }
-  return metaResult(MENDOZA, { kind: 'amount', annual: base, installments: null, lines });
+  return metaResult(MENDOZA, { kind: 'amount', annual: base, installments: null, lines, warning });
 }
 
 function calculateCatamarca(input: PatentInput): PatentResult {
   const numericYear = input.year === '0km' ? FISCAL_YEAR : input.year;
-  if (numericYear <= 2005) {
+  if (numericYear <= 2006) {
     return metaResult(CATAMARCA, {
       kind: 'exempt',
       annual: 0,
       installments: null,
       lines: [],
-      message: 'En Catamarca están exentas las motos con 20 años o más al 31/12/2025 (modelos 2005 o anteriores).',
+      message: 'En Catamarca están exentas las motos con 20 años o más al 31/12/2026 (modelos 2006 o anteriores).',
     });
   }
   const rate = input.displacementCc === 0 ? 0.015 : 0.02;
   const base = input.valuation * rate;
-  const minimum = 13_400;
+  const minimum = 17_527.2;
   let total = base;
   const rateLabel = `${(rate * 100).toFixed(1).replace('.', ',')}%`;
   const lines: PatentLine[] = [
@@ -335,16 +389,22 @@ function calculateCatamarca(input: PatentInput): PatentResult {
     total = minimum;
   }
   lines.push({
-    label: 'Tope interanual y descuentos por pago anual',
-    text: 'Dato a confirmar (falta impuesto 2025 / condiciones Art. 12)',
+    label: 'Tope interanual',
+    text: 'La patente de 2027 no puede superar en más de 30,8% la de 2026. Esta cuenta no tiene el monto de 2026.',
   });
-  return metaResult(CATAMARCA, { kind: 'amount', annual: total, installments: 12, lines });
+  return metaResult(CATAMARCA, {
+    kind: 'amount',
+    annual: total,
+    installments: 12,
+    lines,
+    warning: 'La patente de 2027 no puede superar en más de 30,8% la de 2026. Esta cuenta no tiene el monto de 2026.',
+  });
 }
 
 /**
  * Art. 307 inc. 13 a) CTP: antigüedad al 31/12 del último período fiscal vencido.
- * En 2026 ese cierre es el 31/12/2025, así que más de 15 años llega hasta el modelo 2009.
- * No usa modelAge (2026 − año), que también tomaría el 2010.
+ * En 2027 ese cierre es el 31/12/2026, así que más de 15 años llega hasta el modelo 2010.
+ * No usa modelAge (2027 − año), que también tomaría el 2011.
  */
 function tucumanAntiquityExceeds15Years(year: number | '0km'): boolean {
   if (year === '0km') return false;
@@ -367,7 +427,7 @@ function calculateTucuman(input: PatentInput): PatentResult {
       annual: 0,
       installments: null,
       lines: [],
-      message: 'En Tucumán están exentas las motos modelo 2009 y anteriores: al 31/12/2025 tienen más de 15 años de antigüedad (CTP Art. 307 inc. 13 a).',
+      message: 'En Tucumán están exentas las motos modelo 2010 y anteriores: al 31/12/2026 tienen más de 15 años de antigüedad (CTP Art. 307 inc. 13 a).',
     });
   }
   const base = input.valuation * 0.02;
@@ -413,10 +473,8 @@ function calculatePatentRules(input: PatentInput): PatentResult {
   }
   assertCalculable(input);
   switch (input.jurisdiction) {
-    case 'caba': {
-      const result = calculateCaba(input.valuation);
-      return metaResult(CABA, { kind: 'amount', annual: result.annual, installments: null, lines: result.lines });
-    }
+    case 'caba':
+      return calculateCaba(input);
     case 'cordoba':
       return calculateCordoba(input);
     case 'santa-fe':
