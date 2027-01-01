@@ -82,7 +82,8 @@ describe('tabla publicada', () => {
     expect(honda['WAVE 110']).toBeTruthy();
     expect(honda['WAVE 110 S'].v).toEqual(expect.arrayContaining([
       ['0km', 3_327_100],
-      [2025, 2_800_100],
+      [2026, 2_661_700],
+      [2025, 2_528_600],
       [2024, 2_312_400],
     ]));
   });
