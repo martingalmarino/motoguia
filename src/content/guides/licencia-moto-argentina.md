@@ -6,7 +6,7 @@ editor: Redacción MotoGuía AR
 status: published
 indexable: true
 publishedAt: 2026-09-18
-reviewedAt: 2026-11-07
+reviewedAt: 2027-01-01
 sourceIds:
   - ansv-clases
   - ley-24449

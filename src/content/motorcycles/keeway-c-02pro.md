@@ -18,14 +18,7 @@ brandOriginCountry: HU
 manufacturingCountry: null
 assemblyCountry: null
 importer: null
-price:
-  minARS: 1184500
-  maxARS: 1184500
-  priceType: list
-  includesRegistration: false
-  observedAt: 2026-12-25
-  sourceIds:
-    - keeway-c-02pro
+price: null
 engine: null
 chassis:
   brakesFront: Tambor
@@ -60,7 +53,7 @@ electric:
   chargingConditions: null
   warranty: null
 editorial:
-  summary: "La Keeway C-02PRO es una bicimoto eléctrica con motor en la rueda de 500 W y batería de 48 V y 20 Ah. Keeway declara 25 km/h y un precio sugerido de $1.184.500."
+  summary: "La Keeway C-02PRO es una bicimoto eléctrica con motor en la rueda de 500 W y batería de 48 V y 20 Ah. Keeway declara 25 km/h de velocidad máxima."
   suitableFor:
     - "Tramos muy cortos y lentos, si 25 km/h declarados te alcanzan y podés cargar en casa"
   strengths:
@@ -70,8 +63,8 @@ editorial:
   limitations:
     - "Velocidad máxima declarada de 25 km/h"
     - "Keeway no publica autonomía, tiempo de carga ni química de la batería"
-    - "La vigencia impresa del precio cerró el 30 de noviembre de 2026"
-  ownershipNotes: "El precio sugerido no incluye patentamiento, seguro, flete ni gastos administrativos. La página no dice si el vehículo se patenta como ciclomotor."
+    - "El precio sugerido publicado tenía vigencia hasta el 31 de diciembre de 2026"
+  ownershipNotes: "La página no dice si el vehículo se patenta como ciclomotor. El último precio sugerido visto tenía vigencia hasta el 31 de diciembre de 2026 y no incluía patentamiento, seguro, flete ni gastos administrativos."
 images:
   - path: /images/motos/keeway-c-02pro.png
     alt: Keeway C-02PRO, foto de catálogo de Keeway Argentina
@@ -92,15 +85,15 @@ accessoryCategoryIds:
   - helmets
 rankingReportNames: []
 publishedAt: 2026-12-04
-reviewedAt: 2026-12-04
+reviewedAt: 2027-01-01
 seoTitle: "Keeway C-02PRO: ficha de la bicimoto eléctrica"
-seoDescription: "Keeway C-02PRO: bicimoto eléctrica de 500 W, batería de 48 V y 20 Ah y 25 km/h declarados. Precio sugerido y ficha de Keeway Argentina."
+seoDescription: "Keeway C-02PRO: bicimoto eléctrica de 500 W, batería de 48 V y 20 Ah y 25 km/h declarados. Ficha de Keeway Argentina, sin precio vigente publicado."
 licenceHint: "Declara 0,5 kW. Si se patenta como ciclomotor, la clase A 1.1 llega hasta 4 kW. La ficha no informa la homologación."
 warranty: "12 meses."
 dataNotes:
   - "La página de Keeway Argentina declara motor en la rueda de 500 W, batería de 48 V y 20 Ah, 34,5 kg sin baterías y una velocidad máxima de 25 km/h, con pendientes de hasta 10 grados. No publica autonomía, tiempo de carga, química de la batería ni si la batería se extrae."
   - "Los 0,96 kWh salen de 48 V por 20 Ah. La página escribe la batería como 48V20Ah."
-  - "Precio sugerido al público de $1.184.500, visto el 25 de diciembre de 2026. El texto lo da por válido del 1 al 31 de diciembre de 2026, sujeto a stock, y aclara que no incluye seguros, gastos administrativos, flete ni patentamiento. El 4 de diciembre el mismo sitio publicaba $1.150.000."
+  - "El 1 de enero de 2027 la página seguía mostrando $1.184.500, con vigencia impresa del 1 al 31 de diciembre de 2026. No hay un importe nuevo con fecha de enero, así que no figura como precio vigente."
   - "La introducción nombra tres modos de manejo, iluminación full LED, tablero digital, alarma, asiento biplaza, canasto delantero y parrilla. La garantía oficial publicada es de 12 meses. La página no dice si se maneja sin registro."
 ---
 
@@ -110,4 +103,4 @@ Los frenos son a tambor adelante y atrás. La suspensión delantera es de horqui
 
 La página no informa autonomía, tiempo de carga, química de la batería ni si se puede sacar para cargarla. Sí nombra tres modos de manejo, luces full LED, alarma, asiento biplaza, canasto delantero y parrilla. La garantía oficial publicada es de 12 meses.
 
-El precio sugerido es de $1.184.500. El texto de la página lo da por válido del 1 al 31 de diciembre de 2026 y aclara que no incluye patentamiento, seguro, flete ni gastos administrativos.
+El precio sugerido que la página seguía mostrando el 1 de enero de 2027 tenía vigencia hasta el 31 de diciembre de 2026. No hay un importe nuevo con fecha, así que el precio vigente no está publicado.

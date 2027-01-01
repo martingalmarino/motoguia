@@ -80,17 +80,18 @@ accessoryCategoryIds:
 rankingReportNames:
   - CORVEN TRIAX 150
 publishedAt: 2026-09-18
-reviewedAt: 2026-10-14
+reviewedAt: 2027-01-01
 seoTitle: "Corven Triax 150: ficha técnica y versiones ONE y MAX"
 seoDescription: "Corven Triax 150 ONE: trail de 150 cc refrigerada por aire, con caja de 5, disco hidráulico delantero y tanque de 12 litros. Ficha técnica."
 licenceHint: 150 cc, clase A 1.2 según ANSV.
-warranty: null
+warranty: "12 meses o 12.000 km"
 dataNotes:
   - "El informe de patentamientos agrupa las versiones ONE y MAX en la fila CORVEN TRIAX 150."
+  - "El PDF de la Triax 150 ONE, leído el 1 de enero de 2027, publica garantía de 12 meses o 12.000 km."
 ---
 
 La Corven Triax 150 es una trail de 150 cc, un formato de uso mixto entre asfalto y tierra. Tiene motor refrigerado por aire, alimentación a carburador con norma de emisiones Euro 2 y caja de 5 velocidades con embrague multidisco en baño de aceite. Los datos de esta ficha corresponden a la versión ONE.
 
-Frena con disco de accionamiento hidráulico adelante y tambor atrás. El tanque de 12 litros es igual al de la Honda XR150L, otra trail 150 de este catálogo.
+Frena con disco de accionamiento hidráulico adelante y tambor atrás. El tanque de 12 litros es igual al de la Honda XR150L, otra trail 150 de este catálogo. La garantía publicada es de 12 meses o 12.000 km.
 
 La diferencia con la XR150L está en lo que declara cada marca: Honda publica ABS delantero, peso y altura de asiento; Corven no informa esos datos para la Triax ONE, ni la potencia. Si estás entre las dos, pedí en el concesionario el peso y la altura de asiento para compararlas en igualdad.

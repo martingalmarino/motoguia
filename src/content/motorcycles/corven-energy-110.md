@@ -36,7 +36,7 @@ chassis:
   cbs: true
   suspensionFront: Horquilla hidráulica
   suspensionRear: Doble amortiguador hidráulico
-  tireFront: 110/90-17
+  tireFront: 2.50-17
   tireRear: 80/100-14
 dimensions:
   lengthMm: 1960
@@ -90,14 +90,15 @@ accessoryCategoryIds:
 rankingReportNames:
   - CORVEN ENERGY 110
 publishedAt: 2026-09-18
-reviewedAt: 2026-12-01
+reviewedAt: 2027-01-01
 seoTitle: "Corven Energy 110 AD: ficha técnica"
 seoDescription: "Corven Energy 110 AD: cub de 106,7 cc y 6,7 hp con disco delantero y tanque de 4 litros. Corven no publica hoy la ficha de producto de la AD."
 licenceHint: Hasta 150 cc, clase A 1.2 según ANSV.
-warranty: null
+warranty: "12 meses o 12.000 km"
 dataNotes:
   - "El informe de patentamientos lista una sola fila CORVEN ENERGY 110, sin separar las versiones AD y RT."
   - "Al 1 de diciembre de 2026, la página de la Energy 110 AD ya no está publicada. El menú y el listado de motos publican Energy 110 RT y Energy 110 Max, no la AD. En la portada queda un recuadro ENERGY 110 AD que apunta a esa página. Las cifras salen del PDF de la AD, que sigue en línea."
+  - "El PDF de la AD, leído el 1 de enero de 2027, publica neumático delantero 2.50-17 y garantía de 12 meses o 12.000 km."
 ---
 
 La Corven Energy 110 es una cub de 106,7 cc con caja de 4 velocidades. Los datos de esta ficha corresponden a la versión AD, que combina disco delantero y tambor trasero.
