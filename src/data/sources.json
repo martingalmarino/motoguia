@@ -2679,5 +2679,245 @@
       "supports": [
         "precio-benelli-bkx-300"
       ]
+    },
+    {
+      "id": "benelli-trk-552",
+      "title": "Benelli TRK 552",
+      "url": "https://www.benellimoto.com/ar-es/products/trk-552",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["trk-552"]
+    },
+    {
+      "id": "benelli-trk-552x",
+      "title": "Benelli TRK 552X",
+      "url": "https://www.benellimoto.com/ar-es/products/trk-552x-2",
+      "publisher": "Benelli",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["trk-552x"]
+    },
+    {
+      "id": "cflite-ar",
+      "title": "CFLITE Argentina",
+      "url": "https://cflite.cfmotoargentina.com.ar/",
+      "publisher": "CFLITE Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["linea-cflite"]
+    },
+    {
+      "id": "cflite-250nk",
+      "title": "CFLITE 250NK",
+      "url": "https://cflite.cfmotoargentina.com.ar/?page_id=81",
+      "publisher": "CFLITE Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["cflite-250nk"]
+    },
+    {
+      "id": "cflite-250sr",
+      "title": "CFLITE 250SR",
+      "url": "https://cflite.cfmotoargentina.com.ar/?page_id=129",
+      "publisher": "CFLITE Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["cflite-250sr"]
+    },
+    {
+      "id": "cflite-250dual",
+      "title": "CFLITE 250DUAL",
+      "url": "https://cflite.cfmotoargentina.com.ar/?page_id=110",
+      "publisher": "CFLITE Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["cflite-250dual"]
+    },
+    {
+      "id": "moto-morini-ar",
+      "title": "Moto Morini Argentina",
+      "url": "https://motomorini.com.ar/",
+      "publisher": "Moto Morini",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["marca-moto-morini"]
+    },
+    {
+      "id": "moto-morini-rumble-350",
+      "title": "Moto Morini Rumble 350",
+      "url": "https://motomorini.com.ar/motorcycle/rumble-350/",
+      "publisher": "Moto Morini",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["rumble-350"]
+    },
+    {
+      "id": "moto-morini-sport-350",
+      "title": "Moto Morini 3 ½ Sport",
+      "url": "https://motomorini.com.ar/motorcycle/350-sport/",
+      "publisher": "Moto Morini",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["sport-350"]
+    },
+    {
+      "id": "qjmotor-ar",
+      "title": "QJMotor Argentina",
+      "url": "https://qjmotor.com.ar/",
+      "publisher": "QJMotor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["marca-qjmotor"]
+    },
+    {
+      "id": "qjmotor-acerca",
+      "title": "Acerca de QJMotor",
+      "url": "https://qjmotor.com.ar/acerca-de-qmotor/",
+      "publisher": "QJMotor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["origen-qjmotor"]
+    },
+    {
+      "id": "qjmotor-srt-300-dx",
+      "title": "QJMotor SRT 300 DX",
+      "url": "https://qjmotor.com.ar/srt-300-dx/",
+      "publisher": "QJMotor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["srt-300-dx"]
+    },
+    {
+      "id": "qjmotor-srt-300-dx-pdf",
+      "title": "Ficha técnica QJMotor SRT 300 DX",
+      "url": "https://qjmotor.com.ar/wp-content/uploads/2026/12/QJMOTOR-SRT-300-DX-Ficha-Tecnica.pdf",
+      "publisher": "QJMotor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["srt-300-dx"]
+    },
+    {
+      "id": "qjmotor-atr-300",
+      "title": "QJMotor ATR 300",
+      "url": "https://qjmotor.com.ar/atr-300/",
+      "publisher": "QJMotor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["atr-300"]
+    },
+    {
+      "id": "qjmotor-atr-300-pdf",
+      "title": "Ficha técnica QJMotor ATR 300",
+      "url": "https://qjmotor.com.ar/wp-content/uploads/2026/11/Ficha-tecnica-ATR-300.pdf",
+      "publisher": "QJMotor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["atr-300"]
+    },
+    {
+      "id": "triumph-tiger-sport-660",
+      "title": "Triumph Tiger Sport 660",
+      "url": "https://www.triumphmotorcycles.com.ar/bikes/adventure/tiger-sport/tiger-sport-660",
+      "publisher": "Triumph Motorcycles Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["tiger-sport-660"]
+    },
+    {
+      "id": "voge-ar",
+      "title": "Voge Argentina",
+      "url": "https://vogeargentina.com.ar/",
+      "publisher": "Voge Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["marca-voge"]
+    },
+    {
+      "id": "voge-sr450x-ficha",
+      "title": "Ficha técnica Voge SR450X",
+      "url": "https://vogeargentina.com.ar/descargas/VOGE_FICHA_TECNICA_SR450X.pdf",
+      "publisher": "Voge Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["sr450x"]
+    },
+    {
+      "id": "voge-sr450x",
+      "title": "Voge SR450X",
+      "url": "https://vogeargentina.com.ar/sr450x",
+      "publisher": "Voge Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["sr450x"]
+    },
+    {
+      "id": "voge-sr450x-folleto",
+      "title": "Folleto Voge SR450X",
+      "url": "https://vogeargentina.com.ar/descargas/VOGE_BROCHURE_SR450X.pdf",
+      "publisher": "Voge Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["importador-voge"]
+    },
+    {
+      "id": "voge-garantia",
+      "title": "Garantía Voge",
+      "url": "https://vogeargentina.com.ar/garantia/",
+      "publisher": "Voge Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["garantia-voge"]
+    },
+    {
+      "id": "voge-pvp",
+      "title": "Precio sugerido al público Voge",
+      "url": "https://vogeargentina.com.ar/pvp/",
+      "publisher": "Voge Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["precio-voge-sr450x"]
+    },
+    {
+      "id": "yamaha-xtz-150",
+      "title": "Yamaha XTZ 150",
+      "url": "https://www.yamaha-motor.com.ar/modelo/xtz-150",
+      "publisher": "Yamaha Motor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["xtz-150"]
+    },
+    {
+      "id": "yamaha-xtz-150-pdf",
+      "title": "Ficha técnica Yamaha XTZ 150",
+      "url": "https://www.yamaha-motor.com.ar/modelo/pdf/xtz-150",
+      "publisher": "Yamaha Motor Argentina",
+      "publishedAt": null,
+      "accessedAt": "2027-01-01",
+      "countryScope": "AR",
+      "supports": ["xtz-150"]
     }
   ]

@@ -145,7 +145,7 @@
     "name": "Yamaha",
     "slug": "yamaha",
     "originCountry": "JP",
-    "originNote": "Marca japonesa. Yamaha Motor Argentina S.A. comercializa el catálogo local. Las fichas de FZ V4.0 ABS, XTZ125 y Crypton Finn no informan el país de fabricación.",
+    "originNote": "Marca japonesa. Yamaha Motor Argentina S.A. comercializa el catálogo local. Las fichas de FZ V4.0 ABS, XTZ125, XTZ 150 y Crypton Finn no informan el país de fabricación.",
     "importer": "Yamaha Motor Argentina S.A.",
     "chineseHub": false,
     "website": "https://www.yamaha-motor.com.ar/",
@@ -181,7 +181,7 @@
     "name": "CFMOTO",
     "slug": "cfmoto",
     "originCountry": "CN",
-    "originNote": "Zhejiang CFMOTO Power Co., Ltd. fue fundada en 1989 y tiene sede en Hangzhou, Zhejiang, China. El sitio argentino menciona una sucursal en el país y no publica la razón social del importador.",
+    "originNote": "Zhejiang CFMOTO Power Co., Ltd. fue fundada en 1989 y tiene sede en Hangzhou, Zhejiang, China. El sitio argentino menciona una sucursal en el país y no publica la razón social del importador. El sitio de CFLITE dice que esa línea democratiza el ADN de CFMOTO.",
     "importer": null,
     "chineseHub": true,
     "website": "https://cfmotoargentina.com.ar/",
@@ -235,5 +235,41 @@
     "website": "https://www.triumphmotorcycles.com.ar/",
     "logo": { "src": "/images/marcas/triumph.svg", "width": 400, "height": 83, "sourceUrl": "https://www.triumphmotorcycles.com.ar/img/triumph_logo.svg" },
     "sourceIds": ["triumph-ar"]
+  },
+  {
+    "id": "moto-morini",
+    "name": "Moto Morini",
+    "slug": "moto-morini",
+    "originCountry": "IT",
+    "originNote": "El sitio argentino de Moto Morini dice «Una historia italiana desde 1937». El sitio no publica la razón social del importador.",
+    "importer": null,
+    "chineseHub": false,
+    "website": "https://motomorini.com.ar/",
+    "logo": { "src": "/images/marcas/moto-morini.png", "width": 280, "height": 150, "sourceUrl": "https://motomorini.com.ar/2025/wp-content/uploads/2025/03/logo-moto-morini.png.webp" },
+    "sourceIds": ["moto-morini-ar"]
+  },
+  {
+    "id": "qjmotor",
+    "name": "QJMotor",
+    "slug": "qjmotor",
+    "originCountry": "CN",
+    "originNote": "La página Acerca de QJMotor dice que la marca fue fundada en 1985 y que es líder en el mercado chino de motocicletas de alta gama. El pie del sitio identifica a Grupo SIMPA S.A. como representante en Argentina.",
+    "importer": "Grupo SIMPA S.A.",
+    "chineseHub": true,
+    "website": "https://qjmotor.com.ar/",
+    "logo": { "src": "/images/marcas/qjmotor.png", "width": 198, "height": 18, "sourceUrl": "https://qjmotor.com.ar/wp-content/uploads/2024/05/logo.png" },
+    "sourceIds": ["qjmotor-ar", "qjmotor-acerca"]
+  },
+  {
+    "id": "voge",
+    "name": "Voge",
+    "slug": "voge",
+    "originCountry": null,
+    "originNote": "El folleto oficial de la SR450X dice que Gilera Motors Argentina S.A. produce y distribuye Voge en el país. El sitio argentino no informa el país de origen de la marca.",
+    "importer": "Gilera Motors Argentina S.A.",
+    "chineseHub": false,
+    "website": "https://vogeargentina.com.ar/",
+    "logo": { "src": "/images/marcas/voge.png", "width": 150, "height": 69, "sourceUrl": "https://vogeargentina.com.ar/wp-content/uploads/2023/02/VOGE-LOGO-APAISADO.png" },
+    "sourceIds": ["voge-ar", "voge-sr450x-folleto"]
   }
 ]
