@@ -104,6 +104,7 @@
     "importer": null,
     "chineseHub": true,
     "website": null,
+    "logo": { "src": "/images/marcas/ika.svg", "width": 108, "height": 77, "sourceUrl": "https://ikamotos.com.ar/icons/ika-logo.svg" },
     "sourceIds": ["acara-siomaa-2026-08"]
   },
   {
@@ -115,6 +116,7 @@
     "importer": null,
     "chineseHub": true,
     "website": null,
+    "logo": { "src": "/images/marcas/guerrero.png", "width": 606, "height": 162, "sourceUrl": "https://static.wixstatic.com/media/9df0a2_bd1caf819e7e451597a9d72b76cd45c9~mv2.png" },
     "sourceIds": ["acara-siomaa-2026-08"]
   },
   {
@@ -126,6 +128,7 @@
     "importer": "Corven Motos",
     "chineseHub": false,
     "website": "https://corvenmotos.com.ar/",
+    "logo": { "src": "/images/marcas/bajaj.svg", "width": 351, "height": 143, "sourceUrl": "https://bajaj.com.ar/wp-content/uploads/2025/07/logo-navbar.svg" },
     "sourceIds": ["grupo-corven"]
   },
   {
@@ -269,7 +272,7 @@
     "importer": "Gilera Motors Argentina S.A.",
     "chineseHub": false,
     "website": "https://vogeargentina.com.ar/",
-    "logo": { "src": "/images/marcas/voge.png", "width": 150, "height": 69, "sourceUrl": "https://vogeargentina.com.ar/wp-content/uploads/2023/02/VOGE-LOGO-APAISADO.png" },
+    "logo": { "src": "/images/marcas/voge.png", "width": 192, "height": 192, "sourceUrl": "https://vogeargentina.com.ar/wp-content/uploads/2023/02/cropped-cropped-voge-192x192.png" },
     "sourceIds": ["voge-ar", "voge-sr450x-folleto"]
   }
 ]
