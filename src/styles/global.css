@@ -1366,15 +1366,13 @@ input[type='radio'] {
   }
 }
 
-/* En posts, el FAB no debe tapar el borde derecho de las tablas en celular. */
+/* Solo en posts: FAB un poco más chico y pegado al borde para dejar canal a las tablas.
+   Fuera de posts el botón queda idéntico a main (48×48). */
 @media (max-width: 767px) {
-  .back-to-top {
+  body:has(.article[data-reading]) .back-to-top {
     width: 40px;
     height: 40px;
-  }
-
-  body:has(.article[data-reading]) .back-to-top {
-    right: max(12px, env(safe-area-inset-right));
+    right: max(10px, env(safe-area-inset-right));
     bottom: max(12px, env(safe-area-inset-bottom));
   }
 }
@@ -4639,10 +4637,32 @@ thead .sticky-col {
 
   /* Article content. El scroll de una tabla ancha queda en .table-scroll;
      forzar display:block en la tabla la achica al contenido.
-     Acotado a posts ([data-reading]) para no filtrar a fichas/guías.
-     Incluye tablas Markdown envueltas y <table> HTML crudas del MD. */
-  .article[data-reading] .prose .table-scroll {
+     Reglas base (.article .prose): guías, comparativas, accesorios y posts. */
+  .article .prose .table-scroll {
     max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .article .prose .table-scroll table {
+    display: table;
+    width: 100%;
+    overflow: visible;
+  }
+
+  .article .prose th,
+  .article .prose td {
+    white-space: nowrap;
+  }
+
+  /* Posts: wrap entre palabras; sin partir tokens normales.
+     Gutter derecho para el FAB (pisa el min-width:100% base del .table-scroll).
+     La tabla usa max-content para no comprimir columnas bajo la palabra más larga.
+     Si no entra, scroll interno. rawHtml envuelve también las <table> HTML. */
+  .article[data-reading] .prose .table-scroll {
+    width: calc(100% - 2.75rem);
+    min-width: 0;
+    max-width: calc(100% - 2.75rem);
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
@@ -4650,29 +4670,29 @@ thead .sticky-col {
   .article[data-reading] .prose .table-scroll table {
     display: table;
     width: 100%;
-    max-width: 100%;
+    min-width: min-content;
+    max-width: none;
+    table-layout: auto;
     overflow: visible;
-  }
-
-  .article[data-reading] .prose > table {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
   }
 
   .article[data-reading] .prose th,
   .article[data-reading] .prose td {
     white-space: normal;
-    overflow-wrap: anywhere;
-    word-break: break-word;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    /* min-content en td no evita la compresión en Chrome; 11ch cubre
+       nombres largos (Morbidelli, Guerrero) sin hinchar de más columnas cortas. */
+    min-width: 11ch;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
   }
 
-  /* Canal libre bajo el FAB, también en tablas HTML sin .table-scroll. */
-  .article[data-reading] .prose th:last-child,
-  .article[data-reading] .prose td:last-child {
-    padding-right: 4rem;
+  .article[data-reading] .prose th a,
+  .article[data-reading] .prose td a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
   }
 
   .article .prose img,
