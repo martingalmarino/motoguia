@@ -9,11 +9,12 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro check && npm run validate && npm test && astro build",
+    "build": "astro check && npm run validate && npm test && astro build && npm run test:build",
     "preview": "astro preview",
     "check": "astro check",
     "validate": "node scripts/validate-content.mjs",
     "test": "vitest run",
+    "test:build": "vitest run tests/blog-og-image.build.test.ts",
     "test:watch": "vitest",
     "launch-check": "node scripts/launch-check.mjs",
     "og": "node scripts/build-og.mjs",

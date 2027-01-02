@@ -1366,6 +1366,19 @@ input[type='radio'] {
   }
 }
 
+/* En posts, el FAB no debe tapar el borde derecho de las tablas en celular. */
+@media (max-width: 767px) {
+  .back-to-top {
+    width: 40px;
+    height: 40px;
+  }
+
+  body:has(.article[data-reading]) .back-to-top {
+    right: max(12px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+  }
+}
+
 @media (max-width: 599px) {
   body:has(.toast.is-visible) .back-to-top.is-visible {
     transform: translateY(-76px);
@@ -4625,22 +4638,41 @@ thead .sticky-col {
   }
 
   /* Article content. El scroll de una tabla ancha queda en .table-scroll;
-     forzar display:block en la tabla la achica al contenido. */
-  .article .prose .table-scroll {
+     forzar display:block en la tabla la achica al contenido.
+     Acotado a posts ([data-reading]) para no filtrar a fichas/guías.
+     Incluye tablas Markdown envueltas y <table> HTML crudas del MD. */
+  .article[data-reading] .prose .table-scroll {
     max-width: 100%;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
 
-  .article .prose .table-scroll table {
+  .article[data-reading] .prose .table-scroll table {
     display: table;
     width: 100%;
+    max-width: 100%;
     overflow: visible;
   }
 
-  .article .prose th,
-  .article .prose td {
-    white-space: nowrap;
+  .article[data-reading] .prose > table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .article[data-reading] .prose th,
+  .article[data-reading] .prose td {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  /* Canal libre bajo el FAB, también en tablas HTML sin .table-scroll. */
+  .article[data-reading] .prose th:last-child,
+  .article[data-reading] .prose td:last-child {
+    padding-right: 4rem;
   }
 
   .article .prose img,
