@@ -4657,7 +4657,7 @@ thead .sticky-col {
 
   /* Posts: wrap entre palabras; sin partir tokens normales.
      Gutter derecho para el FAB (pisa el min-width:100% base del .table-scroll).
-     La tabla usa max-content para no comprimir columnas bajo la palabra más larga.
+     Sin min-width fijo en celdas: deja entrar más tablas sin scroll.
      Si no entra, scroll interno. rawHtml envuelve también las <table> HTML. */
   .article[data-reading] .prose .table-scroll {
     width: calc(100% - 2.75rem);
@@ -4682,17 +4682,15 @@ thead .sticky-col {
     overflow-wrap: normal;
     word-break: normal;
     hyphens: none;
-    /* min-content en td no evita la compresión en Chrome; 11ch cubre
-       nombres largos (Morbidelli, Guerrero) sin hinchar de más columnas cortas. */
-    min-width: 11ch;
     padding-left: 0.5rem;
     padding-right: 0.5rem;
   }
 
+  /* Pisa el break-word global de .article .prose a para no partir el texto del link. */
   .article[data-reading] .prose th a,
   .article[data-reading] .prose td a {
-    overflow-wrap: anywhere;
-    word-break: break-word;
+    overflow-wrap: normal;
+    word-break: normal;
   }
 
   .article .prose img,
