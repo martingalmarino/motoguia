@@ -82,7 +82,7 @@ Con 292 cc y 250 cc, las dos quedan en la franja de más de 150 cc y hasta 300 c
 
 ## Precio y rivales
 
-Al 10 de diciembre, la web de QJMotor Argentina no publica precio de lista para la SRT 300 DX ni para el ATR 300. Pedí la cotización por escrito en un concesionario oficial y preguntá si incluye flete y patentamiento. Para sumar esos gastos, te sirve la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+Al 10 de diciembre, la web de QJMotor Argentina no publica precio de lista para la SRT 300 DX ni para el ATR 300. Pedí la cotización por escrito en un concesionario oficial y preguntá si incluye flete y patentamiento. Para sumar esos gastos, te sirve la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 Entre las [motos trail](/motos/tipo/trail/) del catálogo con precio oficial publicado, la referencia directa de la SRT 300 DX es la Tornado:
 

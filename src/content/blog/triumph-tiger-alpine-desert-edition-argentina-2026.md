@@ -73,7 +73,7 @@ La **900 Desert** lleva horquilla Showa totalmente ajustable con 240 mm de recor
 
 Triumph no publicó un precio oficial en Argentina para ninguna de las cuatro. Tres páginas dicen "Precio próximamente" y la de la 1200 Desert muestra "Desde $0.00", que no es un precio de lista. Algunos medios dieron valores en dólares, pero no figuran en el sitio de la marca y no los tomamos.
 
-La garantía también tiene dos versiones: la ficha oficial indica 36 meses, mientras que Autoweb informó dos años sin límite de kilómetros. Antes de reservar, pedí por escrito el precio final, el plazo de garantía y la fecha de entrega. Para ver cuánto sumarían seguro, combustible y mantenimiento, usá la calculadora de [costo mensual de una moto](/herramientas/costo-mensual-moto/), y para el trámite de una 0 km, la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+La garantía también tiene dos versiones: la ficha oficial indica 36 meses, mientras que Autoweb informó dos años sin límite de kilómetros. Antes de reservar, pedí por escrito el precio final, el plazo de garantía y la fecha de entrega. Para ver cuánto sumarían seguro, combustible y mantenimiento, usá la calculadora de [costo mensual de una moto](/herramientas/costo-mensual-moto/), y para el trámite de una 0 km, la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 ## Licencia y para quién es cada versión
 

@@ -98,7 +98,7 @@ En ventas, la Tornado queda por debajo de sus hermanas menores: en octubre tuvo 
 
 La 2027 no cambia la moto, pero corrige lo que más le pedían: poder apagar el ABS trasero en la tierra. El control de tracción también suma en la ciudad, sobre todo con lluvia y empedrado. Si estabas por comprar una Tornado, preguntá en el concesionario si te entregan una 2027, porque Honda no anunció un precio distinto para la nueva versión.
 
-Lo que falta es la lista de diciembre. Cuando Honda la publique, sumale seguro, patente y mantenimiento en la calculadora de [costo mensual de una moto](/herramientas/costo-mensual-moto/). Y si la comprás 0 km, en esta nota te contamos [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/) paso a paso.
+Lo que falta es la lista de diciembre. Cuando Honda la publique, sumale seguro, patente y mantenimiento en la calculadora de [costo mensual de una moto](/herramientas/costo-mensual-moto/). Y si la comprás 0 km, en esta nota te contamos [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/) paso a paso.
 
 ---
 

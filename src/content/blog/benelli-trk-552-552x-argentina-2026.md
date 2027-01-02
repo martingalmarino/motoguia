@@ -81,7 +81,7 @@ Con 554 cc, las dos superan los 300 cc y piden la clase **A 1.4**, que la ANSV o
 
 ## Precio y rivales
 
-Al 11 de diciembre, la web de Benelli Argentina no publica precio de las TRK 552 ni de la 552X. Pedí la cotización por escrito en un concesionario oficial y preguntá si incluye flete, top case y patentamiento. Para sumar esos gastos, te sirve la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+Al 11 de diciembre, la web de Benelli Argentina no publica precio de las TRK 552 ni de la 552X. Pedí la cotización por escrito en un concesionario oficial y preguntá si incluye flete, top case y patentamiento. Para sumar esos gastos, te sirve la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 Entre las bicilíndricas de media cilindrada, una con precio oficial vigente es la Honda NX500. Otra de viaje que seguimos en el catálogo es la CFMoto 450MT:
 

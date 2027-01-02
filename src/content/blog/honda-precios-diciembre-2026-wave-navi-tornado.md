@@ -103,7 +103,7 @@ La Biz viene de un buen mes: en noviembre sumó 1.445 patentamientos y quedó d�
 
 Honda aclara en su sitio que estos valores son una sugerencia a su red y que cada concesionario oficial, como empresa independiente, pacta el precio de venta con el cliente. En la práctica, a ese número se le suman el flete, el seguro y el patentamiento.
 
-Antes de señar, pedí por escrito el total con todos los gastos de entrega. Para el trámite de la patente tenés la guía de [cómo patentar una moto 0 km en 2026](/blog/como-patentar-moto-0km-2026/), y si querés estimar lo que te va a costar mantenerla cada mes, usá nuestra [calculadora de costo mensual de la moto](/herramientas/costo-mensual-moto/).
+Antes de señar, pedí por escrito el total con todos los gastos de entrega. Para el trámite de la patente tenés la guía de [cómo patentar una moto 0 km en 2026](/blog/como-patentar-moto-0km/), y si querés estimar lo que te va a costar mantenerla cada mes, usá nuestra [calculadora de costo mensual de la moto](/herramientas/costo-mensual-moto/).
 
 ## Nuestra lectura
 

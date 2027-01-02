@@ -80,7 +80,7 @@ Moto Morini destaca que la Rumble se puede manejar con el carné europeo A2, el 
 
 ## Precio y rivales
 
-Al 10 de diciembre, la web de Moto Morini Argentina no publica precio de lista para la Rumble 350 ni para la Sport 350. Hasta que lo haga, pedí una cotización por escrito en un concesionario oficial y preguntá si incluye flete y patentamiento. La guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/) te sirve para sumar esos gastos.
+Al 10 de diciembre, la web de Moto Morini Argentina no publica precio de lista para la Rumble 350 ni para la Sport 350. Hasta que lo haga, pedí una cotización por escrito en un concesionario oficial y preguntá si incluye flete y patentamiento. La guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km/) te sirve para sumar esos gastos.
 
 En nuestro catálogo no hay otra bicilíndrica de esta cilindrada. Las [motos de calle](/motos/tipo/calle/) más cercanas en cilindrada y equipamiento, con precio oficial publicado, son monocilíndricas:
 

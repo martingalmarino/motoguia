@@ -1,38 +1,36 @@
 ---
-title: "Cómo patentar una moto 0 km en 2026: papeles, arancel del 1% y qué se hace online"
-description: "Patentar una moto 0 km cuesta el 1% del valor, con chapa, título y cédula incluidos. Te contamos qué papeles llevar, qué hace la concesionaria y qué podés firmar online."
-seoTitle: "Cómo patentar una moto 0 km en 2026: papeles, costo y trámite online"
+title: "Cómo patentar una moto 0 km en 2027: aranceles de la DNRPA, papeles y RUNA"
+description: "Patentar una moto 0 km cuesta el 1% del valor o el 0,80% por RUNA. Mirá qué papeles necesitás y qué cambia desde el 4 de enero de 2027."
+seoTitle: "Patentar una moto 0 km en 2027: costo DNRPA y trámite online"
 category: Trámites
 pubDate: 2026-11-27
 author: Lautaro Diaz
-updatedDate: 2026-12-16
+updatedDate: 2027-01-02
 heroImage:
   path: /images/blog/como-patentar-moto-0km-2026.jpg
   alt: "Frente de una concesionaria de motos CFMoto en Villa Devoto, Buenos Aires, con motos nuevas detrás de la vidriera y un cartel de financiación prendaria"
   width: 1280
   height: 720
 sources:
-  - name: "Argentina.gob.ar - Inscribir por primera vez el dominio de un automotor (consultado el 27/11/2026)"
-    url: https://www.argentina.gob.ar/servicio/inscribir-por-primera-vez-el-dominio-de-un-automotor
-  - name: "DNRPA - Guía de trámites: inscripción inicial (consultado el 27/11/2026)"
-    url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/inscripcion.htm
-  - name: "DNRPA - Digesto de Normas Técnico-Registrales, Título I, Capítulo VII: verificación de los automotores"
-    url: https://www.dnrpa.gov.ar/nuevodigesto/digesto/Titulo1.pdf
-  - name: "DNRPA - Anexo II, aranceles de motovehículos (consultado el 27/11/2026)"
-    url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/anexo_aranceles20260901_motovehiculos.pdf
-  - name: "DNRPA - Anexo II, aranceles de motovehículos, Resolución 586/2026 (vigente desde el 2/12/2026)"
-    url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/RESOL-2026-586-anexo2_7866588.pdf
   - name: "Boletín Oficial - Ministerio de Justicia, Resolución 586/2026 (2/12/2026)"
-    url: https://www.boletinoficial.gob.ar/detalleAviso/primera/351241/20261202?anexos=1
-  - name: "DNRPA - Manual RUNA, registración de vehículos 0 km"
-    url: https://www.dnrpa.gov.ar/portal_dnrpa/runa/Manual_RUNA_07102025.pdf
-  - name: "Boletín Oficial - Resolución 308/2026 del Ministerio de Justicia (módulo MRPA)"
+    url: https://www.boletinoficial.gob.ar/detalleAviso/primera/351241/20261202
+  - name: "DNRPA - Anexo II, aranceles de motovehículos, Resolución 586/2026"
+    url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/RESOL-2026-586-anexo2_7866588.pdf
+  - name: "Boletín Oficial - DNRPA, Disposición 332/2026, tabla de valuación (30/12/2026)"
+    url: https://www.boletinoficial.gob.ar/detalleAviso/primera/352542/20261230
+  - name: "DNRPA - Tabla de Valuación de Automotores y Motovehículos (consultado el 2/1/2027)"
+    url: https://www.dnrpa.gov.ar/portal_dnrpa/valuaciones2.php
+  - name: "Boletín Oficial - DNRPA, Disposición 337/2026 (31/12/2026)"
+    url: https://www.boletinoficial.gob.ar/detalleAviso/primera/352670/20261231
+  - name: "DNRPA - RUNA Ciudadano (consultado el 2/1/2027)"
+    url: https://www.dnrpa.gov.ar/portal_dnrpa/runa/RUNA_Ciudadano.php
+  - name: "DNRPA - Guía de trámites: inscripción inicial (consultado el 2/1/2027)"
+    url: https://www.dnrpa.gov.ar/portal_dnrpa/guia_tramites/inscripcion.htm
+  - name: "Argentina.gob.ar - Inscribir por primera vez el dominio de un automotor (consultado el 2/1/2027)"
+    url: https://www.argentina.gob.ar/servicio/inscribir-por-primera-vez-el-dominio-de-un-automotor
+  - name: "Boletín Oficial - Resolución 308/2026 del Ministerio de Justicia (7/7/2026)"
     url: https://www.boletinoficial.gob.ar/detalleAviso/primera/344105/20260707
-  - name: "DNRPA - Estimador de costos de trámites"
-    url: "https://www2.jus.gov.ar/site/#!/estimador"
-  - name: "Honda Motos Argentina - Wave 110S, precio sugerido (consultado el 27/11/2026)"
-    url: https://motos.honda.com.ar/modelos/wave-110s
-  - name: "Wikimedia Commons - Concesionario de CFMoto en Villa Devoto (foto de portada, CC BY 4.0)"
+  - name: "Wikimedia Commons - Concesionario de CFMoto en Villa Devoto"
     url: https://commons.wikimedia.org/wiki/File:Concesionario_de_CFMoto_en_Villa_Devoto.jpg
 tags:
   - patentamiento
@@ -44,77 +42,106 @@ status: published
 indexable: true
 ---
 
-Comprar una moto 0 km no termina cuando te dan las llaves: para salir a la calle, la moto tiene que quedar inscripta a tu nombre en el Registro de la Propiedad Automotor. Ese trámite, la inscripción inicial, es lo que todos llamamos patentar. Según argentina.gob.ar, sin esa inscripción no se puede circular.
+En enero de 2027, patentar una moto 0 km en Argentina cuesta **el 1% de su valor** por la vía tradicional o **el 0,80% a través del sistema RUNA**, con un mínimo en cada caso. Desde el lunes 4 de enero vas a poder hacer la inscripción inicial por tu cuenta en RUNA Ciudadano, sin ir a un Registro Seccional. Esa inscripción es obligatoria: sin la moto a tu nombre no podés circular.
 
-En la mayoría de los casos la concesionaria hace casi todo, pero conviene saber qué se firma, qué se paga y qué tenés que revisar vos. Te lo contamos en orden. Si todavía estás eligiendo modelo, en nuestra [lista de precios de motos 0 km por modelo](/motos/precios/) tenés una referencia de cuánto sale cada una hoy.
+La diferencia entre una vía y otra está en cómo presentás el trámite y en los documentos que recibís. Antes de cerrar la compra, preguntale a la concesionaria quién se va a encargar y qué te cobra aparte de lo que fija la DNRPA (Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios). Si todavía no elegiste modelo, compará los [precios de motos 0 km por marca y modelo](/motos/precios/) y sumale este gasto al presupuesto.
 
-## Quién hace el trámite
+## Qué cambia con RUNA Ciudadano desde el 4 de enero de 2027
 
-La inscripción la puede hacer el comprador, la concesionaria que vendió la moto o un tercero. Si la presenta otra persona, en el Registro tiene que completar el Formulario 59 y llevar su DNI. El trámite va al Registro Seccional que corresponde a tu domicilio o al lugar donde vas a guardar la moto.
+La [Disposición 337/2026 de la DNRPA](https://www.boletinoficial.gob.ar/detalleAviso/primera/352670/20261231) entra en vigencia el 4 de enero de 2027 y habilita la inscripción inicial remota de autos y motos 0 km, nacionales e importados. Hay dos portales: **RUNA Concesionario**, para que lo gestione la concesionaria, y **RUNA Ciudadano**, para que lo hagas vos.
 
-La guía de la DNRPA lo define como una adquisición de dominio: es el momento en que la moto pasa a tener dueño registrado por primera vez.
+La obligatoriedad no empieza el mismo 4 de enero. Se aplica una vez que pasen **30 días hábiles** desde esa fecha. A partir de ahí, todas las inscripciones iniciales de motos 0 km nacionales e importadas tendrán que tramitarse de manera remota por RUNA.
 
-## Qué papeles hacen falta
+Las características de la plataforma también están explicadas en nuestra nota sobre [RUNA Ciudadano para transferir y patentar motos online](/blog/runa-ciudadano-transferir-patentar-moto-online-2027/).
 
-Según argentina.gob.ar y la guía de trámites de la DNRPA:
+## Cuánto sale patentar una moto 0 km en 2027
 
-- **Tu documento**, original y fotocopia. La constancia de DNI en trámite no sirve.
-- **Constancia de CUIT, CUIL o CDI**. El CUIL o CUIT puede acreditarse con el dato que figura en el DNI.
-- **Solicitud Tipo 01** (nacional o importado, según el origen de la moto), completa a tu favor y con la firma certificada por la concesionaria, el Registro o un escribano. Te la entrega la concesionaria.
-- **Factura de compra**, original y fotocopia.
+Los aranceles vigentes son los del Anexo II de la [Resolución 586/2026 del Ministerio de Justicia](https://www.boletinoficial.gob.ar/detalleAviso/primera/351241/20261202), en vigencia desde el 2 de diciembre de 2026. Se aplican tanto a motos nacionales como importadas.
+
+| Vía de la inscripción inicial | Porcentaje | Mínimo | Cédula incluida |
+|---|---|---|---|
+| Tradicional | 1% del valor | 30 MRPA | Cédula de identificación |
+| Sistema RUNA | 0,80% del valor | 24 MRPA | Solo cédula de identificación digital |
+
+*Fuente: DNRPA, Anexo II de aranceles de motovehículos de la Resolución 586/2026.*
+
+El MRPA (Módulo de Registro de la Propiedad del Automotor) equivale a media UVA y su valor en pesos se actualiza cada cuatro meses, según la Resolución 308/2026. Pagás el porcentaje o el mínimo, lo que resulte mayor. Para ver el resto de los trámites del Registro, consultá [los aranceles de la DNRPA para motos](/blog/aranceles-dnrpa-motos-resolucion-586-2026/).
+
+### Sobre qué valor se calcula
+
+Se toma el precio de venta, con los gastos e impuestos de la operación que figuran en la factura, o el valor de la tabla de valuación de la DNRPA: siempre el mayor de los dos. **Desde el 1 de enero de 2027 rige una nueva tabla**, aprobada por la [Disposición 332/2026](https://www.boletinoficial.gob.ar/detalleAviso/primera/352542/20261230), que reemplazó a la anterior. Podés buscar tu moto en la [tabla de valuación actual de la DNRPA](https://www.dnrpa.gov.ar/portal_dnrpa/valuaciones2.php).
+
+Si el modelo y el año de tu moto no aparecen en la tabla, el Registro suma un 8% al valor del año inmediato anterior. Si tampoco está ese valor, se aplican las otras reglas de la normativa de aranceles.
+
+Estos ejemplos sirven para calcular la parte proporcional. Después tenés que comparar el resultado con el mínimo:
+
+| Valor para el cálculo (ejemplo) | Tradicional: 1% | RUNA: 0,80% | Diferencia |
+|---|---|---|---|
+| $3.000.000 | $30.000 | $24.000 | $6.000 |
+| $5.000.000 | $50.000 | $40.000 | $10.000 |
+| $8.000.000 | $80.000 | $64.000 | $16.000 |
+
+*Cálculo propio sobre valores de ejemplo, con los porcentajes de la Resolución 586/2026.*
+
+Por ejemplo, si estás entre varias [motos de 110 cc](/motos/110cc/), como la [Honda Wave 110S](/motos/honda/honda-wave-110s/), hacé la cuenta con la factura definitiva y la tabla de la DNRPA, no solo con el precio de lista.
+
+### Qué incluye y qué se paga aparte
+
+El arancel de inscripción inicial incluye dos certificaciones de firma o validación remota, la cédula de identificación, el título de propiedad, las placas metálicas, el alta en el impuesto a la radicación y la constancia de inscripción de la moto 0 km con plazo de gracia.
+
+El impuesto de sellos, la patente y los demás tributos de tu jurisdicción van por separado. La DNRPA aclara que no hace falta pagarlos para terminar el trámite nacional en RUNA Ciudadano, pero eso no elimina la deuda. Y si la concesionaria te cobra por hacer la gestión, pedí que separe ese importe del arancel oficial: en [precio sugerido, precio final y gastos para patentar una moto](/blog/precio-sugerido-final-gastos-patentar-moto-0km/) explicamos cómo revisar ese desglose.
+
+## Qué papeles necesitás para patentar la moto
+
+Según la guía de trámites de la DNRPA y la página de argentina.gob.ar, para la inscripción inicial hacen falta:
+
+- **Tu documento**, original y fotocopia para el trámite presencial. La constancia de documento en trámite no sirve para acreditar tu identidad.
+- **Constancia de CUIT, CUIL o CDI**. El CUIT o CUIL también se puede acreditar con el dato que figura en el DNI.
+- **Solicitud Tipo 01**, nacional o importada según el origen, completada a tu favor. La entrega la concesionaria y la firma la certifica la concesionaria, el Registro o un escribano. En el trámite remoto se usa la Solicitud Tipo 01 de inscripción digital para motovehículos.
+- **Factura de compra**, original y fotocopia si la presentás en el Registro.
 - **Certificado de fabricación o de importación**.
-- **Formulario 12 de verificación física**, que puede hacer una planta habilitada, la fábrica o la concesionaria oficial que vendió la moto. Según el Digesto de la DNRPA, la verificación previa a la inscripción inicial de una 0 km no tiene plazo de vencimiento.
-- **Un documento que acredite tu domicilio** o el de guarda habitual de la moto.
+- **Formulario 12 de verificación física**. La puede hacer una planta habilitada, la fábrica o la concesionaria oficial que vendió la moto. Más detalles en [cuándo es obligatoria la verificación policial de una moto](/blog/verificacion-policial-moto-formulario-12-cuando-es-obligatoria/).
+- **Un documento que acredite tu domicilio** o el lugar donde vas a guardar la moto habitualmente.
 
-Ya en el Registro se completa el Formulario 13, que da de alta la patente a tu nombre.
+## Cómo hacer el trámite online o en el Registro
 
-## Cuánto sale patentar una moto 0 km
+### Por tu cuenta, desde RUNA Ciudadano
 
-Acá hay un detalle que confunde. La página general de argentina.gob.ar habla de un 1,5% del valor si el vehículo es nacional y un 2% si es importado. Pero el anexo de aranceles que la DNRPA publica específicamente para motovehículos, vigente desde el 2 de diciembre de 2026 por la Resolución 586/2026, fija la inscripción inicial tradicional de una moto, nacional o importada, en **el 1% del valor**, con un mínimo de 30 MRPA. Si la inscripción se peticiona por el sistema RUNA, el arancel es del 0,80% del valor, con un mínimo de 24 MRPA. El cuadro completo está en nuestra nota sobre [los nuevos aranceles del Registro para motos](/blog/aranceles-dnrpa-motos-resolucion-586-2026/).
+Necesitás el DNI, conexión a internet, un dispositivo con cámara y una **firma digital vigente y compatible** con RUNA. Si todavía no tenés firma digital, desde la misma plataforma podés acceder a los certificadores habilitados. Esta modalidad es para motos sin prenda.
 
-Ese porcentaje, 1% o 0,80% según la vía, se calcula sobre el precio de venta (con los gastos e impuestos de la operación que figuran en la factura) o sobre el valor de la tabla de valuación de la DNRPA, lo que sea mayor. El MRPA es el módulo que fijó la Resolución 308/2026 del Ministerio de Justicia: vale media UVA y se actualiza cada cuatro meses.
+1. Pedile a la concesionaria que genere y firme digitalmente el Formulario 01 Digital (01D).
+2. Ingresá a [RUNA Ciudadano](https://runa-ciudadano.jus.gob.ar/) y validá tu identidad con el reconocimiento facial de la plataforma MIA.
+3. Completá tus datos y los de la moto, y adjuntá la documentación.
+4. Firmá digitalmente la Solicitud Tipo 01.
+5. Elegí el Registro Seccional que va a revisar el trámite y pagá el arancel nacional en la plataforma.
 
-| Qué incluye el arancel de inscripción inicial de una moto |
-|---|
-| Dos certificaciones de firma o validación remota |
-| Cédula de identificación |
-| Título de propiedad |
-| Placas metálicas (la chapa patente) |
-| Alta en el impuesto a la radicación |
-| Constancia de inscripción de moto 0 km con plazo de gracia |
+Si la inscripción la hace la concesionaria desde RUNA Concesionario, primero interviene ella y después vos, con los mismos pasos de carga, firma y pago.
 
-*Fuente: DNRPA, Anexo II de aranceles de motovehículos de la Resolución 586/2026, vigente desde el 2/12/2026.*
+### En el Registro Seccional
 
-Para tener una idea: la [Honda Wave 110S](/motos/honda/honda-wave-110s/) tiene un precio sugerido de $3.529.700 en su versión de entrada, con vigencia del 1 al 30 de noviembre según la web de Honda. El 1% de ese precio da $35.297. Es solo una referencia: el número final sale de la factura o de la tabla de valuación, y aparte se pagan los sellos e impuestos provinciales. Para tu caso puntual, lo más seguro es pasar los datos por el [estimador de costos de la DNRPA](https://www2.jus.gov.ar/site/#!/estimador).
+Durante la transición hacia la obligatoriedad de RUNA, el trámite presencial se presenta en el Registro que corresponde a tu domicilio o al lugar de guarda habitual de la moto. Lo podés presentar vos o la concesionaria. Si lo presenta otra persona, tiene que completar el Formulario 59 y llevar su DNI. En el Registro también se completa el Formulario 13 para dar de alta la patente.
 
-## Qué se hace online: el sistema RUNA
+La DNRPA indica que, en el trámite presencial, la documentación de una moto nacional se obtiene el mismo día de la presentación y la de una importada, al día siguiente. Si el Registro observa el trámite, tenés 15 días hábiles para corregirlo.
 
-Para los 0 km, la DNRPA tiene un circuito digital llamado RUNA. La concesionaria carga la venta y valida la factura con ARCA, y vos completás tres pasos desde el celular o la computadora:
+## Qué documentación recibís y qué hacer después
 
-1. **Revisás los datos** que cargó la concesionaria: tus datos personales, el monto de la factura y el Registro Seccional elegido. Si algo está mal, pedís la corrección.
-2. **Firmás la solicitud** con validación biométrica: escaneás un QR, sacás foto del DNI y te tomás una selfie.
-3. **Pagás el arancel** con un VEP, salvo que el pago lo tome la concesionaria.
+En la inscripción remota se emiten automáticamente el título digital, la cédula de identificación digital y la oblea de Revisión Técnica Obligatoria (RTO). Si empezaste el trámite en RUNA Ciudadano, te informan cuándo y dónde retirar la chapa patente. Si lo hizo la concesionaria, solo puede entregarte las placas cuando el Registro haya inscripto la moto. Para pedir una cédula física adicional, tenés que solicitarla al Registro; según el Anexo II de aranceles, expedir una cédula adicional cuesta 3 MRPA.
 
-Después, la concesionaria asigna el dominio y termina la registración. Un dato que importa para el bolsillo: el manual de RUNA indica que la factura tiene que incluir solo el monto de la moto, sin accesorios, porque el arancel se calcula sobre el total facturado. Si en la misma factura te suman casco o baúl, pedí que lo separen.
+| Vía remota | Quién asigna el dominio | Chapa patente |
+|---|---|---|
+| RUNA Ciudadano | El sistema asigna el dominio al inscribir la moto | Te informan cuándo y dónde retirarla |
+| RUNA Concesionario | La concesionaria asigna el dominio en reserva | La concesionaria la entrega después de la inscripción |
 
-## Cuánto tarda y qué te llevás
+*Fuentes: Anexo I de la Disposición 337/2026 y página de RUNA Ciudadano de la DNRPA.*
 
-argentina.gob.ar habla de 48 horas desde que se entrega la documentación en el Registro. La guía de la DNRPA es más precisa: si la moto es nacional, la documentación sale el mismo día; si es importada, al día siguiente. Al terminar te dan la chapa patente, la cédula y el título a tu nombre.
-
-Si el Registro encuentra algún problema, el trámite queda observado y hay 15 días hábiles para corregirlo. Con los cambios de este año en la red de registros, conviene chequear antes a qué oficina corresponde tu domicilio: en la nota sobre el [cierre de 72 registros del automotor](/blog/cierre-registros-automotor-motos-resolucion-538-2026/) explicamos cómo consultarlo.
-
-## Después de patentar
-
-Con la moto a tu nombre empiezan los gastos fijos. La patente se paga en tu provincia o municipio: podés estimarla con la [calculadora de patente de moto](/herramientas/patente-moto/). Para circular también necesitás el seguro obligatorio; en enero cambian sus coberturas mínimas, como contamos en la nota sobre [los nuevos límites del seguro obligatorio de la moto](/blog/seguro-obligatorio-moto-limites-2027/). Y la licencia tiene que corresponder a la cilindrada: en la guía de [licencia de moto en Argentina](/guias/licencia-moto-argentina/) está qué clase te toca.
-
-Si querés sumar todo, la [calculadora de costo mensual de una moto](/herramientas/costo-mensual-moto/) junta patente, seguro, service y nafta. Y si en vez de una 0 km estás por comprar una usada, el trámite es otro: lo explicamos en [cómo transferir una moto usada con el formulario 08](/blog/transferir-moto-usada-formulario-08-2026/).
+Con la moto inscripta empiezan los gastos de uso. Estimá el impuesto anual con la [calculadora de patente de moto](/herramientas/patente-moto/) y revisá los [límites del seguro obligatorio de moto en 2027](/blog/seguro-obligatorio-moto-limites-2027/). También necesitás una licencia acorde a la cilindrada, como se explica en la [guía de licencia de moto en Argentina](/guias/licencia-moto-argentina/). Si en cambio comprás una usada, el trámite es distinto: mirá [cómo transferir una moto usada con el formulario 08](/blog/transferir-moto-usada-formulario-08-2026/).
 
 ## Nuestra lectura
 
-En una 0 km, la concesionaria arma casi todo el expediente: la solicitud, la verificación y la carga en RUNA. Lo que queda de tu lado son dos controles. El primero, revisar en RUNA que el monto de la factura sea solo el de la moto, porque de ahí sale el arancel. El segundo, preguntar antes de firmar cuánto te cobran por gestoría o "gastos de patentamiento", y compararlo con lo que da el estimador oficial. Así sabés qué parte es arancel oficial y qué parte es servicio de la concesionaria.
+Si vas a patentar la moto por tu cuenta desde el 4 de enero, resolvé la firma digital antes de retirar la unidad: sin ella no podés terminar el trámite. Y antes de firmar, controlá dos cosas: que los datos de la moto coincidan con la factura y que la concesionaria te dé por separado el arancel, los impuestos y su comisión. Si te ofrece hacerse cargo, preguntá por cuál de los portales va a presentar la inscripción, porque de eso también depende dónde retirás la chapa.
 
 ---
 
-*Información consultada el 27 de noviembre de 2026. Aranceles de inscripción actualizados el 3 de diciembre de 2026 según la Resolución 586/2026.*
+*Información consultada el 2 de enero de 2027.*
 
-**Foto:** Just a Man / Wikimedia Commons (CC BY 4.0)
+**Foto:** Wikimedia Commons (CC BY 4.0)

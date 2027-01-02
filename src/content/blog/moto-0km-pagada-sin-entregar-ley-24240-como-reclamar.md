@@ -57,7 +57,7 @@ El artículo 10 de la Ley 24.240 enumera lo que tiene que figurar en el document
 
 Tiene que estar en castellano, completo y legible, y un ejemplar original es para vos. Las cláusulas extra van en letra destacada y firmadas por las dos partes.
 
-En la práctica, el punto 5 es el que más pesa. Si en el salón te dicen "llega en 90 días", pedí que ese plazo quede escrito. Y en el punto 7 entran el flete y los gastos de patentar: el arancel del Registro lo explicamos en [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/). Para comparar contra el valor de referencia, mirá los [precios de lista de las motos](/motos/precios/) que publican las marcas.
+En la práctica, el punto 5 es el que más pesa. Si en el salón te dicen "llega en 90 días", pedí que ese plazo quede escrito. Y en el punto 7 entran el flete y los gastos de patentar: el arancel del Registro lo explicamos en [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/). Para comparar contra el valor de referencia, mirá los [precios de lista de las motos](/motos/precios/) que publican las marcas.
 
 ## La publicidad y la seña también cuentan
 

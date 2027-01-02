@@ -74,7 +74,7 @@ La resolución explica el motivo: la DNRPA amplió el sistema RUNA para gestiona
 
 La diferencia es del 20%: 0,80% del valor en lugar del 1%, y un mínimo de 24 MRPA en lugar de 30 para inscribir, o de 12 en lugar de 15 para transferir. En la inscripción inicial y en la transferencia por RUNA, la cédula que se expide es digital.
 
-Si vas a comprar una 0 km, en nuestra [guía para patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/) contamos que la concesionaria carga la venta en RUNA. Preguntale por qué vía va a presentar el trámite, porque de eso depende qué fila te toca. La resolución no detalla los pasos de la transferencia remota, así que confirmá en tu Registro cómo se pide.
+Si vas a comprar una 0 km, en nuestra [guía para patentar una moto 0 km](/blog/como-patentar-moto-0km/) contamos que la concesionaria carga la venta en RUNA. Preguntale por qué vía va a presentar el trámite, porque de eso depende qué fila te toca. La resolución no detalla los pasos de la transferencia remota, así que confirmá en tu Registro cómo se pide.
 
 ## Cuándo pagás el mínimo y cuándo el 1%
 

@@ -63,7 +63,7 @@ En ambos casos, el porcentaje se calcula sobre la tabla de valuación de la DNRP
 - Expedición del Título de Propiedad y de la Cédula de Identificación (en RUNA se expide únicamente en formato digital, consultable en Mi Argentina).
 - Envío de legajo y alta/baja impositiva en transferencias, o placas metálicas y constancia con plazo de gracia en inscripciones 0 km.
 
-Para comparar ese costo con el resto de los gastos iniciales de una unidad nueva, podés consultar el detalle sobre [cómo patentar una moto 0 km en Argentina](/blog/como-patentar-moto-0km-2026/) y revisar modelos vigentes en el [catálogo de motos de MotoGuía](/motos/).
+Para comparar ese costo con el resto de los gastos iniciales de una unidad nueva, podés consultar el detalle sobre [cómo patentar una moto 0 km en Argentina](/blog/como-patentar-moto-0km/) y revisar modelos vigentes en el [catálogo de motos de MotoGuía](/motos/).
 
 ## Qué pasa con la verificación policial y la cédula digital
 
