@@ -138,7 +138,7 @@ La DNRPA calcula el arancel comparando dos valores y toma el que resulte mayor:
 
 Sobre ese valor se aplica el 1% o el 0,80%, según la modalidad, y si el resultado queda por debajo del mínimo, se cobra el mínimo. Un descuento en la concesionaria, entonces, no siempre reduce el arancel en la misma proporción. Pedile al vendedor el importe del trámite en pesos antes de cerrar la compra.
 
-Si a la suma le ponen un nombre general como "gastos de patentamiento", pedí que la dividan: arancel del Registro, tributos locales y honorarios de gestión, si los hay. La página oficial del trámite de [inscripción inicial](https://www.argentina.gob.ar/servicio/inscribir-por-primera-vez-el-dominio-de-un-automotor) menciona también sellos e impuestos provinciales entre los costos. Los pasos y los papeles están en la guía sobre [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+Si a la suma le ponen un nombre general como "gastos de patentamiento", pedí que la dividan: arancel del Registro, tributos locales y honorarios de gestión, si los hay. La página oficial del trámite de [inscripción inicial](https://www.argentina.gob.ar/servicio/inscribir-por-primera-vez-el-dominio-de-un-automotor) menciona también sellos e impuestos provinciales entre los costos. Los pasos y los papeles están en la guía sobre [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 ## Cómo comparar presupuestos de distintas concesionarias
 

@@ -131,7 +131,7 @@ El diseño es un homenaje a las naked japonesas clásicas, con faro redondo LED.
 
 Según Motoblog, la 500F sale a la venta a $15.675.000, unos USD 9.500. La garantía informada es de 2 años o 20.000 kilómetros, con posibilidad de extenderla por otro período igual si se mantienen los services oficiales. Las primeras unidades se entregarían a fines de enero. Para comparar con otros modelos, podés ver los [precios de motos 0 km](/motos/precios/), y para saber qué cubre la garantía, la guía de [garantía, repuestos y service](/guias/garantia-repuestos-servicio/).
 
-Al precio hay que sumarle la inscripción en el Registro, que se explica en la nota sobre [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+Al precio hay que sumarle la inscripción en el Registro, que se explica en la nota sobre [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 ## Qué licencia pide
 

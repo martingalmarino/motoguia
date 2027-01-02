@@ -105,7 +105,7 @@ Según argentina.gob.ar, tenés que llevar el comprobante con las fechas de inic
 
 ## Patente colocada y casco
 
-La placa tiene que estar en su lugar y legible. Si es una 0 km y todavía no tiene dominio, primero va el trámite que contamos en [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+La placa tiene que estar en su lugar y legible. Si es una 0 km y todavía no tiene dominio, primero va el trámite que contamos en [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 El casco es obligatorio para los dos ocupantes. Desde el Decreto 196/2025, la reglamentación nacional pide que cumpla con la certificación ECE R22-05 de Naciones Unidas. Cómo leer la etiqueta y elegir el talle está en nuestra guía para [elegir casco de moto](/accesorios/como-elegir-casco-moto/).
 

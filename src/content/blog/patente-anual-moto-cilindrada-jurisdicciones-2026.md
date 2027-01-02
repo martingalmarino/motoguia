@@ -57,7 +57,7 @@ Repasamos las normas impositivas de 2026 de siete jurisdicciones, consultadas el
 
 ## Qué es la patente anual y qué no es
 
-La patente es un impuesto local que pagás todos los años mientras la moto esté a tu nombre. No tiene nada que ver con [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/), que es la inscripción inicial en el Registro del Automotor y se hace una sola vez. Tampoco son los [aranceles del Registro](/blog/aranceles-dnrpa-motos-resolucion-586-2026/), que son tasas por trámites que fija la DNRPA (Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios).
+La patente es un impuesto local que pagás todos los años mientras la moto esté a tu nombre. No tiene nada que ver con [patentar una moto 0 km](/blog/como-patentar-moto-0km/), que es la inscripción inicial en el Registro del Automotor y se hace una sola vez. Tampoco son los [aranceles del Registro](/blog/aranceles-dnrpa-motos-resolucion-586-2026/), que son tasas por trámites que fija la DNRPA (Dirección Nacional de los Registros Nacionales de la Propiedad del Automotor y de Créditos Prendarios).
 
 Para calcularla, cada fisco toma una valuación de tu moto, en general armada sobre tablas de la DNRPA o de ACARA (Asociación de Concesionarios de Automotores de la República Argentina).
 

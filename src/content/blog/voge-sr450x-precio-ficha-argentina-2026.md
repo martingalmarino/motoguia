@@ -113,7 +113,7 @@ Un dato llamativo: con dos cilindros y más potencia, el SR450X declara 21 kg me
 
 Con 398 cc, el SR450X entra en la clase A 1.4 de la licencia nacional, la de motos de más de 300 cc. La ANSV fija una edad mínima de 21 años para esa subclase. Los detalles por cilindrada están en la [guía de licencia de moto](/guias/licencia-moto-argentina/).
 
-Al precio hay que sumarle la inscripción en el Registro, que se explica en la nota sobre [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/), y la [patente anual según la cilindrada](/blog/patente-anual-moto-cilindrada-jurisdicciones-2026/). También conviene revisar los nuevos [montos del seguro obligatorio desde 2027](/blog/seguro-obligatorio-moto-limites-2027/).
+Al precio hay que sumarle la inscripción en el Registro, que se explica en la nota sobre [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/), y la [patente anual según la cilindrada](/blog/patente-anual-moto-cilindrada-jurisdicciones-2026/). También conviene revisar los nuevos [montos del seguro obligatorio desde 2027](/blog/seguro-obligatorio-moto-limites-2027/).
 
 ## Nuestra lectura
 

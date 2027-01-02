@@ -74,7 +74,7 @@ En la provincia de Córdoba no existe una red provincial única de talleres. La 
 
 Según el cuadro oficial de [ITV Córdoba](https://itvcordoba.com.ar/FAQs.aspx):
 
-- **Plazo para motos 0 km:** exentas hasta cumplir los **2 años** desde el patentamiento. Si acabás de comprar una unidad nueva, conviene repasar también [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/) para tener clara la fecha de inscripción inicial.
+- **Plazo para motos 0 km:** exentas hasta cumplir los **2 años** desde el patentamiento. Si acabás de comprar una unidad nueva, conviene repasar también [cómo patentar una moto 0 km](/blog/como-patentar-moto-0km/) para tener clara la fecha de inscripción inicial.
 - **Periodicidad:** superados los 2 años, la inspección para motocicletas es **anual**.
 - **Turno y pago:** la atención es siempre con turno previo y gratuito en [itvcordoba.com.ar](https://itvcordoba.com.ar/). El trámite se paga de forma presencial en la planta (efectivo o débito) y las tarifas para motos se dividen en dos escalas: hasta 175 cc y más de 175 cc.
 - **Documentación:** Cédula de Identificación (Tarjeta Verde) o Título —se acepta la versión digital oficial en Mi Argentina, no fotos ni fotocopias—, licencia vigente, seguro obligatorio y certificado de ITV anterior si ya verificaste antes.

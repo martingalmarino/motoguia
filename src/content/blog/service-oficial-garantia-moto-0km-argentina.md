@@ -53,7 +53,7 @@ indexable: true
 
 Cuando sacás una moto 0 km del concesionario, la garantía no se mantiene sola: en Argentina conviven un piso obligatorio de **6 meses fijado por la Ley 24.240** y coberturas contractuales que van desde **12 meses en Gilera y Motomel** hasta **5 años en los modelos nacionales de Yamaha**. Para sostener ese plazo extendido, todas las marcas exigen cumplir con el plan de mantenimiento en su red oficial, pero la letra chica cambia mucho de una terminal a otra —desde el margen de kilometraje permitido hasta los papeles que tenés que conservar.
 
-Si estás por retirar tu unidad o recién terminaste el trámite de [cómo patentar una moto 0 km en Argentina](/blog/como-patentar-moto-0km-2026/), conviene revisar qué pide exactamente tu marca antes de llegar al primer service. Un descuido en el kilometraje, un sello faltante o un cambio de aceite fuera de la red autorizada suele ser el motivo más frecuente por el que se rechaza un reclamo.
+Si estás por retirar tu unidad o recién terminaste el trámite de [cómo patentar una moto 0 km en Argentina](/blog/como-patentar-moto-0km/), conviene revisar qué pide exactamente tu marca antes de llegar al primer service. Un descuido en el kilometraje, un sello faltante o un cambio de aceite fuera de la red autorizada suele ser el motivo más frecuente por el que se rechaza un reclamo.
 
 ## Plazos oficiales de garantía por marca en Argentina
 

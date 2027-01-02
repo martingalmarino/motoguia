@@ -86,7 +86,7 @@ El ABS reparte el trabajo con el nuevo control de tracción: el primero evita qu
 
 ## Precio y disponibilidad
 
-Al 13 de diciembre, el sitio de Kymco Argentina sigue mostrando el X-Town 250 ABS y todavía no publica la versión TCS ni un precio de lista con fecha para ella. Hasta que lo haga, pedí una cotización por escrito en un concesionario oficial y preguntá si incluye flete y patentamiento. Para sumar esos gastos al presupuesto te sirve la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/), y en [precios de motos](/motos/precios/) tenés los valores oficiales publicados de otros modelos.
+Al 13 de diciembre, el sitio de Kymco Argentina sigue mostrando el X-Town 250 ABS y todavía no publica la versión TCS ni un precio de lista con fecha para ella. Hasta que lo haga, pedí una cotización por escrito en un concesionario oficial y preguntá si incluye flete y patentamiento. Para sumar esos gastos al presupuesto te sirve la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km/), y en [precios de motos](/motos/precios/) tenés los valores oficiales publicados de otros modelos.
 
 ## Qué licencia necesitás
 

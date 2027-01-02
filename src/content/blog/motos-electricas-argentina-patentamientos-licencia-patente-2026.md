@@ -75,7 +75,7 @@ La línea divisoria está fijada en el **Decreto Reglamentario 32/2018** (modifi
 
 Para que una moto eléctrica 0 km pueda patentarse y circular legalmente por la vía pública, el modelo tiene que estar homologado por el fabricante o importador con **Licencia para Configuración de Modelo (LCM)** —y la **Licencia para Configuración Ambiental (LCA)** correspondiente—, según establece la Ley 24.449 y recuerda la DNRPA.
 
-Antes de señar una unidad, **pedí ver el certificado de fabricación o importación** y comprobá que figure el número de LCM. Si un modelo se vende sin homologación LCM, el registro no te va a permitir patentarlo para circular en la calle. Cuando el vehículo sí cuenta con LCM, el alta sigue el circuito habitual que explicamos en [cómo patentar una moto 0 km en 2026](/blog/como-patentar-moto-0km-2026/).
+Antes de señar una unidad, **pedí ver el certificado de fabricación o importación** y comprobá que figure el número de LCM. Si un modelo se vende sin homologación LCM, el registro no te va a permitir patentarlo para circular en la calle. Cuando el vehículo sí cuenta con LCM, el alta sigue el circuito habitual que explicamos en [cómo patentar una moto 0 km en 2026](/blog/como-patentar-moto-0km/).
 
 Además, la DNRPA recuerda una restricción importante de circulación para los vehículos de menor categoría y prestaciones: **no pueden circular por autopistas, semiautopistas, autovías ni rutas** cuando la normativa vial los excluye por tipo o velocidad, un punto que ampliamos en la guía sobre [circular en moto por autopistas y autovías en Argentina](/blog/circular-moto-autopistas-autovias-argentina/).
 

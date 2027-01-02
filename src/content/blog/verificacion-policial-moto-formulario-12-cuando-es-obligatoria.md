@@ -71,7 +71,7 @@ El Digesto exceptúa, entre otras, estas transferencias:
 
 ## Cuánto dura y dónde vale
 
-La verificación vale **150 días hábiles administrativos**. Si el motor o el cuadro tienen un código de identificación asignado por el Registro (RPM, en las motos), lo que se hace es un peritaje y el plazo baja a 30 días hábiles. Para una 0 km, el Digesto aclara que la verificación previa a la inscripción inicial no tiene vencimiento, y la puede hacer la fábrica o la concesionaria oficial: lo contamos en la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km-2026/).
+La verificación vale **150 días hábiles administrativos**. Si el motor o el cuadro tienen un código de identificación asignado por el Registro (RPM, en las motos), lo que se hace es un peritaje y el plazo baja a 30 días hábiles. Para una 0 km, el Digesto aclara que la verificación previa a la inscripción inicial no tiene vencimiento, y la puede hacer la fábrica o la concesionaria oficial: lo contamos en la guía para [patentar una moto 0 km](/blog/como-patentar-moto-0km/).
 
 Podés verificar en la planta del lugar donde está radicada la moto o en la del lugar donde va a quedar. Si está a más de 100 km en línea recta de las dos, sirve cualquier planta del país. Según la DNRPA, una verificación hecha en cualquier planta de una provincia vale en todos los Registros de esa provincia, y la digital (Solicitud Tipo 12 D) vale en todo el país.
 
