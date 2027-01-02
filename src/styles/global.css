@@ -1366,6 +1366,17 @@ input[type='radio'] {
   }
 }
 
+/* Solo en posts: FAB un poco más chico y pegado al borde para dejar canal a las tablas.
+   Fuera de posts el botón queda idéntico a main (48×48). */
+@media (max-width: 767px) {
+  body:has(.article[data-reading]) .back-to-top {
+    width: 40px;
+    height: 40px;
+    right: max(10px, env(safe-area-inset-right));
+    bottom: max(12px, env(safe-area-inset-bottom));
+  }
+}
+
 @media (max-width: 599px) {
   body:has(.toast.is-visible) .back-to-top.is-visible {
     transform: translateY(-76px);
@@ -4625,7 +4636,8 @@ thead .sticky-col {
   }
 
   /* Article content. El scroll de una tabla ancha queda en .table-scroll;
-     forzar display:block en la tabla la achica al contenido. */
+     forzar display:block en la tabla la achica al contenido.
+     Reglas base (.article .prose): guías, comparativas, accesorios y posts. */
   .article .prose .table-scroll {
     max-width: 100%;
     overflow-x: auto;
@@ -4641,6 +4653,44 @@ thead .sticky-col {
   .article .prose th,
   .article .prose td {
     white-space: nowrap;
+  }
+
+  /* Posts: wrap entre palabras; sin partir tokens normales.
+     Gutter derecho para el FAB (pisa el min-width:100% base del .table-scroll).
+     Sin min-width fijo en celdas: deja entrar más tablas sin scroll.
+     Si no entra, scroll interno. rawHtml envuelve también las <table> HTML. */
+  .article[data-reading] .prose .table-scroll {
+    width: calc(100% - 2.75rem);
+    min-width: 0;
+    max-width: calc(100% - 2.75rem);
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .article[data-reading] .prose .table-scroll table {
+    display: table;
+    width: 100%;
+    min-width: min-content;
+    max-width: none;
+    table-layout: auto;
+    overflow: visible;
+  }
+
+  .article[data-reading] .prose th,
+  .article[data-reading] .prose td {
+    white-space: normal;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  /* Pisa el break-word global de .article .prose a para no partir el texto del link. */
+  .article[data-reading] .prose th a,
+  .article[data-reading] .prose td a {
+    overflow-wrap: normal;
+    word-break: normal;
   }
 
   .article .prose img,

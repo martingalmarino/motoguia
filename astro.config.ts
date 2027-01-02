@@ -17,6 +17,8 @@ export default defineConfig({
   },
   markdown: {
     processor: satteri({
+      // Reparsea <table> HTML del Markdown a HAST para que el plugin las envuelva.
+      features: { rawHtml: true },
       hastPlugins: [proseTableScrollPlugin],
     }),
   },

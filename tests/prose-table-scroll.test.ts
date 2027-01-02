@@ -13,9 +13,9 @@ const markdown = `| Último número | Mes |
 | Navi | $3.434.700 |
 `;
 
-function render(filePath: string | undefined) {
-  return markdownToHtml(markdown, {
-    features: { gfm: true },
+function render(filePath: string | undefined, source = markdown, features: Record<string, boolean> = { gfm: true }) {
+  return markdownToHtml(source, {
+    features,
     hastPlugins: [proseTableScrollPlugin],
     fileURL: filePath ? pathToFileURL(filePath) : undefined,
   });
@@ -51,5 +51,21 @@ describe('contenedor de tablas de prosa', () => {
     const { html } = render('/repo/src/content/motorcycles/honda-wave-110s.md');
     expect(html).not.toContain('table-scroll');
     expect(html).toContain('<table>');
+  });
+
+  it('con rawHtml envuelve también las <table> HTML del Markdown', () => {
+    const source = `<table>
+  <thead><tr><th>Aseguradora</th><th>Servicio</th></tr></thead>
+  <tbody><tr><td>ATM Seguros</td><td>Auxilio</td></tr></tbody>
+</table>
+
+| Modelo | Precio |
+| --- | ---: |
+| Navi | $1 |
+`;
+    const { html } = render('/repo/src/content/blog/pinchadura.md', source, { gfm: true, rawHtml: true });
+    expect(html.match(/class="table-scroll"/g)).toHaveLength(2);
+    expect(html).toContain('ATM Seguros');
+    expect(html).toContain('style="text-align: right"');
   });
 });

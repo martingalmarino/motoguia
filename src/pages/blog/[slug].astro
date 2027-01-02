@@ -10,6 +10,7 @@ import { getPublishedBlogPosts, getPublishedMotorcycles, render } from '../../li
 import { selectRelatedPosts, type RelatedPostCandidate } from '../../lib/content/related-posts';
 import { formatDate, isoDate } from '../../lib/format';
 import { breadcrumbLd, newsArticleLd } from '../../lib/seo/jsonld';
+import { publicUrlToFilePath, readRasterImageMeta } from '../../lib/seo/image-meta';
 import { getImage } from 'astro:assets';
 
 export async function getStaticPaths() {
@@ -39,12 +40,14 @@ const heroImageOptimized = await getImage({
   format: 'webp',
 });
 
-const ogImage = await getImage({
+// og:image apunta al archivo público real; type/width/height salen del binario.
+const ogImageMeta = readRasterImageMeta(publicUrlToFilePath(heroImageUrl));
+const ogImage = {
   src: heroImageUrl,
-  width: 1200,
-  height: 675,
-  format: 'webp',
-});
+  width: ogImageMeta.width,
+  height: ogImageMeta.height,
+  type: ogImageMeta.type,
+};
 
 const motos = await getPublishedMotorcycles();
 const related = entry.data.relatedMotorcycles
@@ -89,9 +92,9 @@ const authorUrl = authorPath(authorSlug);
   image={{
     src: ogImage.src,
     alt: entry.data.heroImage.alt,
-    width: ogImage.options.width ?? 1200,
-    height: ogImage.options.height ?? 675,
-    type: 'image/webp',
+    width: ogImage.width,
+    height: ogImage.height,
+    type: ogImage.type,
   }}
   jsonLd={[
     breadcrumbLd(crumbs.map((item) => ({ name: item.label, path: item.href }))),
